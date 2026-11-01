@@ -1,0 +1,355 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-05657": {
+   "label": "Lei nº 5.657, de 19 de maio de 2026",
+   "title": "ALTERA A LEI Nº 5.218, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL ERAÍDES SANTOS ARAÚJO E DÁ OUTRAS PROVIDÊNCIAS, E REVOGA A LEI Nº 5.593, DE 17 DE OUTUBRO DE 2025.",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-06-29",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4824",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05656": {
+   "label": "Lei nº 5.656, de 15 de maio de 2026",
+   "title": "ALTERA A LEI Nº 5.219, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSIANE SALAZAR E REVOGA A LEI Nº 5.635, DE 12 DE FEVEREIRO DE 2026.",
+   "kind": "law",
+   "enacted": "2026-05-15",
+   "published": "2026-05-29",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4823",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05636": {
+   "label": "Lei nº 5.636, de 12 de fevereiro de 2026",
+   "title": "DISPÕE SOBRE A DENOMINAÇÃO DA VIA PÚBLICA LOCALIZADA ENTRE A AVENIDA DAS FLORES E A RUA BARCARENA, NO BAIRRO LINHA VERDE, PARA \"RUA SHALLON\".",
+   "kind": "law",
+   "enacted": "2026-02-12",
+   "published": "2026-02-17",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4752",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05635": {
+   "label": "Lei nº 5.635, de 12 de fevereiro de 2026",
+   "title": "ALTERA A LEI MUNICIPAL Nº 5.519, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSIANE SALAZAR, PARA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSEANE SALAZAR.",
+   "kind": "law",
+   "enacted": "2026-02-12",
+   "published": "2026-02-17",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4751",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05622": {
+   "label": "Lei nº 5.622, de 17 de dezembro de 2025",
+   "title": "DISPÕE SOBRE A CONCESSÃO DE ABONO PECUNIÁRIO AOS SERVIDORES PÚBLICOS PERTENCENTES AO QUADRO FUNCIONAL DA CÂMARA MUNICIPAL DE PARAUAPEBAS, REFERENTE AO EXERCÍCIO DE 2025.",
+   "kind": "law",
+   "enacted": "2025-12-17",
+   "published": "2025-12-19",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4724",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-05616": {
+   "label": "Lei nº 5.616, de 10 de dezembro de 2025",
+   "title": "REVOGA A LEI Nº 5.502, DE 21 DE OUTUBRO DE 2024, QUE DETERMINA CRITÉRIOS DE PUBLICIDADE PARA INSTALAÇÃO DE EQUIPAMENTOS DE FISCALIZAÇÃO ELETRÔNICA NO MUNICÍPIO.",
+   "kind": "law",
+   "enacted": "2025-12-10",
+   "published": "2025-12-15",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4736",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-05657",
+   "short": "Lei 5657/2026",
+   "title": "Lei nº 5.657, de 19 de maio de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4824",
+   "first_law": "lei-2026-05657",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-29",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4824/lei_no_5.657-2026-altera_lei_no_5.218-2023-_escola_eraides_santos.pdf",
+     "sha256": "61cf0b54bea43c18790c7dc73b88dde71fd1bad9c195a5a4b1b381f26edccdd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.657, DE 19 DE MAIO DE 2026.\nALTERA A LEI Nº 5.218, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL ERAÍDES SANTOS ARAÚJO E DÁ OUTRAS PROVIDÊNCIAS, E REVOGA A LEI Nº 5.593, DE 17 DE OUTUBRO DE 2025.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Municipal nº 5.218, de 13 de abril de 2023, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica denominada 'Escola Municipal de Ensino Fundamental Eraídes Santos Araújo' a unidade educacional localizada na Avenida Parauapebas, quadra 445, lote 10, no bairro Nova Carajás, neste Município\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Revogam-se as disposições da Lei nº 5.593, de 17 de outubro de 2025.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 19 de maio de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:01076339 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1337  3 Sexta-feira, 29 DE MAIO DE 2026 .\nEXECUTIVO .\n..\nGABINETE DO PREFEITO .\n.\n.\nASSESSORIA ADMINISTRATIVA .\n.\n.\nDISPENSA DE LICITAÇÃO .\nAVISO DE DISPENSA DE LICITAÇÃO POR VALOR Nº 010.2026-PMP/GP Processo Administrativo nº 010/GABIN FUNDAMENTAÇÃO LEGAL - ART. Nº 75, II da Lei 14.133/2021 A Prefeitura Municipal de Parauapebas por meio do Gabinete do Chefe do Executivo, torna público que realizará Dispensa de Licitação, com critério de julgamento MENOR PREÇO GLOBAL, nos termos Artigo nº 75, inciso II da Lei 14.133/2021, e as exigências estabelecidas neste aviso, conforme os critérios e procedimentos a seguir definidos, objetivando obter a melhor proposta, observadas as datas e horários discriminados a seguir:\nData limite para apresentação das propostas e documentação:\nDIA: 03/06/2026, às 23h:59min.\nEndereço eletrônico para envio das propostas e documentação: cotacao.gabinete@parauapebas.pa.gov.br O protocolo também poderá ocorrer fisicamente no espaço municipal no setor de protocolo do GABINETE DO PREFEITO, localizado na Rua Marcos Freire nº 305 - Chácara do Sol, Bairro Primavera, Parauapebas-PA. Limite para Apresentação da Proposta de Preços e documentos de habilitação até o dia 03/06/2026, às 14h.\nLink do Edital: https: //parauapebas.pa.gov.br/dispensas-eletronicas/ Objeto: Contratação de empresa especializada para a confecção e fornecimento de brindes e lembranças institucionais, destinados à distribuição durante eventos institucionais, ações comemorativas e campanhas promovidas pelo Gabinete do Prefeito e pelos departamentos vinculados.\nValor estimado: O valor global estimado máximo para a presente contratação é de R$ 64.681,10 (Sessenta e quatro mil, seiscentos e oitenta e um reais e dez centavos).\nParauapebas, 28 de maio de 2026.\nGENESIO DA SILVA FILHO Chefe de Gabinete Decreto nº 021/2026 Protocolo: 47817 ..\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI .\nLEI Nº 5.656, DE 15 DE MAIO DE 2026 ALTERA A LEI Nº 5.219, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSIANE SALAZAR E REVOGA A LEI Nº 5.635, DE 12 DE FEVEREIRO DE 2026.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei Municipal nº 5.219, de 13 de abril de 2023, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica denominada Escola Municipal de Ensino Fundamental Joseane Salazar, localizada na Avenida Castanheira, Quadra Especial, Bairro Tropical, no Município de Parauapebas, Pará\". (NR)\nArt. 2º Fica revogada a Lei nº 5.635, de 12 de fevereiro de 2026.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 15 de maio de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 47815 LEI Nº 5.657, DE 19 DE MAIO DE 2026 ALTERA A LEI Nº 5.218, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL ERAÍDES SANTOS ARAÚJO E DÁ OUTRAS PROVIDÊNCIAS, E REVOGA A LEI Nº 5.593, DE 17 DE OUTUBRO DE 2025.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei Municipal nº 5.218, de 13 de abril de 2023, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica denominada 'Escola Municipal de Ensino Fundamental Eraídes Santos Araújo' a unidade educacional localizada na Avenida Parauapebas, quadra 445, lote 10, no bairro Nova Carajás, neste Município\". (NR)\nArt. 2º Revogam-se as disposições da Lei nº 5.593, de 17 de outubro de 2025.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 19 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.657, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05656",
+   "short": "Lei 5656/2026",
+   "title": "Lei nº 5.656, de 15 de maio de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4823",
+   "first_law": "lei-2026-05656",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4823/lei_no_5.656-2026-altera_lei_no_5.219-2023-_escola_josiane_salazar.pdf",
+     "sha256": "f114834d09ecb3f4b7afb058e675325ac9905a85ebf7cbadb83862472b543f1d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.656, DE 15 DE MAIO DE 2026.\nALTERA A LEI Nº 5.219, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSIANE SALAZAR E REVOGA A LEI Nº 5.635, DE 12 DE FEVEREIRO DE 2026.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Municipal nº 5.219, de 13 de abril de 2023, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica denominada Escola Municipal de Ensino Fundamental Joseane Salazar, localizada na Avenida Castanheira, Quadra Especial, Bairro Tropical, no Município de Parauapebas, Pará\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica revogada a Lei nº 5.635, de 12 de fevereiro de 2026.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 15 de maio de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:01076339140 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1337  3 Sexta-feira, 29 DE MAIO DE 2026 .\nEXECUTIVO .\n..\nGABINETE DO PREFEITO .\n.\n.\nASSESSORIA ADMINISTRATIVA .\n.\n.\nDISPENSA DE LICITAÇÃO .\nAVISO DE DISPENSA DE LICITAÇÃO POR VALOR Nº 010.2026-PMP/GP Processo Administrativo nº 010/GABIN FUNDAMENTAÇÃO LEGAL - ART. Nº 75, II da Lei 14.133/2021 A Prefeitura Municipal de Parauapebas por meio do Gabinete do Chefe do Executivo, torna público que realizará Dispensa de Licitação, com critério de julgamento MENOR PREÇO GLOBAL, nos termos Artigo nº 75, inciso II da Lei 14.133/2021, e as exigências estabelecidas neste aviso, conforme os critérios e procedimentos a seguir definidos, objetivando obter a melhor proposta, observadas as datas e horários discriminados a seguir:\nData limite para apresentação das propostas e documentação:\nDIA: 03/06/2026, às 23h:59min.\nEndereço eletrônico para envio das propostas e documentação: cotacao.gabinete@parauapebas.pa.gov.br O protocolo também poderá ocorrer fisicamente no espaço municipal no setor de protocolo do GABINETE DO PREFEITO, localizado na Rua Marcos Freire nº 305 - Chácara do Sol, Bairro Primavera, Parauapebas-PA. Limite para Apresentação da Proposta de Preços e documentos de habilitação até o dia 03/06/2026, às 14h.\nLink do Edital: https: //parauapebas.pa.gov.br/dispensas-eletronicas/ Objeto: Contratação de empresa especializada para a confecção e fornecimento de brindes e lembranças institucionais, destinados à distribuição durante eventos institucionais, ações comemorativas e campanhas promovidas pelo Gabinete do Prefeito e pelos departamentos vinculados.\nValor estimado: O valor global estimado máximo para a presente contratação é de R$ 64.681,10 (Sessenta e quatro mil, seiscentos e oitenta e um reais e dez centavos).\nParauapebas, 28 de maio de 2026.\nGENESIO DA SILVA FILHO Chefe de Gabinete Decreto nº 021/2026 Protocolo: 47817 ..\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI .\nLEI Nº 5.656, DE 15 DE MAIO DE 2026 ALTERA A LEI Nº 5.219, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSIANE SALAZAR E REVOGA A LEI Nº 5.635, DE 12 DE FEVEREIRO DE 2026.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei Municipal nº 5.219, de 13 de abril de 2023, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica denominada Escola Municipal de Ensino Fundamental Joseane Salazar, localizada na Avenida Castanheira, Quadra Especial, Bairro Tropical, no Município de Parauapebas, Pará\". (NR)\nArt. 2º Fica revogada a Lei nº 5.635, de 12 de fevereiro de 2026.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 15 de maio de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 47815 LEI Nº 5.657, DE 19 DE MAIO DE 2026 ALTERA A LEI Nº 5.218, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL ERAÍDES SANTOS ARAÚJO E DÁ OUTRAS PROVIDÊNCIAS, E REVOGA A LEI Nº 5.593, DE 17 DE OUTUBRO DE 2025.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei Municipal nº 5.218, de 13 de abril de 2023, passa a vigorar com a seguinte alteração:\n\"Art. 1º Fica denominada 'Escola Municipal de Ensino Fundamental Eraídes Santos Araújo' a unidade educacional localizada na Avenida Parauapebas, quadra 445, lote 10, no bairro Nova Carajás, neste Município\". (NR)\nArt. 2º Revogam-se as disposições da Lei nº 5.593, de 17 de outubro de 2025.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 19 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.656, de 15 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05636",
+   "short": "Lei 5636/2026",
+   "title": "Lei nº 5.636, de 12 de fevereiro de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4752",
+   "first_law": "lei-2026-05636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-17",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4752/lei_no_5.636-2026_promulgada_pela_camara_-_ass.pdf",
+     "sha256": "5ddfa63c4a45c126e2ac1edcda52893859915141d9158c38b89370d11b4588e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.636, DE 12 DE FEVEREIRO DE 2026 DISPÕE SOBRE A DENOMINAÇÃO DA VIA PÚBLICA LOCALIZADA ENTRE A AVENIDA DAS FLORES E A RUA BARCARENA, NO BAIRRO LINHA VERDE, PARA \"RUA SHALLON\".\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Rua Shallon\" a via pública situada entre a Avenida das Flores e a Rua Barcarena, no bairro Linha Verde, atualmente sem denominação oficial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal, por meio da Secretaria competente, providenciará\nI - a instalação de placas indicativas com o novo nome da rua;\nII - a atualização dos registros oficiais, mapas municipais e órgãos de cadastro de endereços, bem como a comunicação aos órgãos de serviço público.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nParauapebas, 12 de fevereiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.636, de 12 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05635",
+   "short": "Lei 5635/2026",
+   "title": "Lei nº 5.635, de 12 de fevereiro de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4751",
+   "first_law": "lei-2026-05635",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-02-17",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4751/lei_no_5.635-2026_promulgada_pela_camara_-_ass.pdf",
+     "sha256": "56a0200fde40481b579f7335ee45ea8ae038c74a252dbc1b9cba3b9cb9346db3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.635, DE 12 DE FEVEREIRO DE 2026 ALTERA A LEI MUNICIPAL Nº 5.219, DE 13 DE ABRIL DE 2023, QUE DISPÕE SOBRE A ALTERAÇÃO DA DENOMINAÇÃO DA ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSIANE SALAZAR PARA \"ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL JOSEANE SALAZAR\".\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a denominação da Escola Municipal de Ensino Fundamental Josiane Salazar, instituída pela Lei Municipal nº 5.219, de 13 de abril de 2023, passando a ser denominada \"Escola Municipal de Ensino Fundamental Joseane Salazar\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Todas as referências oficiais, documentos administrativos, registros escolares e atos públicos que mencionem a denominação anterior deverão ser atualizados para refletir a nova nomenclatura.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas, 12 de fevereiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.635, de 12 de fevereiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05622",
+   "short": "Lei 5622/2025",
+   "title": "Lei nº 5.622, de 17 de dezembro de 2025",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4724",
+   "first_law": "lei-2025-05622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-19",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2025/4724/lei_5622_25_-_assinado.pdf",
+     "sha256": "1d0d30231fcbcbdcb96e1aae2a20e39ea88a07a23b78fa6aa9d33629b9284b79",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.622, DE 17 DE DEZEMBRO DE 2025.\nDISPÕE SOBRE A CONCESSÃO DE ABONO PECUNIÁRIO AOS SERVIDORES PÚBLICOS PERTENCENTES AO QUADRO FUNCIONAL DA CÂMARA MUNICIPAL DE PARAUAPEBAS, REFERENTE AO EXERCÍCIO DE 2025.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Legislativo Municipal autorizado a conceder abono pecuniário aos servidores públicos municipais efetivos e comissionados pertencentes ao seu quadro funcional, no valor de R$ 1.000,00 (mil reais), a ser pago em parcela única até o dia 30 de dezembro de 2025, em razão do mérito e da comprovada alta produtividade legislativa no exercício de 2025, conforme demonstrativo constante do Anexo Único desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Não farão jus ao recebimento do abono.\nI - os vereadores;\nII - os servidores que estejam em gozo de qualquer licença não remunerada;\nIII - os servidores sem vínculos até a data de publicação desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O valor do abono será concedido em pecúnia, sem natureza salarial, não incidindo em quaisquer vantagens, adicionais ou gratificações, e não se incorporará aos vencimentos para fins de aposentadoria ou qualquer outro efeito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O abono será pago à proporção de 1/12 (um doze avos) do valor fixado no art.\n1º, por mês trabalhado, considerando-se um mês a fração igual ou superior a 15 (quinze) dias efetivamente trabalhados.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão à conta de dotações próprias do orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 17 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.622, de 17 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-05616",
+   "short": "Lei 5616/2025",
+   "title": "Lei nº 5.616, de 10 de dezembro de 2025",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4736",
+   "first_law": "lei-2025-05616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-15",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2025/4736/lei_no_5.616-2025_-_revoga_lei_no_5.502-2024_determina_criterios_publicidade_instalacao_equipamentos_fiscalizacao_eletronica.pdf",
+     "sha256": "275fb943f75e5457334eb1387d293c1560fc41acf09e16aa41c7bc49c464b62c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.616, DE 10 DE DEZEMBRO DE 2025.\nREVOGA A LEI Nº 5.502, DE 21 DE OUTUBRO DE 2024, QUE DETERMINA CRITÉRIOS DE PUBLICIDADE PARA INSTALAÇÃO DE EQUIPAMENTOS DE FISCALIZAÇÃO ELETRÔNICA NO MUNICÍPIO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica revogada a Lei nº 5.502, de 21 de outubro de 2024, que determina critérios de publicidade para instalação de equipamentos de fiscalização eletrônica no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 10 de dezembro de 2025.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:0107633914 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1198  3 Segunda-feira, 15 DE DEZEMBRO DE 2025 .\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI .\nLEI Nº 5.616, DE 10 DE DEZEMBRO DE 2025 REVOGA A LEI Nº 5.502, DE 21 DE OUTUBRO DE 2024, QUE DETERMINA CRITÉRIOS DE PUBLICIDADE PARA INSTALAÇÃO DE EQUIPAMENTOS DE FISCALIZAÇÃO ELETRÔNICA NO MUNICÍPIO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° Fica revogada a Lei nº 5.502, de 21 de outubro de 2024, que determina critérios de publicidade para instalação de equipamentos de fiscalização eletrônica no Município.\nArt. 2° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 10 de dezembro de 2025.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 42307 ..\nPORTARIA .\nPORTARIA N.º 013 DE 12 DE DEZEMBRO DE 2025 ESTABELECE A SUSPENSÃO DOS ATENDIMENTOS E DE PRAZO DOS PROCESSOS ADMINISTRATIVOS, NO ÂMBITO DO PROCON PARAUAPEBAS/PA, NO PERIODO DE 15 DE DEZEMBRO DE 2025 A 02 DE JANEIRO DE 2026.\nA coordenação do Grupo Executivo de Proteção e Defesa ao Consumidor Parauapebas/PA - PROCON, no uso de suas atribuições legais, especialmente as contidas no art. 10 da Lei Municipal n.º 1507/1994;\nCONSIDERANDO o Decreto Municipal n.º 4269, de 04 de dezembro de 2025, que estabelece recesso funcional nas repartições públicas municipais no período de 15 de dezembro a 02 de janeiro de 2026;\nCONSIDERANDO a alteração do Decreto Municipal nº. 4269/2025, através do Decreto Municipal nº. 4292 de 11 de dezembro de 2025, em que dispõe que no período de 15 a 19 de dezembro os órgãos do poder executivo funcionarão apenas internamente, sem atendimento ao público;\nCONSIDERANDO a necessidade de preservar a regularidade da tramitação processual, bem como publicitar para os consumidores a ausência do atendimento no período citado;\nCONSIDERANDO a necessidade de resguardar os prazos de defesa e de manifestação dos fornecedores no interesse de processos administrativos em tramite nesse órgão;\nRESOLVE:\nArt. 1º Suspender o atendimento presencial ao público, bem como protocolos físicos, na data de 15 de dezembro de 2025 a 02 de janeiro de 2026;\nArt. 2° Suspender os prazos processuais, relativos aos procedimentos administrativos no âmbito do PROCON, no período de 15 de dezembro de 2025 a 02 de janeiro de 2026;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Determinar a realização de expediente interno no período de 15 a 19 de dezembro de 2025;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta portaria entra em vigor na data de sua publicação.\nParauapebas/PA, 12 de dezembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.616, de 10 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

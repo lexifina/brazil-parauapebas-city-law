@@ -1,0 +1,815 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-05706": {
+   "label": "Lei nº 5.706, de 8 de outubro de 2026",
+   "title": "DECLARA DE UTILIDADE PÚBLICA O INSTITUTO ARTE E CULTURA FLOR DO SERTÃO IFS.",
+   "kind": "law",
+   "enacted": "2026-10-08",
+   "published": "2026-10-13",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4969",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05703": {
+   "label": "Lei nº 5.703, de 18 de setembro de 2026",
+   "title": "ALTERA A LEI MUNICIPAL Nº 4.426, DE 13 DE OUTUBRO DE 2010, PARA INSTITUIR FORMALMENTE O PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE.",
+   "kind": "law",
+   "enacted": "2026-09-18",
+   "published": "2026-09-23",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4959",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05702": {
+   "label": "Lei nº 5.702, de 17 de setembro de 2026",
+   "title": "ALTERA A LEI Nº 4.925, DE 22 DE DEZEMBRO DE 2020, QUE DISPÕE SOBRE A PROIBIÇÃO DE QUEIMADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2026-09-17",
+   "published": "2026-09-23",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4958",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05695": {
+   "label": "Lei nº 5.695, de 14 de agosto de 2026",
+   "title": "DISPÕE SOBRE DIRETRIZES PARA O PROGRAMA MUNICIPAL DE RESSOCIALIZAÇÃO DE PESSOAS EM CUMPRIMENTO DE PENA E EGRESSOS DO SISTEMA PRISIONAL E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-08-14",
+   "published": "2026-08-20",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4949",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05694": {
+   "label": "Lei nº 5.694, de 14 de agosto de 2026",
+   "title": "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO MÉDICA DE CARAJÁS (AMC).",
+   "kind": "law",
+   "enacted": "2026-08-14",
+   "published": "2026-08-20",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4948",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05679": {
+   "label": "Lei nº 5.679, de 6 de julho de 2026",
+   "title": "INSTITUI O PROGRAMA DE DESENVOLVIMENTO ECONÔMICO SUSTENTÁVEL, BIOTECNOLÓGICO E DE INOVAÇÃO DO MUNICÍPIO DE PARAUAPEBAS, CRIA O FUNDO MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO - FUMDEC, O CONSELHO EXECUTIVO DO PROGRAMA DE DESENVOLVIMENTO ECONÔMICO - CEPRODEPA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-07-06",
+   "published": "2026-07-13",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4901",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05677": {
+   "label": "Lei nº 5.677, de 6 de julho de 2026",
+   "title": "REVOGA A LEI Nº 4.435, DE 7 DE DEZEMBRO DE 2010, QUE AUTORIZA O PODER EXECUTIVO A REALIZAR DOAÇÃO DE BEM IMÓVEL DOMINICAL À CÂMARA MUNICIPAL DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2026-07-06",
+   "published": "2026-07-13",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4899",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05675": {
+   "label": "Lei nº 5.675, de 6 de julho de 2026",
+   "title": "ALTERA A LEI Nº 4.213, DE 29 DE JUNHO DE 2001, PARA INCLUIR COMPETÊNCIA RELACIONADA À PROTEÇÃO E AO BEM-ESTAR ANIMAL E UNIDADE ADMINISTRATIVA NO ÂMBITO DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE E SUSTENTABILIDADE.",
+   "kind": "law",
+   "enacted": "2026-07-06",
+   "published": "2026-07-08",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4892",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05674": {
+   "label": "Lei nº 5.674, de 6 de julho de 2026",
+   "title": "INSTITUI A JORNADA SOCIAL MUNICIPAL DE PARAUAPEBAS PARA FORTALECIMENTO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS.",
+   "kind": "law",
+   "enacted": "2026-07-06",
+   "published": "2026-07-08",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4897",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05664": {
+   "label": "Lei nº 5.664, de 12 de junho de 2026",
+   "title": "INSTITUI, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, O CONCURSO MUNICIPAL DE ESCRITA CRIATIVA.",
+   "kind": "law",
+   "enacted": "2026-06-12",
+   "published": "2026-06-15",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-05660": {
+   "label": "Lei nº 5.660, de 27 de maio de 2026",
+   "title": "INSTITUI O PROGRAMA MUNICIPAL DE TELEATENDIMENTO EM SAÚDE MENTAL NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-28",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-05706",
+   "short": "Lei 5706/2026",
+   "title": "Lei nº 5.706, de 8 de outubro de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4969",
+   "first_law": "lei-2026-05706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-13",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4969/lei_n__5.706-2026_declara_de_utilidade_p_blica_o_instituto_arte_e_cultura_flor_do_sert_o___ifs_1.pdf",
+     "sha256": "fdbda9ff603b92fed6adaccfcb378d7376533672507a07faf70eb274507e4919",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.706, DE 8 DE OUTUBRO DE 2026.\nDECLARA DE UTILIDADE PÚBLICA O INSTITUTO ARTE E CULTURA FLOR DO SERTÃO - IFS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou e eu, Prefeito do Município, sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o Título de Utilidade Pública Municipal ao Instituto Arte e Cultura Flor do Sertão - IFS, associação privada sem fins lucrativos, em reconhecimento pelos relevantes serviços prestados ao Município de Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 8 de outubro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.706, de 8 de outubro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05703",
+   "short": "Lei 5703/2026",
+   "title": "Lei nº 5.703, de 18 de setembro de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4959",
+   "first_law": "lei-2026-05703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-23",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4959/lei-5.703-2026_-_altera_a_lei_no_4.426-2010_institui_o__programa_lar_da_nossa_gente.pdf",
+     "sha256": "cf31cfe8ad9623d3ff9989f056d079e9d9872e843ec842769da9b32e089675b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.703, DE 18 DE SETEMBRO DE 2026.\nALTERA A LEI MUNICIPAL Nº 4.426, DE 13 DE OUTUBRO DE 2010, PARA INSTITUIR FORMALMENTE O PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° A Lei Municipal n° 4.426, de 13 de outubro de 2010, passa a vigorar acrescida dos arts. 16-A, 16-B, 16-C e 16-D, com a seguinte redação:\n\"CAPÍTULO III - DO PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE\n"
+      },
+      "art-0016-a": {
+       "label": "Art. 16-A",
+       "kind": "article",
+       "text": "Art. 16-A. Fica instituído, no âmbito do Município de Parauapebas, em atenção ao disposto nesta Lei, o Programa Habitacional de Interesse Social Lar da Nossa Gente, destinado à promoção do direito social à moradia digna às famílias de baixa renda, em consonância com a política urbana e habitacional do Município.\nParágrafo único. O Programa Lar da Nossa Gente integra a Política Municipal de Habitação de Interesse Social e vincula-se aos objetivos, princípios e diretrizes estabelecidos na Lei Municipal nº 4.386, de 26 de agosto de 2009, especialmente no que se refere:\nI - à garantia do acesso à moradia digna como direito social fundamental;\nII - à redução do déficit habitacional quantitativo e qualitativo;\nIII - à priorização do atendimento às famílias de baixa renda;\nIV - à promoção da função social da cidade e da propriedade urbana;\nV - à utilização de instrumentos e recursos do Fundo Municipal de Habitação de Interesse Social.\n"
+      },
+      "art-0016-b": {
+       "label": "Art. 16-B",
+       "kind": "article",
+       "text": "Art. 16-B. O Programa Lar da Nossa Gente tem como objetivos:\nI - viabilizar a produção, aquisição, requalificação ou regularização de unidades habitacionais de interesse social;\nII - assegurar o acesso à moradia às famílias em situação de vulnerabilidade socioeconômica;\nIII - promover a inclusão social, a melhoria da qualidade de vida e o desenvolvimento urbano sustentável;\nIV - garantir a efetividade da política pública habitacional mediante a transferência da propriedade das unidades habitacionais aos beneficiários finais.\n"
+      },
+      "art-0016-c": {
+       "label": "Art. 16-C",
+       "kind": "article",
+       "text": "Art. 16-C. Fica o Poder Executivo Municipal expressamente autorizado a promover a doação e a consequente transferência da propriedade das unidades habitacionais ou lotes urbanizados produzidos, adquiridos ou financiados no âmbito do Programa Lar da Nossa Gente aos seus beneficiários finais.\n§ 1º A alienação dos bens imóveis públicos de que trata o caput deste artigo dar-se-á sob a forma de doação, com fundamento no art. 76, inciso I, alínea 'f', da Lei Federal nº 14.133, de 1º de abril de 2021, que admite a alienação de bens imóveis públicos a pessoas físicas enquadradas em programas habitacionais de interesse social, conforme legislação específica.\n§ 2º A doação das unidades habitacionais observará, obrigatoriamente, a finalidade do programa, sendo vedada a sua utilização para fins diversos daqueles previstos na política habitacional municipal.\n§ 3º As doações serão realizadas mediante Termo Administrativo, conforme disposto no art. 221, inciso V, da Lei nº 6.015, de 1973, e poderão conter cláusulas resolutivas, de inalienabilidade, impenhorabilidade e incomunicabilidade, pelo prazo e condições definidos em regulamento próprio, como forma de assegurar a função social da moradia e a permanência do beneficiário no imóvel, observado, quando aplicável, o prazo mínimo de restrição previsto no § 3º do art. 2º desta Lei.\n§ 4º Decorrido o prazo para o cumprimento dos encargos mencionados no § 3º deste artigo, sem qualquer manifestação do Município, fica o beneficiário autorizado a requerer, perante o Oficial de Registro de Imóveis competente, o cancelamento das cláusulas restritivas, independentemente de nova autorização ou manifestação do Município, observada a legislação aplicável.\n§ 5º As transmissões de propriedade decorrentes das doações realizadas no âmbito do Programa Habitacional de Interesse Social Lar da Nossa Gente poderão enquadrar-se na hipótese de isenção do Imposto sobre Transmissão Causa Mortis e Doação - ITCMD prevista no art. 3º, inciso VI, da Lei Estadual nº 5.529, de 5 de janeiro de 1989, observadas as exigências da legislação estadual e a competência da autoridade fazendária estadual.\n"
+      },
+      "art-0016-d": {
+       "label": "Art. 16-D",
+       "kind": "article",
+       "text": "Art. 16-D. A seleção dos beneficiários do Programa Lar da Nossa Gente observará critérios socioeconômicos e os procedimentos definidos nesta Lei e nos decretos regulamentadores do Poder Executivo.\"\nArt. 2° Esta Lei entrará em vigor na data de sua publicação.\nParauapebas/PA, 18 de setembro de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:010763 39140 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339 4  DIÁRIO OFICIAL Nº 1438 Quarta-feira, 23 DE SETEMBRO DE 2026 PROCURADORIA GERAL DO MUNICÍPIO PROCURADORIA ADMINISTRATIVA LEI LEI Nº 5.702, DE 17 DE SETEMBRO DE 2026 ALTERA A LEI Nº 4.925, DE 22 DE DEZEMBRO DE 2020, QUE DISPÕE SOBRE A PROIBIÇÃO DE QUEIMADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei n° 4.925, de 22 de dezembro de 2020, passa a vigorar com as seguintes alterações:\n\"Art. 16. .......................................................................................\n.....................................................................................................\nV - 1,5 (uma vírgula cinco) Unidade Fiscal Municipal - UFM por metro quadrado queimado de imóvel em área urbana;\nVI - 0,5 (zero vírgula cinco) Unidade Fiscal Municipal - UFM por metro quadrado de área de terreno com manutenção irregular por falta de roço e de capina ou por disposição inadequada de resíduos;\nVII - 1,0 (uma) Unidade Fiscal Municipal - UFM por metro quadrado de área de terreno limpo pelo Município;\n.....................................................................................................\".\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 17 de setembro de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 51414 LEI Nº 5.703, DE 18 DE SETEMBRO DE 2026 ALTERA A LEI MUNICIPAL Nº 4.426, DE 13 DE OUTUBRO DE 2010, PARA INSTITUIR FORMALMENTE O PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° A Lei Municipal n° 4.426, de 13 de outubro de 2010, passa a vigorar acrescida dos arts. 16-A, 16-B, 16-C e 16-D, com a seguinte redação:\n\"CAPÍTULO III - DO PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE\nArt. 16-A. Fica instituído, no âmbito do Município de Parauapebas, em atenção ao disposto nesta Lei, o Programa Habitacional de Interesse Social Lar da Nossa Gente, destinado à promoção do direito social à moradia digna às famílias de baixa renda, em consonância com a política urbana e habitacional do Município.\nParágrafo único. O Programa Lar da Nossa Gente integra a Política Municipal de Habitação de Interesse Social e vincula-se aos objetivos, princípios e diretrizes estabelecidos na Lei Municipal nº 4.386, de 26 de agosto de 2009, especialmente no que se refere:\nI - à garantia do acesso à moradia digna como direito social fundamental;\nII - à redução do déficit habitacional quantitativo e qualitativo;\nIII - à priorização do atendimento às famílias de baixa renda;\nIV - à promoção da função social da cidade e da propriedade urbana;\nV - à utilização de instrumentos e recursos do Fundo Municipal de Habitação de Interesse Social.\nArt. 16-B. O Programa Lar da Nossa Gente tem como objetivos:\nI - viabilizar a produção, aquisição, requalificação ou regularização de unidades habitacionais de interesse social;\nII - assegurar o acesso à moradia às famílias em situação de vulnerabilidade socioeconômica;\nIII - promover a inclusão social, a melhoria da qualidade de vida e o desenvolvimento urbano sustentável;\nIV - garantir a efetividade da política pública habitacional mediante a transferência da propriedade das unidades habitacionais aos beneficiários finais.\nArt. 16-C. Fica o Poder Executivo Municipal expressamente autorizado a promover a doação e a consequente transferência da propriedade das unidades habitacionais ou lotes urbanizados produzidos, adquiridos ou financiados no âmbito do Programa Lar da Nossa Gente aos seus beneficiários finais.\n§ 1º A alienação dos bens imóveis públicos de que trata o caput deste artigo dar-se-á sob a forma de doação, com fundamento no art. 76, inciso I, alínea 'f', da Lei Federal nº 14.133, de 1º de abril de 2021, que admite a alienação de bens imóveis públicos a pessoas físicas enquadradas em programas habitacionais de interesse social, conforme legislação específica.\n§ 2º A doação das unidades habitacionais observará, obrigatoriamente, a finalidade do programa, sendo vedada a sua utilização para fins diversos daqueles previstos na política habitacional municipal.\n§ 3º As doações serão realizadas mediante Termo Administrativo, conforme disposto no art. 221, inciso V, da Lei nº 6.015, de 1973, e poderão conter cláusulas resolutivas, de inalienabilidade, impenhorabilidade e incomunicabilidade, pelo prazo e condições definidos em regulamento próprio, como forma de assegurar a função social da moradia e a permanência do beneficiário no imóvel, observado, quando aplicável, o prazo mínimo de restrição previsto no § 3º do art. 2º desta Lei.\n§ 4º Decorrido o prazo para o cumprimento dos encargos mencionados no § 3º deste artigo, sem qualquer manifestação do Município, fica o beneficiário autorizado a requerer, perante o Oficial de Registro de Imóveis competente, o cancelamento das cláusulas restritivas, independentemente de nova autorização ou manifestação do Município, observada a legislação aplicável.\n§ 5º As transmissões de propriedade decorrentes das doações realizadas no âmbito do Programa Habitacional de Interesse Social Lar da Nossa Gente poderão enquadrar-se na hipótese de isenção do Imposto sobre Transmissão Causa Mortis e Doação - ITCMD prevista no art. 3º, inciso VI, da Lei Estadual nº 5.529, de 5 de janeiro de 1989, observadas as exigências da legislação estadual e a competência da autoridade fazendária estadual.\nArt. 16-D. A seleção dos beneficiários do Programa Lar da Nossa Gente observará critérios socioeconômicos e os procedimentos definidos nesta Lei e nos decretos regulamentadores do Poder Executivo.\"\nArt. 2° Esta Lei entrará em vigor na data de sua publicação.\nParauapebas/PA, 18 de setembro de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 51415 DECRETO DECRETO Nº 1611, DE 18 DE SETEMBRO DE 2026 Homologa o resultado da avaliação de desempenho funcional de servidor público.\nO PREFEITO DE PARAUAPEBAS, Estado do Pará, República Federativa do Brasil, no uso das atribuições constitucionais e legais e;\nCONSIDERANDO o disposto no Parecer final da Comissão de Desenvolvimento Funcional, Decreto nº 1690, de 04 de fevereiro de 2025, quanto à avaliação do estágio probatório e/ou evolução funcional;\nCONSIDERANDO o disposto no art. 4º do Decreto nº 265, de 24 de junho de 2004;\nDECRETA:\nArt.1º Fica homologado o resultado da avaliação de desempenho funcional que indeferiu a progressão funcional da servidora Ralzileida Mitilene Nazaré da Silva, ocupante do cargo de provimento efetivo de Técnico de Enfermagem, matrícula nº 2355, do quadro permanente de pessoal da Prefeitura de Parauapebas.\nParágrafo único. A avaliação da servidora foi realizada no período de 12/03/2023 a 11/03/2026.\nArt. 2º Este Decreto entra em vigor na data de sua publicação.\nParauapebas-PA, 18 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.703, de 18 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05702",
+   "short": "Lei 5702/2026",
+   "title": "Lei nº 5.702, de 17 de setembro de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4958",
+   "first_law": "lei-2026-05702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-23",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4958/lei-5.702-2026_-_altera_a_lei_no_4.925-2020_dispoe_sobre_a_proibicao_de_queimadas.pdf",
+     "sha256": "cf83d317f376013c9368902289bd062c70415382b7fab65ff709c76da8ed084b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.702, DE 17 DE SETEMBRO DE 2026.\nALTERA A LEI Nº 4.925, DE 22 DE DEZEMBRO DE 2020, QUE DISPÕE SOBRE A PROIBIÇÃO DE QUEIMADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei n° 4.925, de 22 de dezembro de 2020, passa a vigorar com as seguintes alterações:\n\"Art. 16. .......................................................................................\n.....................................................................................................\nV - 1,5 (uma vírgula cinco) Unidade Fiscal Municipal - UFM por metro quadrado queimado de imóvel em área urbana;\nVI - 0,5 (zero vírgula cinco) Unidade Fiscal Municipal - UFM por metro quadrado de área de terreno com manutenção irregular por falta de roço e de capina ou por disposição inadequada de resíduos;\nVII - 1,0 (uma) Unidade Fiscal Municipal - UFM por metro quadrado de área de terreno limpo pelo Município;\n.....................................................................................................\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 17 de setembro de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:01076339 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 4  DIÁRIO OFICIAL Nº 1438 Quarta-feira, 23 DE SETEMBRO DE 2026 PROCURADORIA GERAL DO MUNICÍPIO PROCURADORIA ADMINISTRATIVA LEI LEI Nº 5.702, DE 17 DE SETEMBRO DE 2026 ALTERA A LEI Nº 4.925, DE 22 DE DEZEMBRO DE 2020, QUE DISPÕE SOBRE A PROIBIÇÃO DE QUEIMADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei n° 4.925, de 22 de dezembro de 2020, passa a vigorar com as seguintes alterações:\n\"Art. 16. .......................................................................................\n.....................................................................................................\nV - 1,5 (uma vírgula cinco) Unidade Fiscal Municipal - UFM por metro quadrado queimado de imóvel em área urbana;\nVI - 0,5 (zero vírgula cinco) Unidade Fiscal Municipal - UFM por metro quadrado de área de terreno com manutenção irregular por falta de roço e de capina ou por disposição inadequada de resíduos;\nVII - 1,0 (uma) Unidade Fiscal Municipal - UFM por metro quadrado de área de terreno limpo pelo Município;\n.....................................................................................................\".\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 17 de setembro de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 51414 LEI Nº 5.703, DE 18 DE SETEMBRO DE 2026 ALTERA A LEI MUNICIPAL Nº 4.426, DE 13 DE OUTUBRO DE 2010, PARA INSTITUIR FORMALMENTE O PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° A Lei Municipal n° 4.426, de 13 de outubro de 2010, passa a vigorar acrescida dos arts. 16-A, 16-B, 16-C e 16-D, com a seguinte redação:\n\"CAPÍTULO III - DO PROGRAMA HABITACIONAL DE INTERESSE SOCIAL LAR DA NOSSA GENTE\n"
+      },
+      "art-0016-a": {
+       "label": "Art. 16-A",
+       "kind": "article",
+       "text": "Art. 16-A. Fica instituído, no âmbito do Município de Parauapebas, em atenção ao disposto nesta Lei, o Programa Habitacional de Interesse Social Lar da Nossa Gente, destinado à promoção do direito social à moradia digna às famílias de baixa renda, em consonância com a política urbana e habitacional do Município.\nParágrafo único. O Programa Lar da Nossa Gente integra a Política Municipal de Habitação de Interesse Social e vincula-se aos objetivos, princípios e diretrizes estabelecidos na Lei Municipal nº 4.386, de 26 de agosto de 2009, especialmente no que se refere:\nI - à garantia do acesso à moradia digna como direito social fundamental;\nII - à redução do déficit habitacional quantitativo e qualitativo;\nIII - à priorização do atendimento às famílias de baixa renda;\nIV - à promoção da função social da cidade e da propriedade urbana;\nV - à utilização de instrumentos e recursos do Fundo Municipal de Habitação de Interesse Social.\n"
+      },
+      "art-0016-b": {
+       "label": "Art. 16-B",
+       "kind": "article",
+       "text": "Art. 16-B. O Programa Lar da Nossa Gente tem como objetivos:\nI - viabilizar a produção, aquisição, requalificação ou regularização de unidades habitacionais de interesse social;\nII - assegurar o acesso à moradia às famílias em situação de vulnerabilidade socioeconômica;\nIII - promover a inclusão social, a melhoria da qualidade de vida e o desenvolvimento urbano sustentável;\nIV - garantir a efetividade da política pública habitacional mediante a transferência da propriedade das unidades habitacionais aos beneficiários finais.\n"
+      },
+      "art-0016-c": {
+       "label": "Art. 16-C",
+       "kind": "article",
+       "text": "Art. 16-C. Fica o Poder Executivo Municipal expressamente autorizado a promover a doação e a consequente transferência da propriedade das unidades habitacionais ou lotes urbanizados produzidos, adquiridos ou financiados no âmbito do Programa Lar da Nossa Gente aos seus beneficiários finais.\n§ 1º A alienação dos bens imóveis públicos de que trata o caput deste artigo dar-se-á sob a forma de doação, com fundamento no art. 76, inciso I, alínea 'f', da Lei Federal nº 14.133, de 1º de abril de 2021, que admite a alienação de bens imóveis públicos a pessoas físicas enquadradas em programas habitacionais de interesse social, conforme legislação específica.\n§ 2º A doação das unidades habitacionais observará, obrigatoriamente, a finalidade do programa, sendo vedada a sua utilização para fins diversos daqueles previstos na política habitacional municipal.\n§ 3º As doações serão realizadas mediante Termo Administrativo, conforme disposto no art. 221, inciso V, da Lei nº 6.015, de 1973, e poderão conter cláusulas resolutivas, de inalienabilidade, impenhorabilidade e incomunicabilidade, pelo prazo e condições definidos em regulamento próprio, como forma de assegurar a função social da moradia e a permanência do beneficiário no imóvel, observado, quando aplicável, o prazo mínimo de restrição previsto no § 3º do art. 2º desta Lei.\n§ 4º Decorrido o prazo para o cumprimento dos encargos mencionados no § 3º deste artigo, sem qualquer manifestação do Município, fica o beneficiário autorizado a requerer, perante o Oficial de Registro de Imóveis competente, o cancelamento das cláusulas restritivas, independentemente de nova autorização ou manifestação do Município, observada a legislação aplicável.\n§ 5º As transmissões de propriedade decorrentes das doações realizadas no âmbito do Programa Habitacional de Interesse Social Lar da Nossa Gente poderão enquadrar-se na hipótese de isenção do Imposto sobre Transmissão Causa Mortis e Doação - ITCMD prevista no art. 3º, inciso VI, da Lei Estadual nº 5.529, de 5 de janeiro de 1989, observadas as exigências da legislação estadual e a competência da autoridade fazendária estadual.\n"
+      },
+      "art-0016-d": {
+       "label": "Art. 16-D",
+       "kind": "article",
+       "text": "Art. 16-D. A seleção dos beneficiários do Programa Lar da Nossa Gente observará critérios socioeconômicos e os procedimentos definidos nesta Lei e nos decretos regulamentadores do Poder Executivo.\"\nArt. 2° Esta Lei entrará em vigor na data de sua publicação.\nParauapebas/PA, 18 de setembro de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 51415 DECRETO DECRETO Nº 1611, DE 18 DE SETEMBRO DE 2026 Homologa o resultado da avaliação de desempenho funcional de servidor público.\nO PREFEITO DE PARAUAPEBAS, Estado do Pará, República Federativa do Brasil, no uso das atribuições constitucionais e legais e;\nCONSIDERANDO o disposto no Parecer final da Comissão de Desenvolvimento Funcional, Decreto nº 1690, de 04 de fevereiro de 2025, quanto à avaliação do estágio probatório e/ou evolução funcional;\nCONSIDERANDO o disposto no art. 4º do Decreto nº 265, de 24 de junho de 2004;\nDECRETA:\nArt.1º Fica homologado o resultado da avaliação de desempenho funcional que indeferiu a progressão funcional da servidora Ralzileida Mitilene Nazaré da Silva, ocupante do cargo de provimento efetivo de Técnico de Enfermagem, matrícula nº 2355, do quadro permanente de pessoal da Prefeitura de Parauapebas.\nParágrafo único. A avaliação da servidora foi realizada no período de 12/03/2023 a 11/03/2026.\nArt. 2º Este Decreto entra em vigor na data de sua publicação.\nParauapebas-PA, 18 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.702, de 17 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05695",
+   "short": "Lei 5695/2026",
+   "title": "Lei nº 5.695, de 14 de agosto de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4949",
+   "first_law": "lei-2026-05695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-20",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4949/lei_no_5.695_de_14_de_agosto_de_2026_-_ass.pdf",
+     "sha256": "b40a006c67c3d93e7eb933e0a78cfbad018b6c289132fc5fbf492800361d0890",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.695, DE 14 DE AGOSTO DE 2026 DISPÕE SOBRE DIRETRIZES PARA O PROGRAMA MUNICIPAL DE RESSOCIALIZAÇÃO DE PESSOAS EM CUMPRIMENTO DE PENA E EGRESSOS DO SISTEMA PRISIONAL E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam instituídas, no âmbito do Município, diretrizes para o Programa Municipal de Ressocialização de Pessoas em Cumprimento de Pena e Egressos do Sistema Prisional, com a finalidade de promover a reintegração social por meio do trabalho, da educação, do esporte e do acompanhamento psicossocial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa tem como objetivos:\nI - reduzir a reincidência criminal;\nII - promover a inclusão social e a dignidade da pessoa humana;\nIII - ampliar oportunidades de qualificação profissional e inserção no mercado de trabalho;\nIV - fortalecer a segurança pública por meio de ações preventivas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa terá como público prioritário:\nI - pessoas em cumprimento de pena em regime aberto ou semiaberto;\nCEP: 68.515-000\nII - egressos do sistema prisional;\nIII - indivíduos condenados por infrações de menor potencial ofensivo ou crimes praticados sem violência ou grave ameaça, mediante avaliação dos órgãos competentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Constituem diretrizes do Programa:\nI - oferta de cursos de capacitação profissional;\nII - incentivo à inserção no mercado de trabalho;\nIII - desenvolvimento de atividades esportivas e educacionais;\nIV - acompanhamento psicológico e social;\nV - apoio à regularização documental e orientação jurídica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá firmar parcerias, convênios, acordos de cooperação ou instrumentos congêneres, em termos cooperativos, com órgãos públicos e entidades privadas, para a implementação das diretrizes previstas nesta Lei, observadas a legislação aplicável, a autonomia dos órgãos envolvidos e a conveniência administrativa.\nParágrafo único. As parcerias de que trata o caput poderão envolver, entre outros, órgãos do sistema de justiça, órgãos responsáveis pela administração penitenciária, o Sistema Nacional de Emprego, empresas privadas e organizações da sociedade civil, sem prejuízo de outros parceiros compatíveis com os objetivos desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os contratos administrativos ou terceirizados celebrados pelo Município de Parauapebas terão cláusula prevendo percentual, a ser estabelecido pelo Poder Executivo, destinado à contratação de beneficiários do Programa Municipal de Ressocialização de Pessoas em Cumprimento de Pena e Egressos do Sistema Prisional.\nParágrafo único. O disposto no caput será aplicado conforme a natureza do contrato e os critérios definidos pelo Poder Executivo.\nCEP: 68.515-000\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo poderá estabelecer incentivos institucionais para empresas que aderirem ao Programa, na forma da legislação vigente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A execução do Programa observará a legislação vigente, especialmente a Lei de Execução Penal, no que se refere ao trabalho de pessoas privadas de liberdade.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data de sua publicação.\nParauapebas, 14 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.695, de 14 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05694",
+   "short": "Lei 5694/2026",
+   "title": "Lei nº 5.694, de 14 de agosto de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4948",
+   "first_law": "lei-2026-05694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-20",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4948/lei_no_5.694_de_14_de_agosto_de_2026_-_ass.pdf",
+     "sha256": "7a49a3353c52a9ff984769a059e4fc30d9cd3ed1cb5633fb5bafd9e05b940c93",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.694, DE 14 DE AGOSTO DE 2026 DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO MÉDICA DE CARAJÁS (AMC).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o Título de Utilidade Pública Municipal à Associação Médica de Carajás (AMC), em reconhecimento pelos relevantes serviços prestados ao município de Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas, 14 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.694, de 14 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05679",
+   "short": "Lei 5679/2026",
+   "title": "Lei nº 5.679, de 6 de julho de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4901",
+   "first_law": "lei-2026-05679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-13",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4901/lei_no_5.679-2026_-_institui_programa_de_densenvolvimento_economico_sustentavel_e_cria_fumdec_e_ceprodepa.pdf",
+     "sha256": "3249bcfc72d6d15a3e3c926a7a667d6d42eb9a9b1a4714240b430d0ac515fab9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.679, DE 6 DE JULHO DE 2026.\nINSTITUI O PROGRAMA DE DESENVOLVIMENTO ECONÔMICO SUSTENTÁVEL, BIOTECNOLÓGICO E DE INOVAÇÃO DO MUNICÍPIO DE PARAUAPEBAS, CRIA O FUNDO MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO - FUMDEC, O CONSELHO EXECUTIVO DO PROGRAMA DE DESENVOLVIMENTO ECONÔMICO - CEPRODEPA E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído o Programa de Desenvolvimento Econômico Sustentável, Biotecnológico e de Inovação, com a finalidade de fomentar o desenvolvimento econômico do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa abrange:\nI - distritos industriais;\nII - polos produtivos;\nIII - o Centro de Oportunidades de Negócios de Parauapebas - CONEP;\nIV - demais áreas destinadas ao desenvolvimento econômico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS INSTRUMENTOS\nArt. 3º O Poder Executivo fica autorizado a outorgar concessão de direito real de uso de bens imóveis públicos destinados ao Programa, pelo prazo de até cinco anos, prorrogáveis pelo mesmo período, mediante interesse público devidamente justificado.\n§ 1º A concessão dependerá de:\nI - análise de viabilidade técnica e econômica;\nII - potencial de geração de emprego e renda;\nIII - atendimento às exigências ambientais e urbanísticas.\n§ 2º O descumprimento das obrigações implicará revogação da concessão, assegurados o contraditório e ampla defesa.\n§ 3º Regulamento disporá sobre critérios, procedimentos e condições.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA GOVERNANÇA\nArt. 4º Fica criado o Conselho Executivo do Programa de Desenvolvimento Econômico - CEPRODEPA, que terá a seguinte constituição, sob a presidência do primeiro:\nI - Prefeito;\nII - Secretário Municipal de Desenvolvimento;\nIII - Diretor Administrativo de Desenvolvimento;\nIV - Diretor Técnico;\nV - Diretor Técnico-científico;\nVI - um Representante da Associação Comercial e Industrial de Parauapebas.\n§ 1º Os membros do CEPRODEPA terão mandato de três anos, podendo ser reconduzidos uma única vez para novo mandato de igual período.\n§ 2º Os membros do CEPRODEPA deverão, obrigatoriamente, ser domiciliados no Município de Parauapebas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Tanto a constituição do CEPRODEPA bem como a substituição de seus membros, deverão ser formalizadas através de decreto do Executivo, depois de indicação da própria entidade de classe ou órgão.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ao CEPRODEPA compete auxiliar o Executivo no cumprimento dos objetivos desta Lei.\nParágrafo único. As decisões do CEPRODEPA serão tomadas pela maioria de votos de seus membros.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os trabalhos do CEPRODEPA serão coordenados pelo seu Presidente -Prefeito Municipal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O CEPRODEPA reunir-se-á ordinariamente a cada noventa dias e extraordinariamente sempre que convocado pelo seu Presidente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os membros do CEPRODEPA não perceberão remuneração de qualquer natureza pelos serviços prestados, os quais ficam declarados como de caráter público relevante para o Município.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO FUNDO MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO\nArt. 10. Fica instituído o Fundo Municipal de Desenvolvimento Econômico - FUMDEC, vinculado à Secretaria Municipal de Desenvolvimento, em conformidade com as disposições desta Lei.\nParágrafo único. O Fundo Municipal de Desenvolvimento Econômico - FUMDEC, será gerido pelo Conselho Executivo do Programa de Desenvolvimento Econômico de Parauapebas - CEPRODEPA e tem por objetivo proporcionar recursos e meios para o desenvolvimento de programas, projetos e ações voltados para a política desenvolvimento econômico, empresarial e de empreendedorismo no Município de Parauapebas, além de proporcionar melhor estruturação para a Secretaria Municipal de Desenvolvimento.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Constituem recursos do Fundo Municipal de Desenvolvimento Econômico:\nI - dotações consignadas no orçamento municipal para a política desenvolvimento econômico, empresarial e de empreendedorismo;\nII - contribuições, subvenções e auxílios federais, estaduais e municipais;\nIII - recursos oriundos da celebração de acordos, contratos, consórcios e convênios celebrados entre o Município e instituições públicas e privadas, cuja execução seja de competência da Secretaria Municipal de Desenvolvimento, observadas as obrigações contidas nos respectivos instrumentos;\nIV - recursos oriundos da arrecadação de multas originadas pelo descumprimento de contrapartidas de empreendimentos beneficiários de incentivos municipais, previstos na legislação ou oriundos de decisão judicial, de termos de ajuste de conduta ou similares;\nV - recursos oriundos de promoções com finalidades específicas de aplicação em ações ligadas ao desenvolvimento econômico local e sustentável;\nVI - doações, auxílios, contribuições e legados, seja em importância, valores, bens móveis e imóveis que venha a receber de pessoas físicas ou jurídicas ou de organismos públicos e privados, nacionais e internacionais;\nVII - rendas eventuais, inclusive as resultantes de depósitos e aplicação de capitais;\nVIII - compensações financeiras, advindas de projetos de doação ou incentivos municipais para empreendimentos beneficiários com base nos termos de ajustamento de conduta;\nIX - outros recursos que, por sua natureza, possam ser destinados ao Fundo Municipal de Desenvolvimento Econômico.\n§ 1º As receitas descritas neste artigo serão depositadas, obrigatoriamente, em conta especial a ser aberta e mantida em agência de estabelecimento oficial de crédito instalada no Município.\n§ 2º Os recursos do fundo poderão ser aplicados no mercado de capitais, quando não estiverem sendo utilizados na consecução de suas finalidades, objetivando o aumento de suas receitas, cujos resultados serão revertidos a ele.\n§ 3º O saldo financeiro positivo do Fundo Municipal de Desenvolvimento Econômico, apurado ao final de cada exercício financeiro, será transferido para o exercício seguinte, a crédito do mesmo Fundo.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A Secretaria Municipal de Desenvolvimento será responsável pela execução, coordenação e gestão do Programa.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A execução das ações previstas nesta Lei ficará condicionada à disponibilidade orçamentária e financeira do Município, observadas as disposições da Lei Complementar Federal nº 101, de 2000.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O Poder Executivo regulamentará esta Lei no que couber, por meio de decreto.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:010763391 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1379  9 Segunda-feira, 13 DE JULHO DE 2026 Beira Rio II Quadra 33, Lote 14 7214 360,00 m2 Beira Rio II Quadra 33, Lote 15 7215 356,536m2 Beira Rio II Quadra 33, Lote 16 7216 360,00 m2 Beira Rio II Quadra 33, Lote 17 7217 360,00 m2 Beira Rio II Quadra 33, Lote 18 7218 360,00 m2 Beira Rio II Quadra 33, Lote 19 7219 360,00 m2 Beira Rio II Quadra 33, Lote 20 7220 360,00 m2 Área total quadra 7.186,14 m2 Protocolo: 49393 LEI Nº 5.679, DE 6 DE JULHO DE 2026 INSTITUI O PROGRAMA DE DESENVOLVIMENTO ECONÔMICO SUSTENTÁVEL, BIOTECNOLÓGICO E DE INOVAÇÃO DO MUNICÍPIO DE PARAUAPEBAS, CRIA O FUNDO MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO - FUMDEC, O CONSELHO EXECUTIVO DO PROGRAMA DE DESENVOLVIMENTO ECONÔMICO - CEPRODEPA E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nCAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído o Programa de Desenvolvimento Econômico Sustentável, Biotecnológico e de Inovação, com a finalidade de fomentar o desenvolvimento econômico do Município.\nArt. 2º O Programa abrange:\nI - distritos industriais;\nII - polos produtivos;\nIII - o Centro de Oportunidades de Negócios de Parauapebas - CONEP;\nIV - demais áreas destinadas ao desenvolvimento econômico.\nCAPÍTULO II DOS INSTRUMENTOS\nArt. 3º O Poder Executivo fica autorizado a outorgar concessão de direito real de uso de bens imóveis públicos destinados ao Programa, pelo prazo de até cinco anos, prorrogáveis pelo mesmo período, mediante interesse público devidamente justificado.\n§ 1º A concessão dependerá de:\nI - análise de viabilidade técnica e econômica;\nII - potencial de geração de emprego e renda;\nIII - atendimento às exigências ambientais e urbanísticas.\n§ 2º O descumprimento das obrigações implicará revogação da concessão, assegurados o contraditório e ampla defesa.\n§ 3º Regulamento disporá sobre critérios, procedimentos e condições.\nCAPÍTULO III DA GOVERNANÇA\nArt. 4º Fica criado o Conselho Executivo do Programa de Desenvolvimento Econômico - CEPRODEPA, que terá a seguinte constituição, sob a presidência do primeiro:\nI - Prefeito;\nII - Secretário Municipal de Desenvolvimento;\nIII - Diretor Administrativo de Desenvolvimento;\nIV - Diretor Técnico;\nV - Diretor Técnico-científico;\nVI - um Representante da Associação Comercial e Industrial de Parauapebas.\n§ 1º Os membros do CEPRODEPA terão mandato de três anos, podendo ser reconduzidos uma única vez para novo mandato de igual período.\n§ 2º Os membros do CEPRODEPA deverão, obrigatoriamente, ser domiciliados no Município de Parauapebas.\nArt. 5º Tanto a constituição do CEPRODEPA bem como a substituição de seus membros, deverão ser formalizadas através de decreto do Executivo, depois de indicação da própria entidade de classe ou órgão.\nArt. 6º Ao CEPRODEPA compete auxiliar o Executivo no cumprimento dos objetivos desta Lei.\nParágrafo único. As decisões do CEPRODEPA serão tomadas pela maioria de votos de seus membros.\nArt. 7º Os trabalhos do CEPRODEPA serão coordenados pelo seu Presidente -Prefeito Municipal.\nArt. 8º O CEPRODEPA reunir-se-á ordinariamente a cada noventa dias e extraordinariamente sempre que convocado pelo seu Presidente.\nArt. 9º Os membros do CEPRODEPA não perceberão remuneração de qualquer natureza pelos serviços prestados, os quais ficam declarados como de caráter público relevante para o Município.\nCAPÍTULO IV DO FUNDO MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO\nArt. 10. Fica instituído o Fundo Municipal de Desenvolvimento Econômico - FUMDEC, vinculado à Secretaria Municipal de Desenvolvimento, em conformidade com as disposições desta Lei.\nParágrafo único. O Fundo Municipal de Desenvolvimento Econômico - FUMDEC, será gerido pelo Conselho Executivo do Programa de Desenvolvimento Econômico de Parauapebas - CEPRODEPA e tem por objetivo proporcionar recursos e meios para o desenvolvimento de programas, projetos e ações voltados para a política desenvolvimento econômico, empresarial e de empreendedorismo no Município de Parauapebas, além de proporcionar melhor estruturação para a Secretaria Municipal de Desenvolvimento.\nArt. 11. Constituem recursos do Fundo Municipal de Desenvolvimento Econômico:\nI - dotações consignadas no orçamento municipal para a política desenvolvimento econômico, empresarial e de empreendedorismo;\nII - contribuições, subvenções e auxílios federais, estaduais e municipais;\nIII - recursos oriundos da celebração de acordos, contratos, consórcios e convênios celebrados entre o Município e instituições públicas e privadas, cuja execução seja de competência da Secretaria Municipal de Desenvolvimento, observadas as obrigações contidas nos respectivos instrumentos;\nIV - recursos oriundos da arrecadação de multas originadas pelo descumprimento de contrapartidas de empreendimentos beneficiários de incentivos municipais, previstos na legislação ou oriundos de decisão judicial, de termos de ajuste de conduta ou similares;\nV - recursos oriundos de promoções com finalidades específicas de aplicação em ações ligadas ao desenvolvimento econômico local e sustentável;\nVI - doações, auxílios, contribuições e legados, seja em importância, valores, bens móveis e imóveis que venha a receber de pessoas físicas ou jurídicas ou de organismos públicos e privados, nacionais e internacionais;\nVII - rendas eventuais, inclusive as resultantes de depósitos e aplicação de capitais;\nVIII - compensações financeiras, advindas de projetos de doação ou incentivos municipais para empreendimentos beneficiários com base nos termos de ajustamento de conduta;\nIX - outros recursos que, por sua natureza, possam ser destinados ao Fundo Municipal de Desenvolvimento Econômico.\n§ 1º As receitas descritas neste artigo serão depositadas, obrigatoriamente, em conta especial a ser aberta e mantida em agência de estabelecimento oficial de crédito instalada no Município.\n§ 2º Os recursos do fundo poderão ser aplicados no mercado de capitais, quando não estiverem sendo utilizados na consecução de suas finalidades, objetivando o aumento de suas receitas, cujos resultados serão revertidos a ele.\n§ 3º O saldo financeiro positivo do Fundo Municipal de Desenvolvimento Econômico, apurado ao final de cada exercício financeiro, será transferido para o exercício seguinte, a crédito do mesmo Fundo.\nArt. 12. A Secretaria Municipal de Desenvolvimento será responsável pela execução, coordenação e gestão do Programa.\nArt. 13. A execução das ações previstas nesta Lei ficará condicionada à disponibilidade orçamentária e financeira do Município, observadas as disposições da Lei Complementar Federal nº 101, de 2000.\nArt. 14. O Poder Executivo regulamentará esta Lei no que couber, por meio de decreto.\nArt. 15. Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.679, de 6 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05677",
+   "short": "Lei 5677/2026",
+   "title": "Lei nº 5.677, de 6 de julho de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4899",
+   "first_law": "lei-2026-05677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-13",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4899/lei_no_5.677-2026_-_revoga_a_lei_no_4.435-2010_-_poder_executivo_realizar_doacao_de_bem_imovel_dominical.pdf",
+     "sha256": "6ec31fe924043a82bcf4288dd4a2ba48e7518001894748ee359446a1482473b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.677, DE 6 DE JULHO DE 2026.\nREVOGA A LEI Nº 4.435, DE 7 DE DEZEMBRO DE 2010, QUE AUTORIZA O PODER EXECUTIVO A REALIZAR DOAÇÃO DE BEM IMÓVEL DOMINICAL À CÂMARA MUNICIPAL DE PARAUAPEBAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogada a Lei nº 4.435, de 7 de dezembro de 2010, que autoriza o Poder Executivo a realizar doação de bem imóvel dominical à Câmara Municipal de Parauapebas, resguardando-se todos os efeitos já constituídos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:01076339140 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 8  DIÁRIO OFICIAL Nº 1379 Segunda-feira, 13 DE JULHO DE 2026\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Consideram-se embaraço à fiscalização, sem prejuízo de outras hipóteses previstas nesta Lei, as seguintes condutas:\nI - embaraçar a ação de servidor no exercício de suas funções, visando a dificultar, retardar, impedir, restringir ou burlar os trabalhos de fiscalização;\nII - desacatar, intimidar, ameaçar, agredir, tentar subornar o servidor;\nIII - omitir elementos informativos sobre composição centesimal e tecnológica do processo de fabricação;\nIV - simular a legalidade de matérias-primas, de ingredientes ou de produtos de origem desconhecida;\nV - construir, ampliar ou reformar instalações sem a prévia aprovação do Serviço de Inspeção Municipal;\nVI - utilizar, substituir, subtrair ou remover, total ou parcialmente, matéria-prima, produto, rótulo ou embalagem, apreendidos pelo Serviço de Inspeção Municipal e mantidos sob a guarda do estabelecimento;\nVII - prestar ou apresentar informações, declarações ou documentos falsos ou inexatos perante o órgão fiscalizador, referente à quantidade, à qualidade e à procedência das matérias-primas, dos ingredientes e dos produtos, ou cometer qualquer sonegação de informação que, direta ou indiretamente, interesse ao Serviço de Inspeção Municipal e ao consumidor;\nVIII - fraudar documentos oficiais;\nIX - fraudar registros sujeitos à verificação pelo Serviço de Inspeção Municipal;\nX - não cumprir os prazos estabelecidos em seus programas de autocontrole, bem como nos documentos expedidos ao Serviço de Inspeção Municipal, em atendimento a planos de ação, fiscalizações, autuações, intimações ou notificações; e\nXI - não realizar o recolhimento de produtos que possam incorrer em risco à saúde ou aos interesses do consumidor.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Os recursos financeiros arrecadados em decorrência da cobrança de multas no âmbito do SIM:\nI - devem ser aplicados exclusivamente na melhoria, modernização, expansão, realização dos serviços de inspeção e fiscalização e de outras atividades do SIM;\nII - podem ser destinados a fundos ou reservas financeiras para a aquisição de infraestrutura para o serviço.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Ficará a cargo do Serviço de Inspeção Municipal fazer cumprir esta Lei e os seus regulamentos, que deverão ser editados posteriormente, por meio de decreto.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Fica revogada a Lei nº 4.274, de 29 de abril de 2004.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal ANEXO ÚNICO Natureza da infração Classificação dos agentes Pessoa física Microempreendedor Individual (MEI)1 Microempresa (ME)2 Empresa de Pequeno Porte (EPP) 3 Média Empresa 4 Demais estabelecimentos Valores em UFM (Unidades Fiscais do Município) Mínimo Máximo Mínimo Máximo Mínimo Máximo Mínimo Máximo Mínimo Máximo Mínimo Máximo Leve 5,00 UFM 13,46 UFM 5,00 UFM 13,46 UFM 27,00 UFM 81,00 UFM 54,00 UFM 81,00 UFM 81,00 UFM 161,55 UFM 81,00 UFM 269,25 UFM Moderada 13,52 UFM 53,85 UFM 13,52 UFM 53,85 UFM 81,00 UFM 134,63 UFM 81,00 UFM 269,25 UFM 161,60 UFM 430,80 UFM 269,31 UFM 807,75 UFM Grave 53,90 UFM 269,25 UFM 53,90 UFM 134,63 UFM 134,63 UFM 269,25 UFM 269,31 UFM 538,50 UFM 430,86 UFM 1077,00 UFM 808,00 UFM 2692,00 UFM Gravíssima 269,31 UFM 2692,00 UFM 134,68 UFM 269,25 UFM 269,31 UFM 538,50 UFM 538,56 UFM 1615,00 UFM 1077.06 UFM 2692.51 UFM 2692,00 UFM 8.000 UFM 1. § 1º do art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006.\n2. Inciso I do caput do art. 3º da Lei Complementar nº 123, de 14 de dezembro de 2006.\n3. Inciso II do caput do art. 3º da Lei Complementar nº 123, de 14 de dezembro de 2006.\n4. Conforme classificação do Banco Nacional de Desenvolvimento Econômico e Social (BNDES).\nProtocolo: 49391 LEI Nº 5.677, DE 6 DE JULHO DE 2026 REVOGA A LEI Nº 4.435, DE 7 DE DEZEMBRO DE 2010, QUE AUTORIZA O PODER EXECUTIVO A REALIZAR DOAÇÃO DE BEM IMÓVEL DOMINICAL À CÂMARA MUNICIPAL DE PARAUAPEBAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica revogada a Lei nº 4.435, de 7 de dezembro de 2010, que autoriza o Poder Executivo a realizar doação de bem imóvel dominical à Câmara Municipal de Parauapebas, resguardando-se todos os efeitos já constituídos.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 49392 LEI Nº 5.678, DE 6 DE JULHO DE 2026 AUTORIZA O PODER EXECUTIVO A REALIZAR A CESSÃO DE USO DE BEM IMÓVEL À CÂMARA MUNICIPAL DE PARAUAPEBAS, PARA FINS DE AFETAÇÃO AO SERVIÇO LEGISLATIVO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica autorizada a cessão de uso dos bens imóveis localizados na quadra 33, lotes 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 e 20, bairro Beira Rio II, todos registrados no Cartório de Registro de Imóveis da Comarca de Parauapebas, Estado do Pará, cujos números de matrícula estão identificados no Anexo Único desta Lei, com área total de 7.186,14 m2 (sete mil, cento e oitenta e seis metros quadrados e quatorze decímetros quadrados), para a Câmara Municipal de Parauapebas, inscrita no CNPJ sob o nº 22.938.658-0001/81.\nParágrafo único. A cessão de uso a que se refere o caput deste artigo deverá ser concretizada mediante a celebração de termo de cessão de uso, dispensada a realização de procedimento licitatório.\nArt. 2º Os bens imóveis a que se refere o art. 1º desta Lei ficam afetados para o serviço legislativo, devendo ser providenciada a averbação da afetação do bem e da edificação na matrícula do imóvel para fins de regularização patrimonial.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.677, de 6 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05675",
+   "short": "Lei 5675/2026",
+   "title": "Lei nº 5.675, de 6 de julho de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4892",
+   "first_law": "lei-2026-05675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-08",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4892/lei_n__5.675-2026_-_altera_a_lei_n__4.213-2001_compet_ncia_relacionada___prote__o_e_ao_bem-estar_animal_semma_3_1.pdf",
+     "sha256": "5abe1d7dd2412708ebbbe0a5df70d2d12b4ea9ffda4a89b9bd95fd3052a15ff1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.675, DE 6 DE JULHO DE 2026.\nALTERA A LEI Nº 4.213, DE 29 DE JUNHO DE 2001, PARA INCLUIR COMPETÊNCIA RELACIONADA À PROTEÇÃO E AO BEM-ESTAR ANIMAL E UNIDADE ADMINISTRATIVA NO ÂMBITO DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE E SUSTENTABILIDADE.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 37-E da Lei nº 4.213, de 29 de junho de 2001, passa a vigorar com a seguinte redação:\n\"Art. 37-E .............................................................................................\n.............................................................................................................\nXLI - promover a proteção, a defesa, o bem-estar e a garantia dos direitos dos animais, em consonância com os princípios constitucionais da tutela ambiental e com a legislação federal, estadual e municipal aplicável.\n.............................................................................................................\n§ 2º .......................................................................................................\nXVII - Coordenação de Proteção e Bem-Estar Animal.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A implementação das disposições previstas nesta Lei observará a legislação orçamentária vigente, não implicando, por si só, criação automática de cargos, funções ou aumento de despesa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:01076339140 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1376  3 Quarta-feira, 08 DE JULHO DE 2026 .\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI .\nLEI Nº 5.674, DE 6 DE JULHO DE 2026 INSTITUI A JORNADA SOCIAL MUNICIPAL DE PARAUAPEBAS PARA FORTALECIMENTO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituída a Jornada Social Municipal de Parauapebas, a ser realizada anualmente na terceira semana do mês de janeiro, com o objetivo de fortalecer o Sistema Único de Assistência Social - SUAS e promover a integração, a capacitação e a valorização das políticas públicas que compõem ou colaboram com a rede de proteção social do Município.\nArt. 2º A Jornada Social Municipal tem como finalidades:\nI - promover a formação continuada dos profissionais, gestores e técnicos que atuam na Política de Assistência Social e nos serviços vinculados à Secretaria Municipal de Assistência Social;\nII - estimular a articulação intersetorial entre as políticas públicas de assistência social, saúde, educação, trabalho, habitação, direitos humanos e afins;\nIII - fomentar o intercâmbio de experiências e boas práticas entre profissionais, conselhos, organizações da sociedade civil e órgãos públicos da esfera municipal, estadual ou federal;\nIV - fortalecer a gestão participativa e a corresponsabilidade social na execução das ações do SUAS;\nV - desenvolver temáticas pedagógicas voltadas à recomposição da aprendizagem, à responsabilidade social e à sustentabilidade das ações socioassistenciais.\nArt. 3º Durante a Jornada Social Municipal, serão realizadas atividades como:\nI - estudos, seminários, simpósios, workshops, conferências, encontros e oficinas temáticas;\nII - capacitações, painéis, mesas-redondas e eventos de integração técnica e institucional;\nIII - exposições, feiras de serviços e apresentação de projetos socioassistenciais;\nIV - eventos de formação intersetorial voltados à qualificação da gestão e à ampliação da rede de proteção social.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Secretaria Municipal de Assistência Social - SEMAS será responsável pela organização, coordenação e execução da Jornada Social Municipal, competindo-lhe:\nI - elaborar e executar a programação anual do evento;\nII - desenvolver e disponibilizar o material didático e pedagógico necessário às atividades;\nIII - realizar a contratação de capacitadores, palestrantes, facilitadores e demais profissionais envolvidos, observada a legislação vigente, especialmente as normas de licitações e contratos administrativos;\nIV - assegurar a ampla divulgação e a participação de profissionais e instituições que integrem ou colaborem com o Sistema Único de Assistência Social - SUAS.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Jornada Social Municipal passa a integrar o Calendário Oficial de Eventos do Município de Parauapebas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo, por meio da SEMAS, poderá firmar parcerias com instituições públicas e privadas, órgãos de controle social e entidades da sociedade civil, visando à execução das atividades previstas nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento do Município, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica autorizada, no exercício financeiro vigente, a abertura de crédito adicional suplementar ou especial, nos termos da Lei Federal nº 4.320, de 1964, com vistas a garantir os recursos necessários à implementação das ações previstas nesta Lei.\nParágrafo único. A abertura dos créditos a que se refere o caput deste artigo observará os limites e condições estabelecidos na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual do Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 49194 LEI Nº 5.675, DE 6 DE JULHO DE 2026.\nALTERA A LEI Nº 4.213, DE 29 DE JUNHO DE 2001, PARA INCLUIR COMPETÊNCIA RELACIONADA À PROTEÇÃO E AO BEM-ESTAR ANIMAL E UNIDADE ADMINISTRATIVA NO ÂMBITO DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE E SUSTENTABILIDADE.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º O art. 37-E da Lei nº 4.213, de 29 de junho de 2001, passa a vigorar com a seguinte redação:\n\"Art. 37-E .............................................................................................\n.............................................................................................................\nXLI - promover a proteção, a defesa, o bem-estar e a garantia dos direitos dos animais, em consonância com os princípios constitucionais da tutela ambiental e com a legislação federal, estadual e municipal aplicável.\n.............................................................................................................\n§ 2º .......................................................................................................\nXVII - Coordenação de Proteção e Bem-Estar Animal.\" (NR)\nArt. 2º A implementação das disposições previstas nesta Lei observará a legislação orçamentária vigente, não implicando, por si só, criação automática de cargos, funções ou aumento de despesa.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.675, de 6 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05674",
+   "short": "Lei 5674/2026",
+   "title": "Lei nº 5.674, de 6 de julho de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4897",
+   "first_law": "lei-2026-05674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-08",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4897/lei_n__5.674-2026_-_institui_a_jornada_social_para_fortalecimento_do_sistema__nico_de_assist_ncia_social___suas_1.pdf",
+     "sha256": "c8c831c5f54d9769386d28f67caf6754b7f6c9e82864696ebee8b27e3d45f4ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.674, DE 6 DE JULHO DE 2026.\nINSTITUI A JORNADA SOCIAL MUNICIPAL DE PARAUAPEBAS PARA FORTALECIMENTO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Jornada Social Municipal de Parauapebas, a ser realizada anualmente na terceira semana do mês de janeiro, com o objetivo de fortalecer o Sistema Único de Assistência Social - SUAS e promover a integração, a capacitação e a valorização das políticas públicas que compõem ou colaboram com a rede de proteção social do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Jornada Social Municipal tem como finalidades:\nI - promover a formação continuada dos profissionais, gestores e técnicos que atuam na Política de Assistência Social e nos serviços vinculados à Secretaria Municipal de Assistência Social;\nII - estimular a articulação intersetorial entre as políticas públicas de assistência social, saúde, educação, trabalho, habitação, direitos humanos e afins;\nIII - fomentar o intercâmbio de experiências e boas práticas entre profissionais, conselhos, organizações da sociedade civil e órgãos públicos da esfera municipal, estadual ou federal;\nIV - fortalecer a gestão participativa e a corresponsabilidade social na execução das ações do SUAS;\nV - desenvolver temáticas pedagógicas voltadas à recomposição da aprendizagem, à responsabilidade social e à sustentabilidade das ações socioassistenciais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a Jornada Social Municipal, serão realizadas atividades como:\nI - estudos, seminários, simpósios, workshops, conferências, encontros e oficinas temáticas;\nII - capacitações, painéis, mesas-redondas e eventos de integração técnica e institucional;\nIII - exposições, feiras de serviços e apresentação de projetos socioassistenciais;\nIV - eventos de formação intersetorial voltados à qualificação da gestão e à ampliação da rede de proteção social.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Secretaria Municipal de Assistência Social - SEMAS será responsável pela organização, coordenação e execução da Jornada Social Municipal, competindo-lhe:\nI - elaborar e executar a programação anual do evento;\nII - desenvolver e disponibilizar o material didático e pedagógico necessário às atividades;\nIII - realizar a contratação de capacitadores, palestrantes, facilitadores e demais profissionais envolvidos, observada a legislação vigente, especialmente as normas de licitações e contratos administrativos;\nIV - assegurar a ampla divulgação e a participação de profissionais e instituições que integrem ou colaborem com o Sistema Único de Assistência Social - SUAS.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Jornada Social Municipal passa a integrar o Calendário Oficial de Eventos do Município de Parauapebas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo, por meio da SEMAS, poderá firmar parcerias com instituições públicas e privadas, órgãos de controle social e entidades da sociedade civil, visando à execução das atividades previstas nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento do Município, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica autorizada, no exercício financeiro vigente, a abertura de crédito adicional suplementar ou especial, nos termos da Lei Federal nº 4.320, de 1964, com vistas a garantir os recursos necessários à implementação das ações previstas nesta Lei.\nParágrafo único. A abertura dos créditos a que se refere o caput deste artigo observará os limites e condições estabelecidos na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual do Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:01076339140 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1376  3 Quarta-feira, 08 DE JULHO DE 2026 .\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI .\nLEI Nº 5.674, DE 6 DE JULHO DE 2026 INSTITUI A JORNADA SOCIAL MUNICIPAL DE PARAUAPEBAS PARA FORTALECIMENTO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituída a Jornada Social Municipal de Parauapebas, a ser realizada anualmente na terceira semana do mês de janeiro, com o objetivo de fortalecer o Sistema Único de Assistência Social - SUAS e promover a integração, a capacitação e a valorização das políticas públicas que compõem ou colaboram com a rede de proteção social do Município.\nArt. 2º A Jornada Social Municipal tem como finalidades:\nI - promover a formação continuada dos profissionais, gestores e técnicos que atuam na Política de Assistência Social e nos serviços vinculados à Secretaria Municipal de Assistência Social;\nII - estimular a articulação intersetorial entre as políticas públicas de assistência social, saúde, educação, trabalho, habitação, direitos humanos e afins;\nIII - fomentar o intercâmbio de experiências e boas práticas entre profissionais, conselhos, organizações da sociedade civil e órgãos públicos da esfera municipal, estadual ou federal;\nIV - fortalecer a gestão participativa e a corresponsabilidade social na execução das ações do SUAS;\nV - desenvolver temáticas pedagógicas voltadas à recomposição da aprendizagem, à responsabilidade social e à sustentabilidade das ações socioassistenciais.\nArt. 3º Durante a Jornada Social Municipal, serão realizadas atividades como:\nI - estudos, seminários, simpósios, workshops, conferências, encontros e oficinas temáticas;\nII - capacitações, painéis, mesas-redondas e eventos de integração técnica e institucional;\nIII - exposições, feiras de serviços e apresentação de projetos socioassistenciais;\nIV - eventos de formação intersetorial voltados à qualificação da gestão e à ampliação da rede de proteção social.\nArt. 4º A Secretaria Municipal de Assistência Social - SEMAS será responsável pela organização, coordenação e execução da Jornada Social Municipal, competindo-lhe:\nI - elaborar e executar a programação anual do evento;\nII - desenvolver e disponibilizar o material didático e pedagógico necessário às atividades;\nIII - realizar a contratação de capacitadores, palestrantes, facilitadores e demais profissionais envolvidos, observada a legislação vigente, especialmente as normas de licitações e contratos administrativos;\nIV - assegurar a ampla divulgação e a participação de profissionais e instituições que integrem ou colaborem com o Sistema Único de Assistência Social - SUAS.\nArt. 5º A Jornada Social Municipal passa a integrar o Calendário Oficial de Eventos do Município de Parauapebas.\nArt. 6º O Poder Executivo, por meio da SEMAS, poderá firmar parcerias com instituições públicas e privadas, órgãos de controle social e entidades da sociedade civil, visando à execução das atividades previstas nesta Lei.\nArt. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento do Município, podendo ser suplementadas, se necessário.\nArt. 8º Fica autorizada, no exercício financeiro vigente, a abertura de crédito adicional suplementar ou especial, nos termos da Lei Federal nº 4.320, de 1964, com vistas a garantir os recursos necessários à implementação das ações previstas nesta Lei.\nParágrafo único. A abertura dos créditos a que se refere o caput deste artigo observará os limites e condições estabelecidos na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual do Município.\nArt. 9º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 49194 LEI Nº 5.675, DE 6 DE JULHO DE 2026.\nALTERA A LEI Nº 4.213, DE 29 DE JUNHO DE 2001, PARA INCLUIR COMPETÊNCIA RELACIONADA À PROTEÇÃO E AO BEM-ESTAR ANIMAL E UNIDADE ADMINISTRATIVA NO ÂMBITO DA SECRETARIA MUNICIPAL DE MEIO AMBIENTE E SUSTENTABILIDADE.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º O art. 37-E da Lei nº 4.213, de 29 de junho de 2001, passa a vigorar com a seguinte redação:\n\"Art. 37-E .............................................................................................\n.............................................................................................................\nXLI - promover a proteção, a defesa, o bem-estar e a garantia dos direitos dos animais, em consonância com os princípios constitucionais da tutela ambiental e com a legislação federal, estadual e municipal aplicável.\n.............................................................................................................\n§ 2º .......................................................................................................\nXVII - Coordenação de Proteção e Bem-Estar Animal.\" (NR)\nArt. 2º A implementação das disposições previstas nesta Lei observará a legislação orçamentária vigente, não implicando, por si só, criação automática de cargos, funções ou aumento de despesa.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.674, de 6 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05664",
+   "short": "Lei 5664/2026",
+   "title": "Lei nº 5.664, de 12 de junho de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4885",
+   "first_law": "lei-2026-05664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-15",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4885/lei_no_5.664-2026_-_institui_o_concurso_municipal_de_escrita_criativa.pdf",
+     "sha256": "02c9090d56a3f6a67e7ce4935d87915ddc59aefe5150586e0d94f2555427a482",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.664, DE 12 DE JUNHO DE 2026.\nINSTITUI, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, O CONCURSO MUNICIPAL DE ESCRITA CRIATIVA, VOLTADO AOS ESTUDANTES DA REDE PÚBLICA MUNICIPAL DE ENSINO, E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Parauapebas, o Concurso Municipal de Escrita Criativa, destinado a estimular a prática da leitura, da escrita e da produção literária entre os estudantes da rede pública municipal de ensino.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Concurso será realizado anualmente e terá como objetivos:\nI - incentivar a leitura, a escrita e a criatividade dos estudantes;\nII - promover a valorização da cultura local por meio da produção textual;\nIII - estimular o pensamento crítico, a imaginação e a cidadania;\nIV - reconhecer e divulgar os talentos literários dos estudantes da rede municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria Municipal de Educação será responsável pela regulamentação, organização e execução do Concurso, podendo firmar parcerias com instituições públicas ou privadas para viabilizar sua realização.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Concurso deverá contemplar:\nI - critérios de participação e de avaliação, definidos em edital;\nII - seleção das melhores redações, com destaque para os 10 (dez) primeiros colocados;\nIII - publicação anual das 100 (cem) melhores redações em formato impresso e digital, como forma de valorização dos alunos e do patrimônio cultural do município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Concurso Municipal de Escrita Criativa passa a integrar o Calendário Oficial de Eventos Educacionais do Município de Parauapebas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 12 de junho de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:0107633914 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 DIÁRIO OFICIAL Nº 1353  3 Segunda-feira, 15 DE JUNHO DE 2026 .\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n..\nPROCURADORIA ADMINISTRATIVA .\n.\nLEI LEI Nº 5.664, DE 12 DE JUNHO DE 2026.\nINSTITUI, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, O CONCURSO MUNICIPAL DE ESCRITA CRIATIVA, VOLTADO AOS ESTUDANTES DA REDE PÚBLICA MUNICIPAL DE ENSINO, E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituído, no âmbito do Município de Parauapebas, o Concurso Municipal de Escrita Criativa, destinado a estimular a prática da leitura, da escrita e da produção literária entre os estudantes da rede pública municipal de ensino.\nArt. 2º O Concurso será realizado anualmente e terá como objetivos:\nI - incentivar a leitura, a escrita e a criatividade dos estudantes;\nII - promover a valorização da cultura local por meio da produção textual;\nIII - estimular o pensamento crítico, a imaginação e a cidadania;\nIV - reconhecer e divulgar os talentos literários dos estudantes da rede municipal.\nArt. 3º A Secretaria Municipal de Educação será responsável pela regulamentação, organização e execução do Concurso, podendo firmar parcerias com instituições públicas ou privadas para viabilizar sua realização.\nArt. 4º O Concurso deverá contemplar:\nI - critérios de participação e de avaliação, definidos em edital;\nII - seleção das melhores redações, com destaque para os 10 (dez) primeiros colocados;\nIII - publicação anual das 100 (cem) melhores redações em formato impresso e digital, como forma de valorização dos alunos e do patrimônio cultural do município.\nArt. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\nArt. 6º O Concurso Municipal de Escrita Criativa passa a integrar o Calendário Oficial de Eventos Educacionais do Município de Parauapebas.\nArt. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 12 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.664, de 12 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-05660",
+   "short": "Lei 5660/2026",
+   "title": "Lei nº 5.660, de 27 de maio de 2026",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4881",
+   "first_law": "lei-2026-05660",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2026/4881/lei_no_5.660-2026_-_institui_o_programa_de_teleatendimento_em_saude_mental.pdf",
+     "sha256": "6b6705c3bd2b5eada12dc2bbb042adc67a634f3233a706b90205b6095cd6f500",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.660, DE 27 DE MAIO DE 2026.\nINSTITUI O PROGRAMA MUNICIPAL DE TELEATENDIMENTO EM SAÚDE MENTAL NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído o Programa Municipal de Teleatendimento em Saúde Mental, no âmbito do Município de Parauapebas, com a finalidade de ampliar o acesso da população a atendimentos psicológicos e psiquiátricos por meio de plataforma pública de telemedicina.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa tem como objetivos:\nI - disponibilizar atendimento remoto em saúde mental, mediante escuta qualificada, acompanhamento psicológico e psiquiátrico;\nII - garantir acesso às pessoas com dificuldades de locomoção, residentes em áreas rurais ou de difícil acesso, bem como àquelas sem disponibilidade de atendimento presencial na rede municipal;\nIII - reduzir filas de espera e ampliar a cobertura da atenção psicossocial, em especial frente ao crescimento populacional de Parauapebas;\nIV - assegurar a continuidade do cuidado, promovendo a integração entre o atendimento remoto e os serviços presenciais da Rede de Atenção Psicossocial (RAPS) de Parauapebas, que inclui, entre outros pontos de atenção, o Centro de Atenção Psicossocial (CAPS), a Clínica Psicossocial vinculada ao Hospital-Geral de Parauapebas (HGP) e as Unidades Básicas de Saúde (UBS).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ORGANIZAÇÃO DO PROGRAMA\nArt. 3º O Programa será implementado e coordenado pela Secretaria Municipal de Saúde de Parauapebas (Semsa), que ficará responsável por:\nI - disponibilizar e gerenciar a plataforma pública de teleatendimento em saúde mental, inclusive quanto à infraestrutura tecnológica necessária;\nII - garantir que os atendimentos sejam realizados por profissionais habilitados da rede municipal de saúde mental, tais como médicos psiquiatras, psicólogos, enfermeiros, assistentes sociais e demais membros de equipes multiprofissionais;\nIII - assegurar a confidencialidade, a privacidade e o sigilo das informações, em conformidade com a legislação vigente, especialmente as normas relativas ao prontuário eletrônico, ao Código de Ética das profissões envolvidas e à Lei Geral de Proteção de Dados (LGPD);\nIV - promover capacitação permanente dos profissionais de saúde para o uso da telemedicina em saúde mental, inclusive quanto a protocolos clínicos, fluxos de encaminhamento e estratégias de acolhimento remoto;\nV - articular o serviço de teleatendimento com os Centros de Atenção Psicossocial (CAPS), a Clínica Psicossocial do Hospital-Geral de Parauapebas, as Unidades Básicas de Saúde (UBS) e demais equipamentos integrantes da RAPS, garantindo a integralidade e a continuidade do cuidado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O teleatendimento em saúde mental não substituirá o atendimento presencial, devendo atuar de forma complementar, priorizando:\nI - situações em que o deslocamento do usuário seja inviável ou se mostre desaconselhável, inclusive por razões de saúde, distância ou custo;\nII - cenários em que a demanda local exceda a capacidade instalada dos serviços presenciais, funcionando o teleatendimento como estratégia para evitar descontinuidade do cuidado e agravos ao quadro clínico.\nParágrafo único. Sempre que necessário, o atendimento remoto deverá resultar em encaminhamento para acompanhamento presencial, internação na ala psicossocial do HGP ou outros pontos de atenção da RAPS, de acordo com avaliação da equipe responsável.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS GARANTIAS E PRIORIDADES\nArt. 5º Terão prioridade de acesso ao Programa Municipal de Teleatendimento em Saúde Mental:\nI - pessoas com deficiência ou dificuldades de locomoção;\nII - moradores de áreas rurais, de difícil acesso ou com menor oferta de serviços especializados em saúde mental;\nIII - usuários em acompanhamento que necessitem de continuidade de tratamento e que, por qualquer motivo, não disponham de vaga imediata para atendimento presencial na rede municipal;\nIV - adolescentes e jovens em situação de vulnerabilidade psicossocial, em consonância com a política municipal de promoção do direito ao acesso à saúde mental e de prevenção ao suicídio, instituída em legislação específica;\nV - casos referenciados pelos serviços da RAPS, pelas equipes de Atenção Primária em Saúde (APS), pela rede de educação, assistência social, conselho tutelar e demais órgãos que atuem na proteção integral de crianças, adolescentes e adultos em sofrimento psíquico.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 6º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 27 de maio de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal AURELIO RAMOS DE OLIVEIRA NETO:010763391 Assinado de forma digital por AURELIO RAMOS DE OLIVEIRA NETO:01076339140 4  DIÁRIO OFICIAL Nº 1336 Quinta-feira, 28 DE MAIO DE 2026\nArt. 3º A data de que trata esta Lei passará a integrar o Calendário Oficial de Eventos do Município de Parauapebas.\nArt. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 27 de maio de 2026.\nAURÉLIO RAMOS DE OLIVEIRA NETO Prefeito Municipal Protocolo: 47756 LEI Nº 5.660, DE 27 DE MAIO DE 2026.\nINSTITUI O PROGRAMA MUNICIPAL DE TELEATENDIMENTO EM SAÚDE MENTAL NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nCAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído o Programa Municipal de Teleatendimento em Saúde Mental, no âmbito do Município de Parauapebas, com a finalidade de ampliar o acesso da população a atendimentos psicológicos e psiquiátricos por meio de plataforma pública de telemedicina.\nArt. 2º O Programa tem como objetivos:\nI - disponibilizar atendimento remoto em saúde mental, mediante escuta qualificada, acompanhamento psicológico e psiquiátrico;\nII - garantir acesso às pessoas com dificuldades de locomoção, residentes em áreas rurais ou de difícil acesso, bem como àquelas sem disponibilidade de atendimento presencial na rede municipal;\nIII - reduzir filas de espera e ampliar a cobertura da atenção psicossocial, em especial frente ao crescimento populacional de Parauapebas;\nIV - assegurar a continuidade do cuidado, promovendo a integração entre o atendimento remoto e os serviços presenciais da Rede de Atenção Psicossocial (RAPS) de Parauapebas, que inclui, entre outros pontos de atenção, o Centro de Atenção Psicossocial (CAPS), a Clínica Psicossocial vinculada ao Hospital-Geral de Parauapebas (HGP) e as Unidades Básicas de Saúde (UBS).\nCAPÍTULO II DA ORGANIZAÇÃO DO PROGRAMA\nArt. 3º O Programa será implementado e coordenado pela Secretaria Municipal de Saúde de Parauapebas (Semsa), que ficará responsável por:\nI - disponibilizar e gerenciar a plataforma pública de teleatendimento em saúde mental, inclusive quanto à infraestrutura tecnológica necessária;\nII - garantir que os atendimentos sejam realizados por profissionais habilitados da rede municipal de saúde mental, tais como médicos psiquiatras, psicólogos, enfermeiros, assistentes sociais e demais membros de equipes multiprofissionais;\nIII - assegurar a confidencialidade, a privacidade e o sigilo das informações, em conformidade com a legislação vigente, especialmente as normas relativas ao prontuário eletrônico, ao Código de Ética das profissões envolvidas e à Lei Geral de Proteção de Dados (LGPD);\nIV - promover capacitação permanente dos profissionais de saúde para o uso da telemedicina em saúde mental, inclusive quanto a protocolos clínicos, fluxos de encaminhamento e estratégias de acolhimento remoto;\nV - articular o serviço de teleatendimento com os Centros de Atenção Psicossocial (CAPS), a Clínica Psicossocial do Hospital-Geral de Parauapebas, as Unidades Básicas de Saúde (UBS) e demais equipamentos integrantes da RAPS, garantindo a integralidade e a continuidade do cuidado.\nArt. 4º O teleatendimento em saúde mental não substituirá o atendimento presencial, devendo atuar de forma complementar, priorizando:\nI - situações em que o deslocamento do usuário seja inviável ou se mostre desaconselhável, inclusive por razões de saúde, distância ou custo;\nII - cenários em que a demanda local exceda a capacidade instalada dos serviços presenciais, funcionando o teleatendimento como estratégia para evitar descontinuidade do cuidado e agravos ao quadro clínico.\nParágrafo único. Sempre que necessário, o atendimento remoto deverá resultar em encaminhamento para acompanhamento presencial, internação na ala psicossocial do HGP ou outros pontos de atenção da RAPS, de acordo com avaliação da equipe responsável.\nCAPÍTULO III DAS GARANTIAS E PRIORIDADES\nArt. 5º Terão prioridade de acesso ao Programa Municipal de Teleatendimento em Saúde Mental:\nI - pessoas com deficiência ou dificuldades de locomoção;\nII - moradores de áreas rurais, de difícil acesso ou com menor oferta de serviços especializados em saúde mental;\nIII - usuários em acompanhamento que necessitem de continuidade de tratamento e que, por qualquer motivo, não disponham de vaga imediata para atendimento presencial na rede municipal;\nIV - adolescentes e jovens em situação de vulnerabilidade psicossocial, em consonância com a política municipal de promoção do direito ao acesso à saúde mental e de prevenção ao suicídio, instituída em legislação específica;\nV - casos referenciados pelos serviços da RAPS, pelas equipes de Atenção Primária em Saúde (APS), pela rede de educação, assistência social, conselho tutelar e demais órgãos que atuem na proteção integral de crianças, adolescentes e adultos em sofrimento psíquico.\nCAPÍTULO IV DAS DISPOSIÇÕES FINAIS\nArt. 6º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias consignadas no orçamento vigente, suplementadas se necessário.\nArt. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.660, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

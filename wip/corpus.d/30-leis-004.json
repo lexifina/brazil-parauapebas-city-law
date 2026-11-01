@@ -1,0 +1,656 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "10 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-05548": {
+   "label": "Lei nº 5.548, de 7 de janeiro de 2025",
+   "title": "DECLARA DE UTILIDADE PÚBLICA A COOPERATIVA DE MULHERES AGRICULTORAS UNIDAS DO PA SANTO ANTONIO DE PARAUAPEBAS/PA - COOPMUSA E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2025-01-07",
+   "published": null,
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05546": {
+   "label": "Lei nº 5.546, de 19 de dezembro de 2024",
+   "title": "INSTITUI NO ÂMBITO MUNICIPAL O CADASTRO DE PESSOAS CONDENADAS NOS CRIMES CONTRA A DIGNIDADE SEXUAL DE CRIANÇA E ADOLESCENTE, COM BASE NO CADASTRO ESTABELECIDO PELA LEI ESTADUAL Nº 10.697, DE 5 DE SETEMBRO DE 2024.",
+   "kind": "law",
+   "enacted": "2024-12-19",
+   "published": "2024-12-31",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4396",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05541": {
+   "label": "Lei nº 5.541, de 17 de dezembro de 2024",
+   "title": "ALTERA A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL \"CRIANÇA ESPERANÇA\", PARA ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL \"FILOMENA R. R. FONSECA\".",
+   "kind": "law",
+   "enacted": "2024-12-17",
+   "published": "2024-12-19",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4391",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05533": {
+   "label": "Lei nº 5.533, de 5 de dezembro de 2024",
+   "title": "ALTERA A LEI MUNICIPAL Nº 4.293, DE 30 DE NOVEMBRO DE 2005, PARA INCLUIR A COMPROVAÇÃO DE ENSINO NECESSÁRIA PARA INGRESSO NO CARGO DE AGENTE DE CONTROLE INTERNO.",
+   "kind": "law",
+   "enacted": "2024-12-05",
+   "published": "2024-12-09",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05532": {
+   "label": "Lei nº 5.532, de 5 de dezembro de 2024",
+   "title": "DECLARA DE UTILIDADE PÚBLICA AO INSTITUTO DE DESENVOLVIMENTO SOCIAL CORAÇÃO VALENTE, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-12-05",
+   "published": "2024-12-09",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4374",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05519": {
+   "label": "Lei nº 5.519, de 6 de novembro de 2024",
+   "title": "INSTITUI NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.",
+   "kind": "law",
+   "enacted": "2024-11-06",
+   "published": "2024-11-11",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4222",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05518": {
+   "label": "Lei nº 5.518, de 6 de novembro de 2024",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.",
+   "kind": "law",
+   "enacted": "2024-11-06",
+   "published": "2024-11-11",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4217",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05517": {
+   "label": "Lei nº 5.517, de 5 de novembro de 2024",
+   "title": "DECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-11",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4221",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05516": {
+   "label": "Lei nº 5.516, de 5 de novembro de 2024",
+   "title": "INCLUI NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 08 DE JANEIRO.",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-11",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4220",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05515": {
+   "label": "Lei nº 5.515, de 5 de novembro de 2024",
+   "title": "DÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-11",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-05548",
+   "short": "Lei 5548/2025",
+   "title": "Lei nº 5.548, de 7 de janeiro de 2025",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4403",
+   "first_law": "lei-2025-05548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-07",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2025/4403/lei_no_5.548-2025_-_declara_de_utilidade_publica_a_cooperativa_de_mulheres_agricultoras_unidas_-_coop_musa.pdf",
+     "sha256": "0b20db65b5b407380c6b2cbbc99353847130f9996024b6e25118f75b4816610b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.548, DE 7 DE JANEIRO DE 2025.\nDECLARA DE UTILIDADE PÚBLICA A COOPERATIVA DE MULHERES AGRICULTORAS UNIDAS DO PA SANTO ANTONIO DE PARAUAPEBAS/PA - COOP MUSA - E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, ESTADO DO PARÁ, APROVOU, E EU, PREFEITO DO MUNICÍPIO, SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o Título de Utilidade Pública Municipal à COOPERATIVA DE MULHERES AGRICULTORAS UNIDAS DO PA SANTO ANTONIO DE PARAUAPEBAS/PA - COOP MUSA, pelos relevantes serviços prestados ao Município e à região.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 7 de janeiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.548, de 7 de janeiro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05546",
+   "short": "Lei 5546/2024",
+   "title": "Lei nº 5.546, de 19 de dezembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4396",
+   "first_law": "lei-2024-05546",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-31",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4396/lei_no_5.546-2024_-_intitui_o_cadastro_de_pessoas_condenadas_pelos_crimes_contra_a_dignidade_sexual_de_crianca_e_adolescente.pdf",
+     "sha256": "c7377a07a382bb70b0575573d9e5b66e9b47e4e7c1699ba95de7e0b4af116675",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.546, DE 19 DE DEZEMBRO DE 2024.\nINSTITUI, NO ÂMBITO MUNICIPAL, O CADASTRO DE PESSOAS CONDENADAS PELOS CRIMES CONTRA A DIGNIDADE SEXUAL DE CRIANÇA E ADOLESCENTE, COM BASE NO CADASTRO ESTABELECIDO PELA LEI ESTADUAL Nº 10.697, DE 5 DE SETEMBRO DE 2024.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, ESTADO DO PARÁ, APROVOU, E EU, PREFEITO DO MUNICÍPIO, SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Cadastro Municipal de Pessoas Condenadas, com trânsito em julgado, pelos crimes contra a dignidade sexual de criança ou adolescente, previstos no Estatuto da Criança e do Adolescente e no Código Penal, tendo como base o cadastro estadual previsto na Lei nº 10.697, de 5 de setembro de 2024.\nParágrafo único. O cadastro municipal deverá replicar a lista disposta no âmbito estadual, através de sitio ou plataforma digital que seja específico para tal finalidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Cadastro Municipal, assim como disposto no âmbito estadual, deverá conter, no mínimo, as seguintes informações:\nI - nome completo do agente;\nII - foto do agente;\nIII - características físicas do agente;\nIV - idade do agente;\nV - circunstâncias em que o crime foi praticado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As informações dispostas nesta lei deverão ser retiradas ao término do cumprimento da pena, perda da condição de condenado, em casos de extinção de punibilidade ou quando o Cadastro Estadual retirar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 19 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito Municipal DARCI JOSE LERMEN:44175523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 4  DIÁRIO OFICIAL Nº 885 Terça-feira, 31 DE DEZEMBRO DE 2024\nI - O cadastro do imóvel esteja atualizado;\nII - A adesão seja feita até 31 de janeiro do exercício fiscal.\n§5° Nos casos em que o contribuinte não conseguir acessar as informações do IPTU Digital, até 31/01/2025, mediante registro por e-mail, formalizado até esta data, a Administração Fazendária disponibilizará suporte técnico e operacional para consultas e retorno no Departamento de Arrecadação Municipal.\n§6° Para todos os efeitos legais, considera-se regularmente notificado o contribuinte que optar pelo IPTU Digital, em conformidade com o procedimento estabelecido para o Domicílio Tributário Digital, nos termos do que dispõe o art. 324 e seguintes do Código Tributário Municipal, com suas alterações posteriores, observando, em destaque o disposto no art. 328:\nI - A notificação será realizada no dia em que finalizar o prazo previsto em lei, para o sujeito passivo efetivar a consulta eletrônica ao teor da comunicação, ou;\nII - No prazo de 15 (quinze) dias após a data da expedição da notificação endereçada ao domicílio tributário digital (e-mail) eleito pelo do contribuinte, para fins do IPTU Digital.\n§7º Considerar-se-á intimado tacitamente o contribuinte que deixar de consultar sua caixa postal no prazo mencionado no §6º deste artigo e tenha recebido alguma comunicação eletrônica que constitua a obrigação tributária municipal referente ao lançamento do IPTU, a contar da data de recebimento da referida comunicação.\n§8º Ao credenciado para fins de IPTU Digital será atribuído registro e acesso ao sistema eletrônico da Secretaria Municipal de Fazenda, com tecnologia que preserve o sigilo, a identificação, a autenticidade e a integridade de suas comunicações.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Este Decreto entra em vigor na data de sua publicação.\nParauapebas-PA, 27 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28580 .\nLEI MUNICIPAL .\nLEI Nº 5.546, DE 19 DE DEZEMBRO DE 2024.\nINSTITUI, NO ÂMBITO MUNICIPAL, O CADASTRO DE PESSOAS CONDENADAS PELOS CRIMES CONTRA A DIGNIDADE SEXUAL DE CRIANÇA E ADOLESCENTE, COM BASE NO CADASTRO ESTABELECIDO PELA LEI ESTADUAL Nº 10.697, DE 5 DE SETEMBRO DE 2024.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, ESTADO DO PARÁ, APROVOU, E EU, PREFEITO DO MUNICÍPIO, SANCIONO A SEGUINTE LEI:\nArt. 1º Fica instituído o Cadastro Municipal de Pessoas Condenadas, com trânsito em julgado, pelos crimes contra a dignidade sexual de criança ou adolescente, previstos no Estatuto da Criança e do Adolescente e no Código Penal, tendo como base o cadastro estadual previsto na Lei nº 10.697, de 5 de setembro de 2024.\nParágrafo único. O cadastro municipal deverá replicar a lista disposta no âmbito estadual, através de sitio ou plataforma digital que seja específico para tal finalidade.\nArt. 2º O Cadastro Municipal, assim como disposto no âmbito estadual, deverá conter, no mínimo, as seguintes informações:\nI - nome completo do agente;\nII - foto do agente;\nIII - características físicas do agente;\nIV - idade do agente;\nV - circunstâncias em que o crime foi praticado.\nArt. 3º As informações dispostas nesta lei deverão ser retiradas ao término do cumprimento da pena, perda da condição de condenado, em casos de extinção de punibilidade ou quando o Cadastro Estadual retirar.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 19 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.546, de 19 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05541",
+   "short": "Lei 5541/2024",
+   "title": "Lei nº 5.541, de 17 de dezembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4391",
+   "first_law": "lei-2024-05541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-19",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4391/lei_no_5.541-2024_-_altera_a_denominacao_da_escola_infantil_crianca_esperanca.pdf",
+     "sha256": "885f73aa98aa6f072b287afee98a5b9612d4f86ddab14931e2141354102a8bc8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.541, DE 17 DE DEZEMBRO DE 2024.\nALTERA A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL \"CRIANÇA ESPERANÇA\" PARA \"ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL FILOMENA R. R. FONSECA\".\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, ESTADO DO PARÁ, APROVOU, E EU, PREFEITO DO MUNICÍPIO, SANCIONO A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Escola Municipal de Educação Infantil \"Criança Esperança\" fica denominada \"Escola Municipal de Educação Infantil Filomena R. R.\nFonseca\", nesta cidade de Parauapebas, Pará.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo expedirá os atos administrativos complementares que se fizerem necessários para regulamentação da via pública ora denominada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entrará em vigor na data de sua publicação.\nParauapebas/PA, 17 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito Municipal DARCI JOSE LERMEN:44175 523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 878  9 Quinta-feira, 19 DE DEZEMBRO DE 2024\n§1º As sessões do CMPDC instalar-se-ão com a maioria de seus membros, que deliberarão pela maioria de votos presentes.\n§2º Havendo empate nas votações do conselho, além de voto próprio, o presidente terá o voto de qualidade.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Na ausência do presidente do CMPDC nas reuniões ordinárias ou extraordinárias, suceder-lhe-á o representante da Procuradoria-Geral do Município.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. As deliberações do CMPDC serão tomadas sob a forma de resolução.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO FUNDO MUNICIPAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR\nArt. 15. O Fundo Municipal de Proteção e Defesa do Consumidor (FMDC) será gerido pelo CMPDC e seus recursos serão destinados ao desenvolvimento de ações e serviços de proteção e defesa dos direitos dos consumidores.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Constituem recursos do Fundo Municipal de Proteção e Defesa do Consumidor - FMDC os produtos de arrecadação:\nI - das condenações judiciais;\nII - dos valores destinados ao Município em virtude da aplicação das multas previstas nos artigos 56, inciso I, e 57, parágrafo único, da Lei nº 8.078, de 1990;\nIII - de multas cominadas por descumprimento de obrigação contraída em termo de ajustamento de conduta;\nIV - das transferências orçamentárias provenientes de outras entidades públicas ou privadas;\nV - das doações de pessoas físicas e jurídicas, nacionais e estrangeiras;\nVI - dos rendimentos decorrentes de depósitos bancários e aplicações financeiras, observadas as disposições legais pertinentes;\nVII - de outras receitas que vierem a ser destinadas ao Fundo.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. As receitas descritas no artigo 17 desta Lei serão depositadas obrigatoriamente em conta especial, aberta e mantida em estabelecimento oficial de crédito, à disposição do CMPDC.\n§1º As empresas infratoras comunicarão ao CMPDC, no prazo de 10 (dez) dias, os depósitos realizados a crédito do FMDC, com especificação da origem.\n§2º Fica autorizada a aplicação financeira das disponibilidades do FMDC em operações ativas, de modo a preservá-las contra eventual perda do poder aquisitivo da moeda.\n§3º O saldo credor do FMDC, apurado em balanço, ao término do exercício financeiro, será transferido para o exercício seguinte, a seu crédito.\n§4º O presidente do CMPDC publicará mensalmente os demonstrativos de receitas e despesas realizadas com os recursos do FMDC.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O FMDC terá o objetivo de prevenir e reparar os danos causados à coletividade de consumidores no âmbito do Município, devendo ser aplicado:\nI - na promoção de atividades e eventos culturais, educativos e científicos;\nII - na edição de material informativo relacionado à educação, proteção e defesa do consumidor, inclusive em alusão a datas comemorativas correlacionadas aos consumidores, como o Dia Mundial do Consumidor;\nIII - no custeio de exames periciais, estudos e trabalhos técnicos necessários à instrução de inquérito civil ou procedimento investigatório preliminar instaurado para apuração de fato ofensivo ao interesse difuso ou coletivo;\nIV - na modernização administrativa do PROCON;\nV - no financiamento de projetos relacionados com os objetivos da Política Nacional das Relações de Consumo, nos termos do artigo 30 do Decreto Federal nº 2.181, de 1997;\nVI - no custeio de pesquisas e estudos sobre o mercado de consumo municipal, elaborados por profissional de notória especialização ou por instituição sem fins lucrativos, incumbida regimental e estatutariamente da pesquisa, do ensino ou do desenvolvimento institucional;\nVII - no custeio da participação de representantes do PROCON em reuniões, encontros e congressos relacionados à proteção e defesa do consumidor.\nParágrafo único. Na hipótese do inciso III do caput deste artigo, deverá o CMPDC considerar a existência de fontes alternativas para custeio da perícia, a sua relevância, urgência e as evidências de sua necessidade.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A Secretaria Municipal de Fazenda prestará apoio administrativo e contábil permanente ao CMPDC relativamente ao FMDC, quanto às receitas e despesas, autorizações de pagamento, emissão de documentos para gestão orçamentária, contabilidade, balancetes e demais atos a serem definidos em regulamento próprio.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES FINAIS\nArt. 20. O Poder Executivo Municipal prestará o apoio administrativo e financeiro ao PROCON, CMPDC e à gestão do FMDC, fornecendo os recursos humanos e materiais necessários para o seu regular funcionamento.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Os trabalhos realizados pelo CMPDC serão administrados por servidor efetivo lotado no PROCON, a ser designado mediante portaria, investido na função de Secretário Executivo do CMPDC.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. No desempenho de suas funções, os órgãos do Programa Municipal de Defesa do Consumidor poderão manter convênios de cooperação técnica entre si e com outros órgãos e entidades integrantes do Sistema Nacional e Estadual de Defesa do Consumidor, no âmbito de suas respectivas competências e observado o disposto no artigo 105 da Lei nº 8.078, de 1990.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. São colaboradores do Programa Municipal de Proteção e Defesa do Consumidor as universidades públicas e privadas ou outra entidade que desenvolva estudo ou pesquisa relacionada ao mercado de consumo.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As despesas decorrentes da aplicação desta Lei correrão por conta das dotações orçamentárias do Município.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. O Poder Executivo Municipal aprovará, mediante decreto, o regimento interno do PROCON.\nParágrafo único. A regulamentação dos procedimentos administrativos será editada pelo Poder Executivo Municipal, mediante decreto, que estabelecerá os parâmetros para aplicação das multas no âmbito do PROCON.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Revoga-se a Lei Municipal nº 1.507, de 31 de outubro de 1994 e demais disposições em contrário.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 17 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito Municipal Protocolo: 28463 LEI Nº 5.541, DE 17 DE DEZEMBRO DE 2024 ALTERA A DENOMINAÇÃO DA ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL \"CRIANÇA ESPERANÇA\" PARA \"ESCOLA MUNICIPAL DE EDUCAÇÃO INFANTIL FILOMENA R. R. FONSECA\".\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, ESTADO DO PARÁ, APROVOU, E EU, PREFEITO DO MUNICÍPIO, SANCIONO A SEGUINTE LEI:\nArt. 1º A Escola Municipal de Educação Infantil \"Criança Esperança\" fica denominada \"Escola Municipal de Educação Infantil Filomena R. R.\nFonseca\", nesta cidade de Parauapebas, Pará.\nArt. 2º O Poder Executivo expedirá os atos administrativos complementares que se fizerem necessários para regulamentação da via pública ora denominada.\nArt. 3° Esta Lei entrará em vigor na data de sua publicação.\nParauapebas/PA, 17 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.541, de 17 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05533",
+   "short": "Lei 5533/2024",
+   "title": "Lei nº 5.533, de 5 de dezembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4418",
+   "first_law": "lei-2024-05533",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-09",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4418/lei_no_5.533-2024_-_altera_a_lei_no_4.293-2005_-_ingresso_no_cargo_de_agente_de_controle_interno.pdf",
+     "sha256": "d179694c0a5a0d117d6fe531d163bad8e3dda8b8c3d49c202b2d149cc39e8bdd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.533, DE 5 DE DEZEMBRO DE 2024.\nALTERA A LEI MUNICIPAL Nº 4.293, DE 30 DE NOVEMBRO DE 2005, PARA INCLUIR A COMPROVAÇÃO DE ENSINO NECESSÁRIA PARA INGRESSO NO CARGO DE AGENTE DE CONTROLE INTERNO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Municipal nº 4.293, de 30 de novembro de 2005, passa a vigorar com a seguinte redação:\n\"................................................…………..............…...…\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º ..........................................................................\nParágrafo único. O Agente de Controle Interno deve ter graduação de nível superior em Ciências Contábeis, Direito, Economia, Administração ou Engenharia Civil, além de notório conhecimento em gestão pública e controle na administração pública.\n...............................................................................\" (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:44175 523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 869  3 Segunda-feira, 09 DE DEZEMBRO DE 2024 ..\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n..\nPROCURADORIA ADMINISTRATIVA .\n..\nLEI MUNICIPAL .\nLEI Nº 5.532, DE 5 DE DEZEMBRO DE 2024.\nDECLARA DE UTILIDADE PÚBLICA O INSTITUTO DE DESENVOLVIMENTO SOCIAL \"CORAÇÃO VALENTE\", NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o Título de Utilidade Pública Municipal, para todos os efeitos legais, ao Instituto de Desenvolvimento Social \"CORAÇÃO VALENTE\", por se tratar de Instituto sem fins lucrativos, de caráter organizacional, que se dedica a promover o bem-estar social e ajudar comunidades, e pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28140 LEI Nº 5.533, DE 5 DE DEZEMBRO DE 2024.\nALTERA A LEI MUNICIPAL Nº 4.293, DE 30 DE NOVEMBRO DE 2005, PARA INCLUIR A COMPROVAÇÃO DE ENSINO NECESSÁRIA PARA INGRESSO NO CARGO DE AGENTE DE CONTROLE INTERNO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei Municipal nº 4.293, de 30 de novembro de 2005, passa a vigorar com a seguinte redação:\n\"................................................…………..............…...…\nArt. 7º ..........................................................................\nParágrafo único. O Agente de Controle Interno deve ter graduação de nível superior em Ciências Contábeis, Direito, Economia, Administração ou Engenharia Civil, além de notório conhecimento em gestão pública e controle na administração pública.\n...............................................................................\" (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28142 ..\nPORTARIAS .\nPORTARIA Nº 832, DE 5 DE DEZEMBRO DE 2024.\nAltera a Portaria nº 824, de 28 de novembro 2024, que prorroga o Processo Administrativo Disciplinar instaurado pela Portaria nº 722/2024.\nO PREFEITO DE PARAUAPEBAS, Estado do Pará, República Federativa do Brasil, no uso das suas atribuições constitucionais e legais;\nRESOLVE:\nArt. 1º A Portaria nº 824, de 28 de novembro 2024, passa a vigorar com a seguinte alteração:\n\"Art. 1º Prorrogar por mais 60 (sessenta) dias, conforme art. 217 da Lei Municipal nº 4.231/2002, o prazo do Processo Administrativo Disciplinar instaurado pela Portaria nº 722/2024.\" (NR)\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.\nParauapebas, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28137 PORTARIA Nº 833, DE 5 DE DEZEMBRO DE 2024.\nAltera a Portaria nº 825, de 28 de novembro 2024, que prorroga o Processo Administrativo Disciplinar instaurado pela Portaria nº 720/2024.\nO PREFEITO DE PARAUAPEBAS, Estado do Pará, República Federativa do Brasil, no uso das suas atribuições constitucionais e legais;\nRESOLVE:\nArt. 1º A Portaria nº 825, de 28 de novembro 2024, passa a vigorar com a seguinte alteração:\n\"Art. 1º Prorrogar por mais 60 (sessenta) dias, conforme art. 217 da Lei Municipal nº 4.231/2002, o prazo do Processo Administrativo Disciplinar instaurado pela Portaria nº 720/2024.\" (NR)\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.\nParauapebas, 5 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.533, de 5 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05532",
+   "short": "Lei 5532/2024",
+   "title": "Lei nº 5.532, de 5 de dezembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4374",
+   "first_law": "lei-2024-05532",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-09",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4374/lei_municipal_no_5.532-2024.pdf",
+     "sha256": "f1f4f85ef0dffb2d3c3f81004db6134d5119ab4ee2a864f4ab6593883dfa5d01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.532, DE 5 DE DEZEMBRO DE 2024.\nDECLARA DE UTILIDADE PÚBLICA O INSTITUTO DE DESENVOLVIMENTO SOCIAL \"CORAÇÃO VALENTE\", NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o Título de Utilidade Pública Municipal, para todos os efeitos legais, ao Instituto de Desenvolvimento Social \"CORAÇÃO VALENTE\", por se tratar de Instituto sem fins lucrativos, de caráter organizacional, que se dedica a promover o bem-estar social e ajudar comunidades, e pelos relevantes serviços prestados ao Município de Parauapebas e à região.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:4417 5523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 869  3 Segunda-feira, 09 DE DEZEMBRO DE 2024 ..\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n..\nPROCURADORIA ADMINISTRATIVA .\n..\nLEI MUNICIPAL .\nLEI Nº 5.532, DE 5 DE DEZEMBRO DE 2024.\nDECLARA DE UTILIDADE PÚBLICA O INSTITUTO DE DESENVOLVIMENTO SOCIAL \"CORAÇÃO VALENTE\", NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o Título de Utilidade Pública Municipal, para todos os efeitos legais, ao Instituto de Desenvolvimento Social \"CORAÇÃO VALENTE\", por se tratar de Instituto sem fins lucrativos, de caráter organizacional, que se dedica a promover o bem-estar social e ajudar comunidades, e pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28140 LEI Nº 5.533, DE 5 DE DEZEMBRO DE 2024.\nALTERA A LEI MUNICIPAL Nº 4.293, DE 30 DE NOVEMBRO DE 2005, PARA INCLUIR A COMPROVAÇÃO DE ENSINO NECESSÁRIA PARA INGRESSO NO CARGO DE AGENTE DE CONTROLE INTERNO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Lei Municipal nº 4.293, de 30 de novembro de 2005, passa a vigorar com a seguinte redação:\n\"................................................…………..............…...…\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º ..........................................................................\nParágrafo único. O Agente de Controle Interno deve ter graduação de nível superior em Ciências Contábeis, Direito, Economia, Administração ou Engenharia Civil, além de notório conhecimento em gestão pública e controle na administração pública.\n...............................................................................\" (NR)\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28142 ..\nPORTARIAS .\nPORTARIA Nº 832, DE 5 DE DEZEMBRO DE 2024.\nAltera a Portaria nº 824, de 28 de novembro 2024, que prorroga o Processo Administrativo Disciplinar instaurado pela Portaria nº 722/2024.\nO PREFEITO DE PARAUAPEBAS, Estado do Pará, República Federativa do Brasil, no uso das suas atribuições constitucionais e legais;\nRESOLVE:\nArt. 1º A Portaria nº 824, de 28 de novembro 2024, passa a vigorar com a seguinte alteração:\n\"Art. 1º Prorrogar por mais 60 (sessenta) dias, conforme art. 217 da Lei Municipal nº 4.231/2002, o prazo do Processo Administrativo Disciplinar instaurado pela Portaria nº 722/2024.\" (NR)\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.\nParauapebas, 5 de dezembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 28137 PORTARIA Nº 833, DE 5 DE DEZEMBRO DE 2024.\nAltera a Portaria nº 825, de 28 de novembro 2024, que prorroga o Processo Administrativo Disciplinar instaurado pela Portaria nº 720/2024.\nO PREFEITO DE PARAUAPEBAS, Estado do Pará, República Federativa do Brasil, no uso das suas atribuições constitucionais e legais;\nRESOLVE:\nArt. 1º A Portaria nº 825, de 28 de novembro 2024, passa a vigorar com a seguinte alteração:\n\"Art. 1º Prorrogar por mais 60 (sessenta) dias, conforme art. 217 da Lei Municipal nº 4.231/2002, o prazo do Processo Administrativo Disciplinar instaurado pela Portaria nº 720/2024.\" (NR)\nArt. 2º Esta Portaria entra em vigor na data de sua publicação.\nParauapebas, 5 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.532, de 5 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05519",
+   "short": "Lei 5519/2024",
+   "title": "Lei nº 5.519, de 6 de novembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4222",
+   "first_law": "lei-2024-05519",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4222/lei_no_5.519-2024_-.pdf",
+     "sha256": "a3bda61911e7175c10319ff97a67e5c84ee39e467b2c84ead2aa6a85b9bc810d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.519, DE 6 DE NOVEMBRO DE 2024.\nINSTITUI, NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída, no Município de Parauapebas, a Semana Municipal de Conscientização e Combate ao Capacitismo, a ser realizada, anualmente, na primeira semana de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Para os fins desta Lei, considera-se \"capacitismo\" uma forma de preconceito contra Pessoas com Deficiência (PcD), que envolve a preconcepção sobre as capacidades de uma pessoa, desvalorizando-as em função de alguma deficiência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei tem por objetivos:\nI - dar visibilidade à problemática do capacitismo nos espaços públicos e estabelecimentos privados, bem como nos meios escolares, acadêmico, laboral e esportivo;\nII - incentivar a inclusão das pessoas com deficiência em atividades que contribuam com o seu desenvolvimento social;\nIII - contribuir com a disseminação de informações que incentivem o combate ao preconceito e à discriminação contra a pessoa com deficiência, praticados por meio do capacitismo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A data instituída passará a integrar o Calendário Oficial de Datas e Eventos do Município de Parauapebas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:44175 523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 850  3 Segunda-feira, 11 DE NOVEMBRO DE 2024 ..\nEXECUTIVO .\n.\n.\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI MUNICIPAL .\nLEI Nº 5.515, DE 5 DE NOVEMBRO DE 2024 DÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Ementa da Lei Municipal nº 4.917/2020 passará a ter a seguinte redação:\n\"INSTITUI O DIA E A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A PARALISIA CEREBRAL NO MUNICÍPIO DE PARAUAPEBAS.\"\nArt. 2º O texto do dispositivo da Lei Municipal nº 4.917/2020 passará a ter a redação dada pelos dispositivos abaixo.\n\"Art. 1º Fica instituído o dia 6 de outubro como o Dia Municipal de Conscientização sobre a Paralisia Cerebral.\nArt. 2º Fica instituída a Semana Municipal de Conscientização sobre a Paralisia Cerebral a ser realizada no período que abrange o dia 6 de outubro de cada ano.\n§1º A Semana Municipal de que trata o caput deste artigo tem por objetivo promover a conscientização, a prevenção e o tratamento adequado para a garantia de direitos de pessoas com paralisia cerebral.\n§2º Serão realizadas atividades e campanhas pelo poder público, em cooperação com a sociedade civil organizada e entidades privadas, para o esclarecimento e a conscientização da sociedade sobre a paralisia cerebral, conforme disposto no artigo 3º desta Lei.\nArt. 3º São objetivos da Semana Municipal de Conscientização sobre a Paralisia Cerebral:\nI - divulgar aos profissionais de saúde e à população informações sobre a paralisia cerebral;\nII - promover eventos para discutir avanços científicos relacionados à paralisia cerebral, bem como à adoção de novas abordagens terapêuticas e tecnologias assistivas;\nIII - intensificar ações de prevenção à paralisia cerebral;\nIV - promover ações de combate ao preconceito e à discriminação de pessoas com paralisia cerebral, de modo a integrá-las à sociedade;\nV - assegurar acesso universal a tratamento e reabilitação de pessoas com paralisia cerebral;\nVI - Estimular a realização de acompanhamento pré-natal em gestantes;\nVII - estimular a formação de grupos de apoio às famílias de pessoas com paralisia cerebral;\nVIII - promover eventos em escolas para promover a integração de alunos com paralisia cerebral;\nIX - promover campanhas e debates sobre a empregabilidade de pessoas com paralisia cerebral.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\" (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27516 LEI Nº 5.516, DE 5 DE NOVEMBRO DE 2024 INCLUI, NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS, O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 8 DE JANEIRO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituído o Dia Municipal da Resistência Democrática, a ser lembrado e comemorado, anualmente neste Município, no dia 8 de janeiro.\nArt. 2º O Dia Municipal da Resistência Democrática tem por finalidade desenvolver e discutir temas de relevância sobre a democracia e os Poderes Públicos constituídos, contemplando a forma de participação e demonstração de interesses dos indivíduos na vida pública e na sociedade política, lembrando que a resistência não está na margem ou no limite da democracia, mas no seu próprio fundamento.\nArt. 3º Para efeito do que trata o artigo 2º desta Lei, o Município, por meio dos órgãos diretamente vinculados às ações ligadas a esta temática e na data destacada, poderá promover campanhas, atividades e ações públicas de resistência democrática de modo a contribuir para o combate ao autoritarismo e ao obscurantismo, bem como para a preservação da memória de nosso povo.\nArt. 4º Sempre que conveniente, o Munícipio, na sua esfera de competência e decisão, poderá, na realização deste dia comemorativo, buscar parcerias para a organização, divulgação e execução, com organizações sociais e assistenciais, igrejas, associações civis e comerciais, movimentos sociais e sindicais, entre outras entidades da sociedade civil organizada.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27517 LEI Nº 5.517, DE 5 DE NOVEMBRO DE 2024 DECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o título de Utilidade Pública Municipal à ACADEMIA PARAUAPEBENSE DE LETRAS - APL, pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27518 LEI Nº 5.518, DE 6 DE NOVEMBRO DE 2024 DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica criado o Programa de Saúde Escolar para a realização anual de consultas clínicas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, com exames complementares quando indicados pelos respectivos especialistas, para os alunos das escolas da rede pública municipal de Parauapebas.\nArt. 2º Os alunos deverão ser encaminhados pelo Poder Executivo ao órgão específico de sua estrutura administrativa, para realizar consultas anuais oftalmológicas, fonoaudiológicas e otorrinolaringológicas.\nArt. 3º Os resultados das consultas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, se necessário e a critério do responsável, deverão ser entregues antes do início do ano letivo na secretaria da escola em que o aluno estiver matriculado.\nParágrafo único. A escola deverá levar em consideração o resultado das consultas citadas no artigo 1º desta Lei para definir o posicionamento ideal do aluno no interior da sala de aula a fim de que, na hipótese de eventual deficiência, não fiquem prejudicados o seu processo de aprendizado e o rendimento escolar.\nArt. 4º O Poder Executivo deverá adotar as providências necessárias para a realização das consultas e possíveis exames complementares citados no artigo 1º desta Lei, sem qualquer ônus para os alunos e/ou responsáveis legais.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27520 LEI Nº 5.519, DE 6 DE NOVEMBRO DE 2024 INSTITUI, NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° Fica instituída, no Município de Parauapebas, a Semana Municipal de Conscientização e Combate ao Capacitismo, a ser realizada, anualmente, na primeira semana de dezembro.\nArt. 2° Para os fins desta Lei, considera-se \"capacitismo\" uma forma de preconceito contra Pessoas com Deficiência (PcD), que envolve a preconcepção sobre as capacidades de uma pessoa, desvalorizando-as em função de alguma deficiência.\nArt. 3° Esta Lei tem por objetivos:\nI - dar visibilidade à problemática do capacitismo nos espaços públicos e estabelecimentos privados, bem como nos meios escolares, acadêmico, laboral e esportivo;\nII - incentivar a inclusão das pessoas com deficiência em atividades que contribuam com o seu desenvolvimento social;\nIII - contribuir com a disseminação de informações que incentivem o combate ao preconceito e à discriminação contra a pessoa com deficiência, praticados por meio do capacitismo.\nArt. 4° A data instituída passará a integrar o Calendário Oficial de Datas e Eventos do Município de Parauapebas.\nArt. 5° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.519, de 6 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05518",
+   "short": "Lei 5518/2024",
+   "title": "Lei nº 5.518, de 6 de novembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4217",
+   "first_law": "lei-2024-05518",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4217/lei_no_5.518-2024_-_dispoe_sobre_a_criacao_do_programa_de_saude_escolar_para_consulta_clinica__para_alunos_da_rede_publica.pdf",
+     "sha256": "80e5351d6a3a31c4a468f994a78e171843488c180104047fda4e0f2a59176555",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.518, DE 6 DE NOVEMBRO DE 2024.\nDISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa de Saúde Escolar para a realização anual de consultas clínicas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, com exames complementares quando indicados pelos respectivos especialistas, para os alunos das escolas da rede pública municipal de Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os alunos deverão ser encaminhados pelo Poder Executivo ao órgão específico de sua estrutura administrativa, para realizar consultas anuais oftalmológicas, fonoaudiológicas e otorrinolaringológicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os resultados das consultas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, se necessário e a critério do responsável, deverão ser entregues antes do início do ano letivo na secretaria da escola em que o aluno estiver matriculado.\nParágrafo único. A escola deverá levar em consideração o resultado das consultas citadas no artigo 1º desta Lei para definir o posicionamento ideal do aluno no interior da sala de aula a fim de que, na hipótese de eventual deficiência, não fiquem prejudicados o seu processo de aprendizado e o rendimento escolar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo deverá adotar as providências necessárias para a realização das consultas e possíveis exames complementares citados no artigo 1º desta Lei, sem qualquer ônus para os alunos e/ou responsáveis legais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:4417552 3049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 850  3 Segunda-feira, 11 DE NOVEMBRO DE 2024 ..\nEXECUTIVO .\n.\n.\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI MUNICIPAL .\nLEI Nº 5.515, DE 5 DE NOVEMBRO DE 2024 DÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Ementa da Lei Municipal nº 4.917/2020 passará a ter a seguinte redação:\n\"INSTITUI O DIA E A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A PARALISIA CEREBRAL NO MUNICÍPIO DE PARAUAPEBAS.\"\nArt. 2º O texto do dispositivo da Lei Municipal nº 4.917/2020 passará a ter a redação dada pelos dispositivos abaixo.\n\"Art. 1º Fica instituído o dia 6 de outubro como o Dia Municipal de Conscientização sobre a Paralisia Cerebral.\nArt. 2º Fica instituída a Semana Municipal de Conscientização sobre a Paralisia Cerebral a ser realizada no período que abrange o dia 6 de outubro de cada ano.\n§1º A Semana Municipal de que trata o caput deste artigo tem por objetivo promover a conscientização, a prevenção e o tratamento adequado para a garantia de direitos de pessoas com paralisia cerebral.\n§2º Serão realizadas atividades e campanhas pelo poder público, em cooperação com a sociedade civil organizada e entidades privadas, para o esclarecimento e a conscientização da sociedade sobre a paralisia cerebral, conforme disposto no artigo 3º desta Lei.\nArt. 3º São objetivos da Semana Municipal de Conscientização sobre a Paralisia Cerebral:\nI - divulgar aos profissionais de saúde e à população informações sobre a paralisia cerebral;\nII - promover eventos para discutir avanços científicos relacionados à paralisia cerebral, bem como à adoção de novas abordagens terapêuticas e tecnologias assistivas;\nIII - intensificar ações de prevenção à paralisia cerebral;\nIV - promover ações de combate ao preconceito e à discriminação de pessoas com paralisia cerebral, de modo a integrá-las à sociedade;\nV - assegurar acesso universal a tratamento e reabilitação de pessoas com paralisia cerebral;\nVI - Estimular a realização de acompanhamento pré-natal em gestantes;\nVII - estimular a formação de grupos de apoio às famílias de pessoas com paralisia cerebral;\nVIII - promover eventos em escolas para promover a integração de alunos com paralisia cerebral;\nIX - promover campanhas e debates sobre a empregabilidade de pessoas com paralisia cerebral.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\" (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27516 LEI Nº 5.516, DE 5 DE NOVEMBRO DE 2024 INCLUI, NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS, O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 8 DE JANEIRO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituído o Dia Municipal da Resistência Democrática, a ser lembrado e comemorado, anualmente neste Município, no dia 8 de janeiro.\nArt. 2º O Dia Municipal da Resistência Democrática tem por finalidade desenvolver e discutir temas de relevância sobre a democracia e os Poderes Públicos constituídos, contemplando a forma de participação e demonstração de interesses dos indivíduos na vida pública e na sociedade política, lembrando que a resistência não está na margem ou no limite da democracia, mas no seu próprio fundamento.\nArt. 3º Para efeito do que trata o artigo 2º desta Lei, o Município, por meio dos órgãos diretamente vinculados às ações ligadas a esta temática e na data destacada, poderá promover campanhas, atividades e ações públicas de resistência democrática de modo a contribuir para o combate ao autoritarismo e ao obscurantismo, bem como para a preservação da memória de nosso povo.\nArt. 4º Sempre que conveniente, o Munícipio, na sua esfera de competência e decisão, poderá, na realização deste dia comemorativo, buscar parcerias para a organização, divulgação e execução, com organizações sociais e assistenciais, igrejas, associações civis e comerciais, movimentos sociais e sindicais, entre outras entidades da sociedade civil organizada.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27517 LEI Nº 5.517, DE 5 DE NOVEMBRO DE 2024 DECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o título de Utilidade Pública Municipal à ACADEMIA PARAUAPEBENSE DE LETRAS - APL, pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27518 LEI Nº 5.518, DE 6 DE NOVEMBRO DE 2024 DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica criado o Programa de Saúde Escolar para a realização anual de consultas clínicas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, com exames complementares quando indicados pelos respectivos especialistas, para os alunos das escolas da rede pública municipal de Parauapebas.\nArt. 2º Os alunos deverão ser encaminhados pelo Poder Executivo ao órgão específico de sua estrutura administrativa, para realizar consultas anuais oftalmológicas, fonoaudiológicas e otorrinolaringológicas.\nArt. 3º Os resultados das consultas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, se necessário e a critério do responsável, deverão ser entregues antes do início do ano letivo na secretaria da escola em que o aluno estiver matriculado.\nParágrafo único. A escola deverá levar em consideração o resultado das consultas citadas no artigo 1º desta Lei para definir o posicionamento ideal do aluno no interior da sala de aula a fim de que, na hipótese de eventual deficiência, não fiquem prejudicados o seu processo de aprendizado e o rendimento escolar.\nArt. 4º O Poder Executivo deverá adotar as providências necessárias para a realização das consultas e possíveis exames complementares citados no artigo 1º desta Lei, sem qualquer ônus para os alunos e/ou responsáveis legais.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27520 LEI Nº 5.519, DE 6 DE NOVEMBRO DE 2024 INSTITUI, NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° Fica instituída, no Município de Parauapebas, a Semana Municipal de Conscientização e Combate ao Capacitismo, a ser realizada, anualmente, na primeira semana de dezembro.\nArt. 2° Para os fins desta Lei, considera-se \"capacitismo\" uma forma de preconceito contra Pessoas com Deficiência (PcD), que envolve a preconcepção sobre as capacidades de uma pessoa, desvalorizando-as em função de alguma deficiência.\nArt. 3° Esta Lei tem por objetivos:\nI - dar visibilidade à problemática do capacitismo nos espaços públicos e estabelecimentos privados, bem como nos meios escolares, acadêmico, laboral e esportivo;\nII - incentivar a inclusão das pessoas com deficiência em atividades que contribuam com o seu desenvolvimento social;\nIII - contribuir com a disseminação de informações que incentivem o combate ao preconceito e à discriminação contra a pessoa com deficiência, praticados por meio do capacitismo.\nArt. 4° A data instituída passará a integrar o Calendário Oficial de Datas e Eventos do Município de Parauapebas.\nArt. 5° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.518, de 6 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05517",
+   "short": "Lei 5517/2024",
+   "title": "Lei nº 5.517, de 5 de novembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4221",
+   "first_law": "lei-2024-05517",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4221/lei_no_5.517-2024_-_declara_de_utilidade_publica_a_academia_parauapebense_de_letras-apl..pdf",
+     "sha256": "845f92a20615ca9367908293fd3a29f54e834fc7fc1f2c97bdd8eb81ce9fd82c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.517, DE 5 DE NOVEMBRO DE 2024.\nDECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedido o título de Utilidade Pública Municipal à ACADEMIA PARAUAPEBENSE DE LETRAS - APL, pelos relevantes serviços prestados ao Município de Parauapebas e à região.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:4417 5523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 850  3 Segunda-feira, 11 DE NOVEMBRO DE 2024 ..\nEXECUTIVO .\n.\n.\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI MUNICIPAL .\nLEI Nº 5.515, DE 5 DE NOVEMBRO DE 2024 DÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Ementa da Lei Municipal nº 4.917/2020 passará a ter a seguinte redação:\n\"INSTITUI O DIA E A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A PARALISIA CEREBRAL NO MUNICÍPIO DE PARAUAPEBAS.\"\nArt. 2º O texto do dispositivo da Lei Municipal nº 4.917/2020 passará a ter a redação dada pelos dispositivos abaixo.\n\"Art. 1º Fica instituído o dia 6 de outubro como o Dia Municipal de Conscientização sobre a Paralisia Cerebral.\nArt. 2º Fica instituída a Semana Municipal de Conscientização sobre a Paralisia Cerebral a ser realizada no período que abrange o dia 6 de outubro de cada ano.\n§1º A Semana Municipal de que trata o caput deste artigo tem por objetivo promover a conscientização, a prevenção e o tratamento adequado para a garantia de direitos de pessoas com paralisia cerebral.\n§2º Serão realizadas atividades e campanhas pelo poder público, em cooperação com a sociedade civil organizada e entidades privadas, para o esclarecimento e a conscientização da sociedade sobre a paralisia cerebral, conforme disposto no artigo 3º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Semana Municipal de Conscientização sobre a Paralisia Cerebral:\nI - divulgar aos profissionais de saúde e à população informações sobre a paralisia cerebral;\nII - promover eventos para discutir avanços científicos relacionados à paralisia cerebral, bem como à adoção de novas abordagens terapêuticas e tecnologias assistivas;\nIII - intensificar ações de prevenção à paralisia cerebral;\nIV - promover ações de combate ao preconceito e à discriminação de pessoas com paralisia cerebral, de modo a integrá-las à sociedade;\nV - assegurar acesso universal a tratamento e reabilitação de pessoas com paralisia cerebral;\nVI - Estimular a realização de acompanhamento pré-natal em gestantes;\nVII - estimular a formação de grupos de apoio às famílias de pessoas com paralisia cerebral;\nVIII - promover eventos em escolas para promover a integração de alunos com paralisia cerebral;\nIX - promover campanhas e debates sobre a empregabilidade de pessoas com paralisia cerebral.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\" (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27516 LEI Nº 5.516, DE 5 DE NOVEMBRO DE 2024 INCLUI, NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS, O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 8 DE JANEIRO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituído o Dia Municipal da Resistência Democrática, a ser lembrado e comemorado, anualmente neste Município, no dia 8 de janeiro.\nArt. 2º O Dia Municipal da Resistência Democrática tem por finalidade desenvolver e discutir temas de relevância sobre a democracia e os Poderes Públicos constituídos, contemplando a forma de participação e demonstração de interesses dos indivíduos na vida pública e na sociedade política, lembrando que a resistência não está na margem ou no limite da democracia, mas no seu próprio fundamento.\nArt. 3º Para efeito do que trata o artigo 2º desta Lei, o Município, por meio dos órgãos diretamente vinculados às ações ligadas a esta temática e na data destacada, poderá promover campanhas, atividades e ações públicas de resistência democrática de modo a contribuir para o combate ao autoritarismo e ao obscurantismo, bem como para a preservação da memória de nosso povo.\nArt. 4º Sempre que conveniente, o Munícipio, na sua esfera de competência e decisão, poderá, na realização deste dia comemorativo, buscar parcerias para a organização, divulgação e execução, com organizações sociais e assistenciais, igrejas, associações civis e comerciais, movimentos sociais e sindicais, entre outras entidades da sociedade civil organizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27517 LEI Nº 5.517, DE 5 DE NOVEMBRO DE 2024 DECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o título de Utilidade Pública Municipal à ACADEMIA PARAUAPEBENSE DE LETRAS - APL, pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27518 LEI Nº 5.518, DE 6 DE NOVEMBRO DE 2024 DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica criado o Programa de Saúde Escolar para a realização anual de consultas clínicas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, com exames complementares quando indicados pelos respectivos especialistas, para os alunos das escolas da rede pública municipal de Parauapebas.\nArt. 2º Os alunos deverão ser encaminhados pelo Poder Executivo ao órgão específico de sua estrutura administrativa, para realizar consultas anuais oftalmológicas, fonoaudiológicas e otorrinolaringológicas.\nArt. 3º Os resultados das consultas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, se necessário e a critério do responsável, deverão ser entregues antes do início do ano letivo na secretaria da escola em que o aluno estiver matriculado.\nParágrafo único. A escola deverá levar em consideração o resultado das consultas citadas no artigo 1º desta Lei para definir o posicionamento ideal do aluno no interior da sala de aula a fim de que, na hipótese de eventual deficiência, não fiquem prejudicados o seu processo de aprendizado e o rendimento escolar.\nArt. 4º O Poder Executivo deverá adotar as providências necessárias para a realização das consultas e possíveis exames complementares citados no artigo 1º desta Lei, sem qualquer ônus para os alunos e/ou responsáveis legais.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27520 LEI Nº 5.519, DE 6 DE NOVEMBRO DE 2024 INSTITUI, NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° Fica instituída, no Município de Parauapebas, a Semana Municipal de Conscientização e Combate ao Capacitismo, a ser realizada, anualmente, na primeira semana de dezembro.\nArt. 2° Para os fins desta Lei, considera-se \"capacitismo\" uma forma de preconceito contra Pessoas com Deficiência (PcD), que envolve a preconcepção sobre as capacidades de uma pessoa, desvalorizando-as em função de alguma deficiência.\nArt. 3° Esta Lei tem por objetivos:\nI - dar visibilidade à problemática do capacitismo nos espaços públicos e estabelecimentos privados, bem como nos meios escolares, acadêmico, laboral e esportivo;\nII - incentivar a inclusão das pessoas com deficiência em atividades que contribuam com o seu desenvolvimento social;\nIII - contribuir com a disseminação de informações que incentivem o combate ao preconceito e à discriminação contra a pessoa com deficiência, praticados por meio do capacitismo.\nArt. 4° A data instituída passará a integrar o Calendário Oficial de Datas e Eventos do Município de Parauapebas.\nArt. 5° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.517, de 5 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05516",
+   "short": "Lei 5516/2024",
+   "title": "Lei nº 5.516, de 5 de novembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4220",
+   "first_law": "lei-2024-05516",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4220/lei_no_5.516-2024_-inclui_no_calendario_de_momemoracoes_oficiais_o_dia_municipal_da_resistencia_democratica..pdf",
+     "sha256": "a2411c5c8a419f8b8cb8ebb57ce868007cee858ac46f087cca1f3b52f16a581e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.516, DE 5 DE NOVEMBRO DE 2024.\nINCLUI, NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS, O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 8 DE JANEIRO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal da Resistência Democrática, a ser lembrado e comemorado, anualmente neste Município, no dia 8 de janeiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal da Resistência Democrática tem por finalidade desenvolver e discutir temas de relevância sobre a democracia e os Poderes Públicos constituídos, contemplando a forma de participação e demonstração de interesses dos indivíduos na vida pública e na sociedade política, lembrando que a resistência não está na margem ou no limite da democracia, mas no seu próprio fundamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para efeito do que trata o artigo 2º desta Lei, o Município, por meio dos órgãos diretamente vinculados às ações ligadas a esta temática e na data destacada, poderá promover campanhas, atividades e ações públicas de resistência democrática de modo a contribuir para o combate ao autoritarismo e ao obscurantismo, bem como para a preservação da memória de nosso povo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Sempre que conveniente, o Munícipio, na sua esfera de competência e decisão, poderá, na realização deste dia comemorativo, buscar parcerias para a organização, divulgação e execução, com organizações sociais e assistenciais, igrejas, associações civis e comerciais, movimentos sociais e sindicais, entre outras entidades da sociedade civil organizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:44175 523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 850  3 Segunda-feira, 11 DE NOVEMBRO DE 2024 ..\nEXECUTIVO .\n.\n.\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI MUNICIPAL .\nLEI Nº 5.515, DE 5 DE NOVEMBRO DE 2024 DÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Ementa da Lei Municipal nº 4.917/2020 passará a ter a seguinte redação:\n\"INSTITUI O DIA E A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A PARALISIA CEREBRAL NO MUNICÍPIO DE PARAUAPEBAS.\"\nArt. 2º O texto do dispositivo da Lei Municipal nº 4.917/2020 passará a ter a redação dada pelos dispositivos abaixo.\n\"Art. 1º Fica instituído o dia 6 de outubro como o Dia Municipal de Conscientização sobre a Paralisia Cerebral.\nArt. 2º Fica instituída a Semana Municipal de Conscientização sobre a Paralisia Cerebral a ser realizada no período que abrange o dia 6 de outubro de cada ano.\n§1º A Semana Municipal de que trata o caput deste artigo tem por objetivo promover a conscientização, a prevenção e o tratamento adequado para a garantia de direitos de pessoas com paralisia cerebral.\n§2º Serão realizadas atividades e campanhas pelo poder público, em cooperação com a sociedade civil organizada e entidades privadas, para o esclarecimento e a conscientização da sociedade sobre a paralisia cerebral, conforme disposto no artigo 3º desta Lei.\nArt. 3º São objetivos da Semana Municipal de Conscientização sobre a Paralisia Cerebral:\nI - divulgar aos profissionais de saúde e à população informações sobre a paralisia cerebral;\nII - promover eventos para discutir avanços científicos relacionados à paralisia cerebral, bem como à adoção de novas abordagens terapêuticas e tecnologias assistivas;\nIII - intensificar ações de prevenção à paralisia cerebral;\nIV - promover ações de combate ao preconceito e à discriminação de pessoas com paralisia cerebral, de modo a integrá-las à sociedade;\nV - assegurar acesso universal a tratamento e reabilitação de pessoas com paralisia cerebral;\nVI - Estimular a realização de acompanhamento pré-natal em gestantes;\nVII - estimular a formação de grupos de apoio às famílias de pessoas com paralisia cerebral;\nVIII - promover eventos em escolas para promover a integração de alunos com paralisia cerebral;\nIX - promover campanhas e debates sobre a empregabilidade de pessoas com paralisia cerebral.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\" (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27516 LEI Nº 5.516, DE 5 DE NOVEMBRO DE 2024 INCLUI, NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS, O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 8 DE JANEIRO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituído o Dia Municipal da Resistência Democrática, a ser lembrado e comemorado, anualmente neste Município, no dia 8 de janeiro.\nArt. 2º O Dia Municipal da Resistência Democrática tem por finalidade desenvolver e discutir temas de relevância sobre a democracia e os Poderes Públicos constituídos, contemplando a forma de participação e demonstração de interesses dos indivíduos na vida pública e na sociedade política, lembrando que a resistência não está na margem ou no limite da democracia, mas no seu próprio fundamento.\nArt. 3º Para efeito do que trata o artigo 2º desta Lei, o Município, por meio dos órgãos diretamente vinculados às ações ligadas a esta temática e na data destacada, poderá promover campanhas, atividades e ações públicas de resistência democrática de modo a contribuir para o combate ao autoritarismo e ao obscurantismo, bem como para a preservação da memória de nosso povo.\nArt. 4º Sempre que conveniente, o Munícipio, na sua esfera de competência e decisão, poderá, na realização deste dia comemorativo, buscar parcerias para a organização, divulgação e execução, com organizações sociais e assistenciais, igrejas, associações civis e comerciais, movimentos sociais e sindicais, entre outras entidades da sociedade civil organizada.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27517 LEI Nº 5.517, DE 5 DE NOVEMBRO DE 2024 DECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o título de Utilidade Pública Municipal à ACADEMIA PARAUAPEBENSE DE LETRAS - APL, pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27518 LEI Nº 5.518, DE 6 DE NOVEMBRO DE 2024 DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica criado o Programa de Saúde Escolar para a realização anual de consultas clínicas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, com exames complementares quando indicados pelos respectivos especialistas, para os alunos das escolas da rede pública municipal de Parauapebas.\nArt. 2º Os alunos deverão ser encaminhados pelo Poder Executivo ao órgão específico de sua estrutura administrativa, para realizar consultas anuais oftalmológicas, fonoaudiológicas e otorrinolaringológicas.\nArt. 3º Os resultados das consultas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, se necessário e a critério do responsável, deverão ser entregues antes do início do ano letivo na secretaria da escola em que o aluno estiver matriculado.\nParágrafo único. A escola deverá levar em consideração o resultado das consultas citadas no artigo 1º desta Lei para definir o posicionamento ideal do aluno no interior da sala de aula a fim de que, na hipótese de eventual deficiência, não fiquem prejudicados o seu processo de aprendizado e o rendimento escolar.\nArt. 4º O Poder Executivo deverá adotar as providências necessárias para a realização das consultas e possíveis exames complementares citados no artigo 1º desta Lei, sem qualquer ônus para os alunos e/ou responsáveis legais.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27520 LEI Nº 5.519, DE 6 DE NOVEMBRO DE 2024 INSTITUI, NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° Fica instituída, no Município de Parauapebas, a Semana Municipal de Conscientização e Combate ao Capacitismo, a ser realizada, anualmente, na primeira semana de dezembro.\nArt. 2° Para os fins desta Lei, considera-se \"capacitismo\" uma forma de preconceito contra Pessoas com Deficiência (PcD), que envolve a preconcepção sobre as capacidades de uma pessoa, desvalorizando-as em função de alguma deficiência.\nArt. 3° Esta Lei tem por objetivos:\nI - dar visibilidade à problemática do capacitismo nos espaços públicos e estabelecimentos privados, bem como nos meios escolares, acadêmico, laboral e esportivo;\nII - incentivar a inclusão das pessoas com deficiência em atividades que contribuam com o seu desenvolvimento social;\nIII - contribuir com a disseminação de informações que incentivem o combate ao preconceito e à discriminação contra a pessoa com deficiência, praticados por meio do capacitismo.\nArt. 4° A data instituída passará a integrar o Calendário Oficial de Datas e Eventos do Município de Parauapebas.\nArt. 5° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.516, de 5 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05515",
+   "short": "Lei 5515/2024",
+   "title": "Lei nº 5.515, de 5 de novembro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4219",
+   "first_law": "lei-2024-05515",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4219/lei_no_5.515-2024_-.pdf",
+     "sha256": "79a4de108561104552c96e26bb16d8589fef423834a9fcf81d99ccb453d60d5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.515, DE 5 DE NOVEMBRO DE 2024.\nDÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Ementa da Lei Municipal nº 4.917/2020 passará a ter a seguinte redação:\n\"INSTITUI O DIA E A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A PARALISIA CEREBRAL NO MUNICÍPIO DE PARAUAPEBAS.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O texto do dispositivo da Lei Municipal nº 4.917/2020 passará a ter a redação dada pelos dispositivos abaixo.\n\"Art. 1º Fica instituído o dia 6 de outubro como o Dia Municipal de Conscientização sobre a Paralisia Cerebral.\nArt. 2º Fica instituída a Semana Municipal de Conscientização sobre a Paralisia Cerebral a ser realizada no período que abrange o dia 6 de outubro de cada ano.\n§ 1º A Semana Municipal de que trata o caput deste artigo tem por objetivo promover a conscientização, a prevenção e o tratamento adequado para a garantia de direitos de pessoas com paralisia cerebral.\n§ 2º Serão realizadas atividades e campanhas pelo poder público, em cooperação com a sociedade civil organizada e entidades privadas, para o esclarecimento e a conscientização da sociedade sobre a paralisia cerebral, conforme disposto no artigo 3º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Semana Municipal de Conscientização sobre a Paralisia Cerebral:\nI - divulgar aos profissionais de saúde e à população informações sobre a paralisia cerebral;\nII - promover eventos para discutir avanços científicos relacionados à paralisia cerebral, bem como à adoção de novas abordagens terapêuticas e tecnologias assistivas;\nIII - intensificar ações de prevenção à paralisia cerebral;\nIV - promover ações de combate ao preconceito e à discriminação de pessoas com paralisia cerebral, de modo a integrá-las à sociedade;\nV - assegurar acesso universal a tratamento e reabilitação de pessoas com paralisia cerebral;\nVI - Estimular a realização de acompanhamento pré-natal em gestantes;\nVII - estimular a formação de grupos de apoio às famílias de pessoas com paralisia cerebral;\nVIII - promover eventos em escolas para promover a integração de alunos com paralisia cerebral;\nIX - promover campanhas e debates sobre a empregabilidade de pessoas com paralisia cerebral.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\"\n(NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:44175 523049 Assinado de forma digital por DARCI JOSE LERMEN:44175523049 DIÁRIO OFICIAL Nº 850  3 Segunda-feira, 11 DE NOVEMBRO DE 2024 ..\nEXECUTIVO .\n.\n.\nPROCURADORIA GERAL DO MUNICÍPIO .\n.\n.\nPROCURADORIA ADMINISTRATIVA .\n.\n.\nLEI MUNICIPAL .\nLEI Nº 5.515, DE 5 DE NOVEMBRO DE 2024 DÁ NOVA REDAÇÃO À LEI MUNICIPAL Nº 4.917/2020, QUE INSTITUI A SEMANA MUNICIPAL DE ORIENTAÇÃO SOBRE A PARALISIA CEREBRAL E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º A Ementa da Lei Municipal nº 4.917/2020 passará a ter a seguinte redação:\n\"INSTITUI O DIA E A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE A PARALISIA CEREBRAL NO MUNICÍPIO DE PARAUAPEBAS.\"\nArt. 2º O texto do dispositivo da Lei Municipal nº 4.917/2020 passará a ter a redação dada pelos dispositivos abaixo.\n\"Art. 1º Fica instituído o dia 6 de outubro como o Dia Municipal de Conscientização sobre a Paralisia Cerebral.\nArt. 2º Fica instituída a Semana Municipal de Conscientização sobre a Paralisia Cerebral a ser realizada no período que abrange o dia 6 de outubro de cada ano.\n§1º A Semana Municipal de que trata o caput deste artigo tem por objetivo promover a conscientização, a prevenção e o tratamento adequado para a garantia de direitos de pessoas com paralisia cerebral.\n§2º Serão realizadas atividades e campanhas pelo poder público, em cooperação com a sociedade civil organizada e entidades privadas, para o esclarecimento e a conscientização da sociedade sobre a paralisia cerebral, conforme disposto no artigo 3º desta Lei.\nArt. 3º São objetivos da Semana Municipal de Conscientização sobre a Paralisia Cerebral:\nI - divulgar aos profissionais de saúde e à população informações sobre a paralisia cerebral;\nII - promover eventos para discutir avanços científicos relacionados à paralisia cerebral, bem como à adoção de novas abordagens terapêuticas e tecnologias assistivas;\nIII - intensificar ações de prevenção à paralisia cerebral;\nIV - promover ações de combate ao preconceito e à discriminação de pessoas com paralisia cerebral, de modo a integrá-las à sociedade;\nV - assegurar acesso universal a tratamento e reabilitação de pessoas com paralisia cerebral;\nVI - Estimular a realização de acompanhamento pré-natal em gestantes;\nVII - estimular a formação de grupos de apoio às famílias de pessoas com paralisia cerebral;\nVIII - promover eventos em escolas para promover a integração de alunos com paralisia cerebral;\nIX - promover campanhas e debates sobre a empregabilidade de pessoas com paralisia cerebral.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\" (NR)\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27516 LEI Nº 5.516, DE 5 DE NOVEMBRO DE 2024 INCLUI, NO CALENDÁRIO DE COMEMORAÇÕES OFICIAIS DO MUNICÍPIO DE PARAUAPEBAS, O DIA MUNICIPAL DA RESISTÊNCIA DEMOCRÁTICA, A SER LEMBRADO E COMEMORADO EM 8 DE JANEIRO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica instituído o Dia Municipal da Resistência Democrática, a ser lembrado e comemorado, anualmente neste Município, no dia 8 de janeiro.\nArt. 2º O Dia Municipal da Resistência Democrática tem por finalidade desenvolver e discutir temas de relevância sobre a democracia e os Poderes Públicos constituídos, contemplando a forma de participação e demonstração de interesses dos indivíduos na vida pública e na sociedade política, lembrando que a resistência não está na margem ou no limite da democracia, mas no seu próprio fundamento.\nArt. 3º Para efeito do que trata o artigo 2º desta Lei, o Município, por meio dos órgãos diretamente vinculados às ações ligadas a esta temática e na data destacada, poderá promover campanhas, atividades e ações públicas de resistência democrática de modo a contribuir para o combate ao autoritarismo e ao obscurantismo, bem como para a preservação da memória de nosso povo.\nArt. 4º Sempre que conveniente, o Munícipio, na sua esfera de competência e decisão, poderá, na realização deste dia comemorativo, buscar parcerias para a organização, divulgação e execução, com organizações sociais e assistenciais, igrejas, associações civis e comerciais, movimentos sociais e sindicais, entre outras entidades da sociedade civil organizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27517 LEI Nº 5.517, DE 5 DE NOVEMBRO DE 2024 DECLARA DE UTILIDADE PÚBLICA A ACADEMIA PARAUAPEBENSE DE LETRAS - APL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica concedido o título de Utilidade Pública Municipal à ACADEMIA PARAUAPEBENSE DE LETRAS - APL, pelos relevantes serviços prestados ao Município de Parauapebas e à região.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 5 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27518 LEI Nº 5.518, DE 6 DE NOVEMBRO DE 2024 DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE SAÚDE ESCOLAR PARA A REALIZAÇÃO ANUAL DE CONSULTA CLÍNICA OFTALMOLÓGICA, FONOAUDIOLÓGICA E OTORRINOLARINGOLÓGICA PARA OS ALUNOS DA REDE PÚBLICA MUNICIPAL.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1º Fica criado o Programa de Saúde Escolar para a realização anual de consultas clínicas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, com exames complementares quando indicados pelos respectivos especialistas, para os alunos das escolas da rede pública municipal de Parauapebas.\nArt. 2º Os alunos deverão ser encaminhados pelo Poder Executivo ao órgão específico de sua estrutura administrativa, para realizar consultas anuais oftalmológicas, fonoaudiológicas e otorrinolaringológicas.\nArt. 3º Os resultados das consultas oftalmológicas, fonoaudiológicas e otorrinolaringológicas, se necessário e a critério do responsável, deverão ser entregues antes do início do ano letivo na secretaria da escola em que o aluno estiver matriculado.\nParágrafo único. A escola deverá levar em consideração o resultado das consultas citadas no artigo 1º desta Lei para definir o posicionamento ideal do aluno no interior da sala de aula a fim de que, na hipótese de eventual deficiência, não fiquem prejudicados o seu processo de aprendizado e o rendimento escolar.\nArt. 4º O Poder Executivo deverá adotar as providências necessárias para a realização das consultas e possíveis exames complementares citados no artigo 1º desta Lei, sem qualquer ônus para os alunos e/ou responsáveis legais.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas Protocolo: 27520 LEI Nº 5.519, DE 6 DE NOVEMBRO DE 2024 INSTITUI, NO MUNICÍPIO DE PARAUAPEBAS, A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO E COMBATE AO CAPACITISMO.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\nArt. 1° Fica instituída, no Município de Parauapebas, a Semana Municipal de Conscientização e Combate ao Capacitismo, a ser realizada, anualmente, na primeira semana de dezembro.\nArt. 2° Para os fins desta Lei, considera-se \"capacitismo\" uma forma de preconceito contra Pessoas com Deficiência (PcD), que envolve a preconcepção sobre as capacidades de uma pessoa, desvalorizando-as em função de alguma deficiência.\nArt. 3° Esta Lei tem por objetivos:\nI - dar visibilidade à problemática do capacitismo nos espaços públicos e estabelecimentos privados, bem como nos meios escolares, acadêmico, laboral e esportivo;\nII - incentivar a inclusão das pessoas com deficiência em atividades que contribuam com o seu desenvolvimento social;\nIII - contribuir com a disseminação de informações que incentivem o combate ao preconceito e à discriminação contra a pessoa com deficiência, praticados por meio do capacitismo.\nArt. 4° A data instituída passará a integrar o Calendário Oficial de Datas e Eventos do Município de Parauapebas.\nArt. 5° Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 6 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.515, de 5 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

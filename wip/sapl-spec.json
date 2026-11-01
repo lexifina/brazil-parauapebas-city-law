@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-parauapebas-city-law",
+ "host": "sapl.parauapebas.pa.leg.br",
+ "city": "Parauapebas",
+ "uf": "PA",
+ "code": "BR-PA-PARAUAPEBAS",
+ "slug": "brazil-parauapebas-city",
+ "tz": "America/Belem",
+ "email_domain": "parauapebas.pa.leg.br",
+ "laws": true
+}

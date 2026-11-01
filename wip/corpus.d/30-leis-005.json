@@ -1,0 +1,380 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "6 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-05500": {
+   "label": "Lei nº 5.500, de 16 de outubro de 2024",
+   "title": "DISPÕE SOBRE A ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO ORÇAMENTO VIGENTE E DETERMINA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-10-16",
+   "published": "2024-10-18",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05496": {
+   "label": "Lei nº 5.496, de 2 de julho de 2024",
+   "title": "DISPÕE SOBRE A INSTALAÇÃO OBRIGATÓRIA DE DISPOSITIVO LUMINOSO COM LUZ INTERMITENTE INDICANDO A EXISTÊNCIA DE RADARES NAS VIAS PÚBLICAS DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2024-07-02",
+   "published": "2024-07-12",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3940",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05488": {
+   "label": "Lei nº 5.488, de 24 de junho de 2024",
+   "title": "TORNA OBRIGATÓRIA A APRESENTAÇÃO, SEMESTRALMENTE, DE CERTIDÃO NEGATIVA DE ANTECEDENTES CRIMINAIS DOS PROFISSIONAIS QUE ATENDEM CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2024-06-24",
+   "published": "2024-07-01",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05487": {
+   "label": "Lei nº 5.487, de 21 de junho de 2024",
+   "title": "\"INSTITUI A POLÍTICA DE TRANSPARÊNCIA DO VALOR COBRADO A TÍTULO DE IPTU\".",
+   "kind": "law",
+   "enacted": "2024-06-21",
+   "published": "2024-06-25",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3930",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05486": {
+   "label": "Lei nº 5.486, de 21 de junho de 2024",
+   "title": "DISPÕE COMO POSTURA MUNICIPAL A OBRIGATORIEDADE DE DIVULGAÇÃO DAS EMPRESAS DISTRIBUIDORAS DE ÁGUA POTÁVEL OU DE REUSO, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2024-06-21",
+   "published": "2024-06-25",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3929",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-05473": {
+   "label": "Lei nº 5.473, de 24 de maio de 2024",
+   "title": "DISPÕE SOBRE A INSTALAÇÃO DE IMPRESSO COM CANAL DE DENÚNCIAS DENTRO DAS SALAS DE AULA DE ESCOLAS PÚBLICAS E PRIVADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2024-05-24",
+   "published": "2024-05-28",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3855",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-05500",
+   "short": "Lei 5500/2024",
+   "title": "Lei nº 5.500, de 16 de outubro de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4432",
+   "first_law": "lei-2024-05500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4432/ord-5500-2024-parauapebas-pa.pdf",
+     "sha256": "2668a3cab06a8b87caa11fc1b23fdfa7699d5c9ebbe020a9a6dc4c120819b209",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.500, DE 16 DE OUTUBRO DE 2024.\nDISPÕE SOBRE A ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO ORÇAMENTO VIGENTE E DETERMINA OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Pará, aprovou, e eu, Prefeito do Município, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado, nos termos do artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964, a acrescer mais 15% (quinze por cento) de limite de crédito suplementar, por remanejamento de dotação entre rubricas do orçamento vigente, conforme a indicação dos recursos discriminados no Anexo I desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A cobertura do crédito adicional suplementar a que se refere o artigo 1º desta Lei se fará através de anulação total ou parcial de dotações orçamentárias, com fundamento no inciso III, § 1º, do artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 16 de outubro de 2024.\nDARCI JOSÉ LERMEN Prefeito de Parauapebas DARCI JOSE LERMEN:44 175523049 Assinado de forma digital por DARCI JOSE LERMEN:4417552 3049 - 02 01. 04 122 4001 2.009 Relação Institucional 02 01. 04 122 4001 2.010 Manut. dePessoal do Gabinete Prefeito 02 01. 04 122 4001 2.011 Manutençãodo Gabinete do Prefeito 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 4.4.90.51.00 Obras e instalações 02 01. 04 122 4001 2.014 Apoio às Ações Integradas 02 01. 04 122 4001 2.015 Gestão doDepartamento de Eletrificação Rural 02 01. 04 122 4002 2.016 Gestão daOuvidoria 02 01. 04 122 4005 2.008 Manutençãode Pessoal Coord. Munde Proj Especiais, Captação deRecursos 02 01. 04 122 4005 2.013 Manutençãodas Ações da Coord. Munic. de Projeto Especial Captação de Recursos 4.4.90.51.00 Obras e instalações 02 01. 04 131 4003 2.017 Gestão doVeículo de ComunicaçãoInstitucional 02 01. 04 244 4001 2.018 Gestão dasRelações com a Comunidade 02 01. 14 423 4004 03 01. 04 122 4006 2.029 Manutençãodo Gabinete do Vice Prefeito 03 01. 04 122 4006 2.030 Manutençãodo Pessoal do Vice Prefeito 05 01. 13 122 4074 2.043 Manutençãoda Secretaria Municipal de Cultura 05 01. 13 122 4074 2.044 Manutençãode Pessoal da SECULT 05 01. 13 392 4074 2.046 Sistema Municipal de Cultura 05 01. 13 392 4075 2.048 Realizaçãodos Programas de Eventos e Ações Culturais 05 01. 13 392 4075 2.053 Implantação e Manutenção dos Polos Culturais 06 01. 04 122 4018 2.062 Manutencaode Pessoal - SEDEN 06 01. 04 122 4018 2.063 Manut. daSecretaria de Desenvolvimento - SEDEN 06 01. 23 334 4019 2.374 Manutençãodos Polos de Desenvolvimento 06 01. 23 691 4019 2.066 Gestão doPrograma Preciosidadeda Amazônia 4.5.90.66.00 Concessão de empréstimos e financiamento 06 01. 23 691 4020 2.340 Gestão doPrograma de Desenvolvimento Profissional 06 01. 23 691 4020 2.341 Gestão doPrograma de Intermediação de Mão deObra 07 01. 04 092 4010 2.068 Manutencaoda Procuradoria Geral 07 01. 04 092 4010 2.069 Manutençãode Pessoal da PGM 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 08 01. 04 122 4077 2.071 Manutençãoda Sec.de Esporte e Lazer 08 01. 04 122 4077 2.301 Manutençãode Pessoal da Semel 08 01. 27 811 4078 2.072 Desenvolvimento Desportivo 08 01. 27 812 4078 2.073 Desporto Comunitário 3.3.90.31.00 Premiações cult.art.cient.desp.e outras 08 01. 27 813 4078 2.074 Recreaçãoe Lazer 09 01. 04 122 4009 2.075 Manutencaoe Funcionamento da Secretaria de Administracao 09 01. 04 122 4009 2.076 Manutençãode Pessoal e Encargosda semad 09 01. 04 122 4009 2.078 Terceirização dos Serviços de Segurança e Serviços Gerais 09 01. 04 122 4095 2.084 MOVASP (Movimento de Valorizaçãodo Servidor Públicos de Parauapebas) 09 01. 04 128 4095 2.088 Promoção da Qual.e Cap a Formação de Escola deGov dos Serv. Públicos 09 01. 04 331 4095 2.089 Promoção da Segurança, Saúde Ocupacional e BemEstar do Servidor 09 01. 28 846 4009 0.002 Encargos com Aposentadorias e Pensões 3.1.90.01.00 Aposentad. , reserva remun. e reformas 3.1.90.03.00 Pensões 10 01. 04 122 4007 2.092 Manutençãode Pessoal da SEFAZ 10 01. 04 129 4007 2.093 Manut.da Secretaria Municipal deFazenda 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ #NOME? #NOME? 3.2.90.21.00 Juros sobre a dívida por contrato 4.6.90.71.00 Principal da dívida contratual resgatado 10 01. 28 846 4008 0.005 Contribuição ao PASEP 10 01. 28 846 4008 0.006 Outras Operações Especiais - SEFAZ 11 01. 15 122 4084 2.094 Manutencaoda Secretaria de Servicos Urbanos 4.4.90.51.00 Obras e instalações 11 01. 15 122 4084 2.095 Manutençãode Pessoal da SEMURB 11 01. 15 451 4015 1.029 Construçãoe Revitalização de Calçadas Sociaise Ciclovias 4.4.90.51.00 Obras e instalações 11 01. 15 451 4085 1.108 Aquisiçãode Mobiliário Urbano para Praças e Logradouros Públicos 11 01. 15 452 4084 2.097 Instalações de Iluminação Decorativa em Datase Eventos Especiais 4.4.90.51.00 Obras e instalações 11 01. 15 452 4085 1.009 Reforma eManutenção de Praças eLogrado urosPúblicos 4.4.90.51.00 Obras e instalações 11 01. 15 452 4088 2.099 Ampliaçãoe Manutencao do Sistema de Limpeza Publica - Zona Urbana e Rural 11 01. 15 452 4089 2.101 Gestão dosCemitérios 11 01. 18 542 4083 2.336 Gestão doPrograma Florindo o Mundo 11 01. 20 605 4086 1.010 Reforma eRevitalização das Feiras e Mercados 4.4.90.51.00 Obras e instalações 11 01. 21 127 4084 2.027 Manut.da Coord. Municipal Regularização Fundiária 12 01. 04 122 4081 2.102 Manutencaode Pessoal - SEMMA/COMAM E FMA 12 01. 18 122 4081 2.104 Manutençãoda Sec.de Meio Ambiente-SEMMA 4.4.90.51.00 Obras e instalações 13 01. 04 122 4016 2.110 Manutencaoda Secretaria de Obras 13 01. 04 122 4016 2.111 Manutençãode Pessoal da SEMOB 13 01. 04 122 4017 1.012 Const.Reforma,Amplia.Recup e Manut. de Próprios Públicos 4.4.90.51.00 Obras e instalações 13 01. 04 122 4017 1.016 Construçãode Inspetoria de Atendimento ao Cidadão 13 01. 04 122 4017 1.081 Construçãodo Centro de Apoio aos Conselhos Municipais 13 01. 04 122 4017 1.097 Construçãode Centros de Referência em Assistência Social - CRAS 13 01. 04 122 4017 1.098 Construçãodo Centro de InclusãoProdutiva 13 01. 04 122 4017 1.099 Construçãodo Centro Dia 13 01. 04 122 4017 1.100 Const. deCentro de Refer Especializado em Assistência Social -CREAS 13 01. 04 122 4017 1.101 Construçãode Albergues para Famílias 13 01. 04 122 4017 1.102 Construçãode Residência Inclusiva 13 01. 04 122 4017 1.103 Reforma daBase do Gavião Real 13 01. 04 122 4017 1.104 Construçãode Rotatórias Suspensas 13 01. 04 122 4017 1.105 Construçãode Passarelas Elevadas para Pedestrtes e Ciclistas 13 01. 04 122 4017 1.106 Construçãodo Pórtico Arquitetônico da Entradada Cidade 13 01. 04 122 4017 1.107 Construção, Revitalização e Manutenção de Paradas de TransportePúblico 13 01. 04 243 4017 1.015 Construçãode Prédio p/os Conselhos Tutelares 13 01. 04 244 4017 1.017 Const. deUnidades de Apoio aosServiços de Convivência e Fort.de Vínculos 13 01. 14 244 4017 1.065 Const. deUnidade de Acolhimentopara Pessoasde Rua 13 01. 14 366 4017 1.079 Construçãodo Centro de Referencia para Juventude 13 01. 14 422 4017 1.061 Const.do Centro de Ref.Especializado em População em Situação deRua-Centro POP 13 01. 15 452 4017 1.033 Construçãode Áreas de Lazer e Praças e Revitalização de Lagos 4.4.90.51.00 Obras e instalações 13 01. 17 512 4017 1.034 Construçãode Drenagem no Municipio 13 01. 20 605 4017 1.035 Construçãode Feiras Setoriais,Mercados e Centros de Abastecimentos 13 01. 20 608 4017 1.037 Estruturação, Reforma e Manutenção do CETAF 13 01. 23 692 4017 1.042 Construçãode Pontos de GaleriasPopulares 13 01. 26 782 4017 1.044 Abertura,Recuperação, Manutenção e Pavimentação de vias na ZonaUrbana 4.4.90.51.00 Obras e instalações 13 01. 26 782 4017 1.045 Construçãoe Recuperação e Reforma de Pontes nas Vias Urbanas 13 01. 27 812 4017 1.049 Construçãoe Adequação de Quadras Poliesportivas 13 01. 27 812 4017 1.068 Construçãoe Revitalização de Campos de Futebol e Recuperação dos Gramados 14 01. 04 122 4021 2.113 Manut. daSecretaria de ProduçãoRural 14 01. 04 122 4021 2.114 Manut.de Pessoal da SEMPROR 14 01. 20 605 4022 2.118 Fortalecimento do Centro de Tecnologia da Agricultura Familiar -CETAF 14 01. 20 605 4022 2.122 Georeferenciamento e/ou Zoneamento Ecologico Econômica - ZEE 14 01. 20 605 4022 2.123 Assistência Técnica e Extensão Rural 14 01. 20 605 4022 2.124 Laboratorio de Diagnostico 14 01. 20 605 4022 2.125 Serviços de Inspeção Municipal -Qualidade Sanitária 14 01. 20 605 4022 2.353 Incentivoe Comercialização da Produção Familiar 14 01. 20 605 4022 2.354 Incentivoao Desenvolvimento Economico Populare Solidário 14 01. 20 605 4022 2.355 Desenvolvimento da Produção Animal Sustentavel 14 01. 20 605 4022 2.356 Verticalização da Produção Animal e Vegetal 14 01. 20 605 4022 2.357 ViabilizarSistema Hídricos de Abastec. de Água p/ consumo e Prod. Agropecuaria 14 01. 20 605 4022 2.360 Desenvolvimento de Produção Vegetal Sustentável 14 01. 20 606 4022 2.358 Gestão e Regularização das Propriedades Rurais 14 01. 20 606 4022 2.359 Apoio ao Programa Florindo o Mundo 14 01. 20 608 4022 2.129 Apoio a Organizações Sociais deProdução Agropecuária 15 01. 12 122 4033 2.131 Apoio aosConselhos Municipais de Educacao 15 01. 12 122 4033 2.132 Manutençãodas Ativ.Operacionaise Administ. da Secretaria de Educação 3.3.90.18.00 Auxílio financeiroa estudantes 3.3.90.31.00 Premiações cult.art.cient.desp.e outras 15 01. 12 306 4034 2.133 Manutençãoe Adequação do Programa da Alimentação Escolar 3.3.90.37.00 Locação de mão deobra 15 01. 12 362 4035 2.134 Manutençãodo Ens. Profiss/TecnológiCO/ Médio 15 01. 12 363 4035 2.135 Manut.de Convenios c/Instit.de Ensino Profissionalizante 15 01. 12 364 4035 2.136 Manut.de Convenios c/Inst.de Ensino Superior 15 01. 12 364 4035 2.137 Manutencaodas Atividades do Ensino Superior 3.1.90.13.00 Obrigações patronais 16 01. 12 122 4027 2.138 Manut. dasAtividades Operacionais e Administrativas do Ensino Básico 3.1.90.13.00 Obrigações patronais 3.3.90.18.00 Auxílio financeiroa estudantes 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 16 01. 12 128 4029 2.139 Capacitação, Qualificação e Habilitação de professores e demaisservidores 16 01. 12 131 4027 2.140 Publicidades e Campanhas Educativas 16 01. 12 361 4027 2.141 Manut. deConvenios e Parceriascom instituições Educacionais 16 01. 12 361 4029 1.051 Const.Rec.e/ou Ampl.e Equip.de Unid. de EnsinoFundamental 4.4.90.51.00 Obras e instalações 16 01. 12 361 4029 2.142 Manutençãoe Desenvolvimento doEnsino Fundamental- ADM 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 16 01. 12 361 4029 2.143 Manutençãodas Atividades do Salário Educação 16 01. 12 361 4029 2.144 Manutencaodas Atividades de Educacao Fisica 16 01. 12 361 4029 2.145 Apoio às Atividades Escolares Culturais e Cívicas 3.3.90.31.00 Premiações cult.art.cient.desp.e outras 16 01. 12 361 4029 2.146 Remuneração do Magisterio-EnsinoFundame ntal 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 16 01. 12 361 4031 2.150 Manut. doTransporte Escolar e Aquisição de Veiculo p/ Transporte Escolar 3.1.90.13.00 Obrigações patronais 16 01. 12 363 4029 2.331 Educação eInovação Tecnológica 16 01. 12 365 4028 1.053 Const.Rec.e/ou Ampl.e Equip.de Unidades do Ensino Infantil/Pré-Escola.\n4.4.90.51.00 Obras e instalações 16 01. 12 365 4028 1.096 Constução,Recuperação, Ampliação e Equipamentos de Unid. de Creche 4.4.90.51.00 Obras e instalações 16 01. 12 365 4028 2.147 Manut. e Desenvolvimento do Ensino Infantil/Pré-escolar 16 01. 12 365 4028 2.148 Remuner. do Magisterio-Ensino Infantil/ Pré-escolar 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 16 01. 12 365 4028 2.329 Remuneração do Magistério Ensinode Creches 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 16 01. 12 365 4028 2.367 Manutençãoe desenvolvimento doEnsino Creche 16 01. 12 366 4030 2.149 Manutençãoe desenvolvimento daEducação de Jovens e Adultos-EJA 3.1.90.13.00 Obrigações patronais 17 01. 10 122 4040 1.054 Investimento em Saúde 4.4.90.51.00 Obras e instalações 17 01. 10 122 4040 2.161 Ações Judicializadas 17 01. 10 122 4040 2.349 Manutençãoda Gestão SUS 3.3.90.37.00 Locação de mão deobra 17 01. 10 122 4040 2.350 Manutençãodo Controle Social emSaúde 17 01. 10 301 4037 2.342 Manutençãoda Atenção Primária em Saúde 3.1.90.13.00 Obrigações patronais 17 01. 10 301 4037 2.343 Apoio na Proteção e Promoção deSaúde ao PovosIndígenas 17 01. 10 301 4037 2.344 Estruturação da Rede de Serviçosde Atenção Primária à Saúde 17 01. 10 302 4039 2.163 Manutençãodo Hospital Geral deParauapebas -HGP 17 01. 10 302 4039 2.164 Manut. daUnidade de Pronto Atendimento UPA 17 01. 10 302 4039 2.165 Manutencaoda Policlinica 17 01. 10 302 4039 2.166 Serviço deAtenção Domiciliar-SAD(Melhor em Casa) 17 01. 10 302 4039 2.167 Serviço Móvel de Urgência SAMU -192 SAMU 17 01. 10 302 4039 2.168 Manut. doCentro de Atenção Psicossocial - CAPS II 17 01. 10 302 4039 2.346 Implantação do Centro de AtençãoPisicossocialInfanto Juvenil -CAPSI 17 01. 10 302 4039 2.347 Implant.eManut.do CER-Centro Especializ ado em Reabilitação #NOME? 17 01. 10 303 4037 2.291 Fornec. deFórmulas/SuplementosNut do Prog. Alergia à proteinado Leite vaca 17 01. 10 303 4037 2.345 ComponenteBásico da AssistênciaFarmaceutica 17 01. 10 303 4039 2.173 ComponenteFarmaceutico de uso Hospitalar 17 01. 10 304 4038 2.174 Manutençãoda Vigilância Sanitária 3.1.90.13.00 Obrigações patronais 17 01. 10 305 4038 2.170 Manut.Centro de Testagem e Aconsel/Servi ço deApoio Especializado-CTA/SAE 17 01. 10 305 4038 2.175 Manutencaoda Vigilancia Ambiental Combate asEndemias e Zoonoses 3.1.90.13.00 Obrigações patronais 17 01. 10 305 4038 2.176 Manutencãoda Vigilancia Saúde do Trabalhador 17 01. 10 305 4038 2.177 Manut. daVigil. Epidemiológicae Controle dedoenças 17 01. 10 305 4038 2.319 Impl.e Manutenção do Centro de Zoonoses 17 01. 10 331 4040 2.351 Educação Permanente para qualificação da ÁreasPrioritárias do SUS 17 01. 10 331 4040 2.352 Política de Saúde e Segurança doTrabalhador do SUS 18 01. 04 122 4036 2.178 Manutençãoda Sec. Municipal deSaúde 4.4.90.51.00 Obras e instalações 19 01. 08 122 4044 2.185 Manutençãodo Fundo Munic.de Assistencia Social-FMAS 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 19 01. 08 122 4044 2.186 Manutençãode Pessoal do FMAS 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 19 01. 08 122 4047 2.188 VigilânciaSocioassistencial 19 01. 08 122 4049 2.179 Manutençãodos Conselhos tutelares 19 01. 08 122 4050 2.180 Manut. doConselho Munic. de Assistência Social 19 01. 08 122 4050 2.181 Manutençãodo COMSEANS 19 01. 08 122 4050 2.182 Manutençãodo COMDCAP 19 01. 08 122 4050 2.183 Manut. doConselho Municipal daPessoa com Deficiência 19 01. 08 122 4050 2.184 Manut. doConselho Municipal daPessoa Idosa 19 01. 08 242 4043 2.326 Manut.da Coord.dos Direitos da Pessoa c/ Deficiência 19 01. 08 244 3000 2.189 Outros Programas do FNAS 19 01. 08 244 4045 2.190 Manutençãodos Programas Proteção Básica 19 01. 08 244 4045 2.191 Manutençãodo Centro de Convivência-PIPA 19 01. 08 244 4045 2.193 Manut.e Amplia.Serviços de Convivencia e Fortalecim.de Vinculos(0 a 6) 19 01. 08 244 4046 2.194 Programa de Proteção Social Especial de MédiaComplexidade 19 01. 08 244 4046 2.195 Programa de Proteção Social Especial de Alta Complexidade 19 01. 08 244 4047 2.192 Manutençãoe Ampliação dos Benefícios Eventuais 19 01. 08 244 4047 2.196 Programa Cadastro Único/Bolsa Família 19 01. 08 306 4048 2.199 Programase Equipamentos de Segurança Alimentar e Nutricional 19 01. 08 306 4052 2.289 Implantação e Manutenção do Fundo Mun de Segurança Alimentar e Nutricional-FMSAN 19 01. 08 333 4047 2.200 Gestão doTrabalho e Educação Permanente 19 01. 08 334 4045 2.202 Inclusão Produtiva 20 01. 04 122 4041 2.203 Manut.da Sec. Mun.de AssistênciaSocial 20 01. 08 244 4042 2.297 Manutençãodo Programa Gira Renda 20 01. 08 244 4042 2.314 Gira Renda 21 01. 08 243 4051 2.204 Manutencaodo Fundo Mun.da Crianca e do Adolescente 22 01. 18 122 4081 2.103 Apoio ao COMAM e FMA 22 01. 18 541 4082 2.105 Gestão Ambiental Local 22 01. 18 541 4082 2.205 Promoção da Educação Ambiental 22 01. 18 542 4082 2.333 Plano de Prevençãoe Combate as Queimadas de Parauapebas 22 01. 18 542 4082 2.334 Gestão deRegularização Ambiental Rural 22 01. 18 542 4082 2.335 Apoio a implem. do Programa de Educação ambiental para Comun. Indigina Xikrins 22 01. 18 542 4083 2.108 Implantação e Gestão de EspaçosEspecialmenteProtegidos 22 01. 18 542 4083 2.109 Implantação e conservação e Manutenção das Áreas Verdes e Viveiros 22 01. 18 542 4083 2.337 Desenvolvimento Socioambiental em UC'S Federais 23 01. 04 122 4070 2.209 Manutençãodo Fundo Municipal dos Direitos daMulher 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 23 01. 04 122 4071 2.207 Apoio ao Cons.Mun.dos Direitos da Mulher 23 01. 04 122 4071 2.208 Campanha de Enfrentamento a Violência 23 01. 04 244 4071 2.363 Caravana SEMMU em Todos os Cantos 23 01. 04 244 4071 2.364 Observatório do Gênero 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 23 01. 04 244 4072 2.366 AutonomiaEconômica e Geração deRenda 23 01. 11 333 4072 2.216 Casa da Mulher-Incentivo à Qualificação Socioprofissional 23 01. 14 244 4071 2.218 Patrulha Maria da Penha e Responsabilização Educação de Agressores 23 01. 14 244 4071 2.221 Unidade Móvel de Atendimento asMulheres 23 01. 14 244 4073 2.223 Encontro da Mulher 23 01. 14 244 4073 2.224 Olimpíadada Mulher 3.3.90.31.00 Premiações cult.art.cient.desp.e outras 23 01. 14 422 4073 2.226 Fortal.dasInstit.e Movimentos Socias de Mulheres 24 01. 04 122 4069 2.227 Manutençãode Pessoal da SEMMU 24 01. 04 122 4069 2.228 Manutençaoda Secretaria da Mulher 25 01. 16 122 4066 2.230 Manutencaoda Sec. Mun. de Habitacao e d e Interesse Social - 26 01. 16 122 4067 2.232 Manutençãodo Conselho Municipalde Habitaçãoe de Interesse Social 26 01. 16 122 4067 2.233 Manutençãode Pessoal do FMHIS 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 26 01. 16 122 4067 2.234 Manutençãodo Fundo Mun. de Habitação e de Interesse Social - FMHIS 4.4.90.51.00 Obras e instalações 4.4.90.61.00 Aquisição de imóveis 26 01. 16 482 4068 2.299 Melhoria Habitacional e Integr.Urbana de Assentamento Precarios 3.3.90.37.00 Locação de mão deobra 4.5.90.66.00 Concessão de empréstimos e financiamento 26 01. 16 482 4068 2.300 Gestão deProgr e Projetos Habitacionais e Integração Urbana 27 01. 13 122 4076 2.244 Gestão Admin.do Conselho Mun.dePolítica Cultural 27 01. 13 392 4076 2.246 AtividadesInstitucionais do Fundo Mun. de Cultura 27 01. 13 392 4076 2.380 Apoio e Incentivo a Arte e Cultura 28 01. 04 122 4093 2.247 Manutençãode Pessoal do SAAEP 28 01. 17 122 4093 2.249 Manutençãodo SAAEP 3.2.90.21.00 Juros sobre a dívida por contrato 4.6.90.71.00 Principal da dívida contratual resgatado 28 01. 17 511 4094 1.055 Ampliaçãodo Sistema de Abastecimento de Aguae Esgoto Zona Rural 28 01. 17 511 4094 2.311 Manut. e Operação do Sistema deAbasteci mentode Agua e Esgotoda Zona Rural 28 01. 17 512 4094 1.057 Ampliaçãodo Sistema de Abastecimento de Aguae Esgoto Zona Urbana 4.4.90.51.00 Obras e instalações 28 01. 17 512 4094 2.312 Manut. e Operação do Sistema deAbasteci mentoAgua e Esgoto daZona Urbana 29 01. 04 122 4025 2.253 Manut.da Sec.de Mineracao, Energia, Ciencia eTecnologia 29 01. 04 122 4025 2.254 Manutençãode Pessoal da SEMMECT 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 29 01. 04 663 4026 2.255 Fiscalização e controle Mineral 29 01. 19 126 4026 2.362 Inovação eDesenvolvimento Tecnológico 29 01. 19 663 4026 2.361 Fomento eDesenvolvimento dos Recursos Munerais 29 01. 19 752 4026 2.258 Gestão deUnidades Geradores deEnergia 29 01. 19 752 4026 2.304 Gestão e Aprimoram do Recurso Energético Municipal 30 30. 08 242 4053 2.259 Manutençãodo Fundo Municipal daPessoa com Deficiência 31 31. 04 124 4011 31 31. 04 124 4011 2.261 Manutençãode Pessoal da CGM 32 01. 06 122 4055 2.262 Manutençãoda Sec.Munc.de Segurança Inst itucional e Defesa do Cidadão 4.4.90.51.00 Obras e instalações 32 01. 06 122 4055 2.263 Manutençãode Pessoal da SEMSI 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 32 01. 06 122 4058 2.309 Sinalização Semafórica Horizontal e Vertical do Municipio de Parauapebas 4.4.90.51.00 Obras e instalações 32 01. 06 122 4061 2.264 Manut. Serviço de Atendimento aoCidadão - SAC 3.3.90.34.00 Outras desp. pessoal dec. contrat. terc.\n4.4.90.51.00 Obras e instalações 32 01. 06 122 4061 2.265 Manutençãode Pessoal do SAC 32 01. 06 122 4062 2.266 Manut.Pessoal do Prog.de Apoio Cooper.Té cnicae Administrativa 32 01. 06 122 4062 2.267 Manut.do Programa de Apoio a Cooperação Técnica e Administrativa 3.3.71.70.00 Rateio p/ particip. em consórcio público 32 01. 06 122 4063 2.268 Elaboraçãodo Plano Municipal Segurança Institucional e Defesa do Cidadão 32 01. 06 181 4056 2.271 ManutençãoCentro Controle Operacional - CCO 32 01. 06 181 4056 2.272 Manutençãode Pessoal do CCO 32 01. 06 181 4059 2.269 Manutençãoda Guarda Municipal -GMP 3.3.90.19.00 Auxílio fardamento 32 01. 06 181 4059 2.270 ManutençãoPessoal da Guarda Municipal - GMP 32 01. 06 181 4059 2.305 Manutençãode Prevenção e Integração 32 01. 06 181 4063 2.273 Elabor.e Execução do Plano de Mobilidade Urbana de Parauapebas-PLAMOB 32 01. 06 182 4065 2.274 Manutençãode Pessoal da DefesaCivil - COMDEC 32 01. 06 182 4065 2.275 Manutençãoda Coordenadoria Municipal de Defesa Civil 4.4.90.51.00 Obras e instalações 32 01. 06 182 4065 2.306 Gestão deRiscos e Resposta a Desastre 32 01. 15 125 4063 2.279 Zona AzulDigital 32 01. 26 122 4058 2.276 Manutençãodo DMTT-Depto. Municipal de Trânsito 3.3.90.19.00 Auxílio fardamento 4.4.90.51.00 Obras e instalações 32 01. 26 122 4058 2.277 Manutençãode Pessoal do DMTT 32 01. 26 453 4058 2.379 TransporteUrbano Público de Passageiros 33 01. 04 122 4080 2.371 Virando oJogo 33 01. 04 122 4080 2.372 Manutençãodo Centro de Referência para Juventude 33 01. 04 122 4080 2.373 Programa Juventude Consciente 33 01. 04 244 4080 2.280 Manutençãodo Fundo Mun.de Integração e Protagonismo Juvenil 33 01. 04 334 4080 2.369 Programa Estação 4.0 33 01. 04 334 4080 2.370 Projeto Start 34 01. 12 361 4029 2.281 Manutençãoe Desenvolvimento doEnsino Fundamental 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 34 01. 12 361 4029 2.282 Remuneração dos Profissionais daEduc Básica do Ensino Fundamental 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 34 01. 12 365 4028 2.284 Manutencaoe desenvolvimento doEnsino Infantil/Pré Escola 34 01. 12 365 4028 2.285 Remuneração dos Profissionais daEduc Básica do Ensino Infantil/Pré-Escola 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 34 01. 12 365 4028 2.330 Manutençãoe Desenvolvimento doEnsino de Creche 34 01. 12 365 4028 2.365 Remuneração dos Profissionais daEduc Básica do Ensino de Creche 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 34 01. 12 366 4030 2.283 Manutençãoe desenvolvimento daEducação de Jovens e Adultos-EJA 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 34 01. 12 367 4029 2.286 Manutencaodas Atividades da Educacao Especial 3.1.90.13.00 Obrigações patronais 35 01. 23 695 4024 2.288 Gestão doFundo de Desenv. do Turismo - FUNTUR 35 01. 23 695 4024 2.327 Estruturação das Rotas Turisticas de Parauapebas 35 01. 23 695 4024 2.328 Gestão daSinalização Turísticade Paraupebas - 37 01. 08 241 4054 2.290 Manutençãodo Fundo Mun.da Pessoa Idosa - 38 01. 04 127 4091 2.310 Manutençãodo Fundo de Regularização Fundiária - 39 01. 15 451 4090 2.376 Instalações de Iluminação Decorativa em Datase Eventos Especiais 39 01. 25 752 4090 2.098 Implantação e Manut. de Rede Trifásica com Postes 39 01. 25 752 4090 2.318 Manut. Ampliação e Eficácia do Parque de Iluminação Publica 40 01. 04 512 4092 2.028 Manut. Unidade Executora do Projeto/UEP- PROSAP 3.1.90.13.00 Obrigações patronais 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 3501 Fundo de De senvolvimento do Turismo 3.3.90.08.00 Outros benef.assist.do servidor e do mil 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 4.4.90.40.00 Serv. tecnologia informação/comunic.- PJ 4.4.90.51.00 Obras e instalações 40 01. 17 451 4092 1.002 Inf. Ambiental,Drenag. Urb. Melhoria hab em Sist. Viario na ÁreaInterv. do Proj 4.4.90.51.00 Obras e instalações 4.4.90.61.00 Aquisição de imóveis 40 01. 17 512 4092 1.004 Infraestrutura Sanitária da Áreade Intervenção do Projeto 4.4.90.51.00 Obras e instalações 40 01. 28 846 4008 0.001 Encargos Gerais do PROSAP 3.2.90.21.00 Juros sobre a dívida por contrato 3.2.90.22.00 Outros encarg. sobre a dív. por contrato 41 01. 04 122 4013 2.032 Manutençãode Pessoal da SEGOV 3.1.90.96.00 Ressarcimento de desp. de pessoal requis 41 01. 04 122 4013 2.033 Manutençãoda Sec.Especial de Governo 4.4.90.51.00 Obras e instalações 41 01. 04 122 4013 2.036 Gestão dePromoção de ParceriasPúblico - Privadas e Desestatização 41 01. 04 122 4013 2.377 Ações Governamentais Articuladasdo PMI 41 01. 04 122 4014 2.378 Conecta Paraupebas 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 41 01. 04 126 4014 2.040 Parauapebas Mais Inteligente 3.3.90.40.00 Serv. tecnologia informação/comunic.- PJ 41 02. 04 122 4015 1.089 Const.do Centro Integrado do Governo Municipal 41 02. 04 126 4015 1.130 Investimento em Infraestrutura Tecnológica 41 02. 04 241 4015 1.113 Construçãodo Centro de Referência Bem Viver +60 41 02. 04 243 4015 1.121 Construçãode Centros de Convivências para Crianças e Adolescentes 41 02. 04 304 4015 1.084 Construçãodo Centro de Zoonozesde Parauapebas 41 02. 04 451 4015 1.128 Construçãoda Central Única de Distribui ção eAlmoxarifado 41 02. 13 392 4015 1.073 Const.do Complexo Cultural de Parauapebas 41 02. 13 392 4015 1.116 Construçãodo Museu de Parauapebas 41 02. 13 392 4015 1.117 Construçãodo Teatro Municipal de Parauapebas 41 02. 13 392 4015 1.133 Construçãoda Nova Biblioteca Municipal de Parauapebas 41 02. 13 392 4015 1.135 Const. deEscolas de Musicas Municipal 41 02. 13 695 4015 1.134 Const. doCentro de Convenções eEventos de Parauapebas 41 02. 15 451 4015 1.028 Construçãodo Novo Terminal Rodoviário de Parauapebas 41 02. 15 451 4015 1.031 Const. deViadutos e Vias de Ligação 4.4.90.51.00 Obras e instalações 41 02. 15 451 4015 1.110 Asfalto emTodo Lugar 41 02. 15 451 4015 1.112 Construçãode Cercamento de Próprios Públicos 41 02. 15 451 4015 1.114 Construçãodo Teleférico na Praça ao Mercado Municipal 41 02. 15 451 4015 1.123 Construçãode Via de Ligação entre a VS10 e aPA160 41 02. 15 451 4015 1.124 Construçãode Portais e Implantações de Sinalizações TurísticasInterpretativas 41 02. 15 452 4015 1.080 Imp e Const Aterro San, Cent deTrat de Reside Usina Termoquimica Gera Energia 41 02. 15 452 4015 1.129 Construçãoe Implatação do Complexo Florindo oMundo 41 02. 15 606 4015 1.111 Construçãoou Manutenção de Drenagem Superficial e Profunda na Zona Rural 4.4.90.51.00 Obras e instalações 41 02. 16 482 4015 1.126 Construçãode Unidadades Habitacionais 41 02. 16 482 4015 1.127 Desapropriação e Indenização deImoveis de Interesse Públicos 4.4.90.61.00 Aquisição de imóveis 4.5.90.61.00 Aquisição de imóveis 41 02. 19 573 4015 1.132 Desenvolvimento Tecnológico Educacional 41 02. 20 608 4015 1.077 Construçãodo Novo Mercado Municipal no Rio Verde e Base Estruturante Teleferico 41 02. 23 366 4015 1.078 Construçãodo Polo Tecnológico de Gemas e Joias 4.4.90.51.00 Obras e instalações 41 02. 23 692 4015 1.131 Construçãodo Centro de Oportunidade e Prosperidade Econômica deParauapebas 41 02. 23 695 4015 1.115 Construçãoe Estruturação das Rotas Turísticas 41 02. 25 752 4015 1.120 Construçãoe Estruturação de unidades Geradoras de Energia Fotovoltaica 41 02. 26 782 4015 1.047 Const, Reforma e Manutenção de Pontes na ZonaRural 41 02. 26 782 4015 1.090 Infraestrutura Viária na Zona Rural 4.4.90.51.00 Obras e instalações 41 02. 26 782 4015 1.095 Abertura eManutenção de Via nãoPavimentada na Zona Rural 4.4.90.51.00 Obras e instalações 41 02. 26 782 4015 1.122 Cosntruçãode Terminais de integração de Transporte Públicos 4.4.90.51.00 Obras e instalações 41 02. 27 811 4015 1.118 Construçãode Complexos Poliesportivos setoriais de Parauapebas 41 02. 27 811 4015 1.119 Construçãoda Arena Poliesportiva de Parauapebas 42 01. 04 122 4012 2.321 Manutençãode Pessoal - CLC 42 01. 04 122 4012 2.322 Manutençãoda Central de Licitações e Contratos 43 01. 04 122 4079 2.019 Manut.da Secretaria Mun.da Juventude 43 01. 04 122 4079 2.323 Manut.de Pessoal da Sec.da Juventude 43 01. 04 122 4080 2.020 Apoio ao Conselho do Protagonismo Juvenil 43 01. 04 392 4080 2.316 Fanfarra Jovem do Município 44 01. 04 122 4023 2.287 Apoio e Manut.do Conselho Mun.doTurismo-COMTUR 44 01. 04 122 4023 2.324 Manutençãode Pessoal da Sec.deTurismo 44 01. 23 695 4023 2.007 Manutençãoda Secretaria de Turismo 45 01. 14 423 4004 2.387 Gestão Adm.do Conselho.Mun.de Políticas Indígenas 45 01. 14 423 4004 2.388 AtividadesInstitucionais do Fundo Espec ial de Promoção da Política Indígena - 99 99. 99 999 9999 9.001 Reserva deContingência 9.9.99.99.00 Reserva de contingência - 371.132.017,00 2.474.213.445,00 15% 4401 Secretaria Municipal de Turismo % SOBRE A LOA 2024 4501 Fundo Esp.P rom.Direitos Indígenas ..\nEXECUTIVO .\n..\nPROCURADORIA GERAL DO MUNICÍPIO .\n..\nPROCURADORIA ADMINISTRATIVA .\nLEI Nº 5.500, DE 16 DE OUTUBRO DE 2024.\nDISPÕE SOBRE A ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO ORÇAMENTO VIGENTE E DETERMINA OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE PARAUAPEBAS, Estado do Paráƴ, aprovou, e eu, Prefeito do Municíƴpio, sanciono a seguinte Lei:\nArt. 1º Fica o Poder Executivo autorizado, nos termos do artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964, a acrescer mais 15% (quinze por cento) de limite de crédito suplementar, por remanejamento de dotação entre rubricas do orçamento vigente, conforme a indicação dos recursos discriminados no Anexo I desta Lei.\nArt. 2º A cobertura do crédito adicional suplementar a que se refere o artigo 1º desta Lei se fará através de anulação total ou parcial de dotações orçamentárias, com fundamento no inciso III, § 1º, do artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 16 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.500, de 16 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05496",
+   "short": "Lei 5496/2024",
+   "title": "Lei nº 5.496, de 2 de julho de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3940",
+   "first_law": "lei-2024-05496",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-12",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/3940/lei_no_5.496.2024.pdf",
+     "sha256": "b5aa09fc21f39d4af7f1f6b25ee3b32137e3075b125e5a658c8f77f3336ee515",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.496, DE 2 DE JULHO DE 2024 DISPÕE SOBRE A INSTALAÇÃO OBRIGATÓRIA DE DISPOSITIVO LUMINOSO COM LUZ INTERMITENTE INDICANDO A EXISTÊNCIA DE RADARES NAS VIAS PÚBLICAS DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica determinada, no âmbito do município de Parauapebas, a instalação obrigatória de dispositivo luminoso com luz intermitente em todos os locais onde forem instalados radares de controle de velocidade no trânsito.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A ausência de sinalização luminosa com luz intermitente, conforme estabelecido no artigo 1° desta Lei, implicará a nulidade da multa por excesso de velocidade aplicada fora das condições estabelecidas nesta normativa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei ocorrerão por conta das dotações próprias e suplementares, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar a presente Lei no que couber.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 2 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.496, de 2 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05488",
+   "short": "Lei 5488/2024",
+   "title": "Lei nº 5.488, de 24 de junho de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3931",
+   "first_law": "lei-2024-05488",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-01",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/3931/lei_no_5.488.2024_-_promulgada.pdf",
+     "sha256": "5fa70b7bab5cf2dbafe61c5aa9b65340cbc63398f13facd58f928962a916c9f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.488, DE 24 DE JUNHO DE 2024 TORNA OBRIGATÓRIA A APRESENTAÇÃO, SEMESTRALMENTE, DE CERTIDÃO NEGATIVA DE ANTECEDENTES CRIMINAIS DOS PROFISSIONAIS QUE ATENDEM CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a obrigatoriedade de apresentação de certidão negativa de antecedentes criminais dos profissionais que atendem crianças e adolescentes no município de Parauapebas.\n§ 1º O órgão competente da Administração Pública Municipal deverá exigir a certidão de antecedentes criminais para fins de ingresso no serviço público, bem como durante o período de atividade do servidor, a cada semestre.\n§ 2º A Administração Pública Municipal deve guardar sigilo dos dados a que obtiver acesso, adotando todas as medidas necessárias para resguardar a privacidade da pessoa objeto da consulta.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Em consonância ao estabelecido no artigo 161-A, inciso II, da Lei Orgânica do Município de Parauapebas, fica vedada a permanência no serviço público, bem como a nomeação, posse ou contratação para cargos ou empregos públicos de pessoas condenadas em decisão transitada em julgado ou proferida por órgão judicial colegiado, desde a condenação até o transcurso do prazo de 2 (dois) anos após o cumprimento da pena, por:\nI - crimes sexuais contra vulnerável previstos nos artigos 217-A e seguintes do Código Penal Brasileiro, em especial:\na) estupro de vulnerável;\nb) corrupção de menores;\nc) satisfação de lascívia mediante presença de criança ou adolescente;\nd) favorecimento da prostituição ou de outra forma de exploração sexual de criança, de adolescente ou de vulnerável;\ne) divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia infantil;\nII - crimes previstos no Estatuto da Criança e do Adolescente, que tratam da produção, venda, distribuição, aquisição e posse de pornografia infantil e outras condutas relacionadas à pedofilia na internet;\nIII - outros crimes de natureza sexual contra crianças ou adolescentes previstos na legislação.\n§ 1º Os cargos e empregos públicos mencionados no caput deste artigo abrangem todos aqueles cujos ocupantes trabalhem no atendimento a crianças e adolescentes ou possuam lotação em unidade administrativa que lhes preste atendimento, tais como creches, escolas, abrigos, clínicas e estabelecimentos pediátricos.\n§ 2º Eventuais nomeações em discordância com o previsto na presente Lei serão declaradas nulas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá regulamentar a presente Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 24 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora RAFAEL RIBEIRO OLIVEIRA:02458394 RAFAEL RIBEIRO OLIVEIRA:02458394 DIÁRIO OFICIAL Nº 743  17 Segunda-feira, 01 DE JULHO DE 2024 0570526 ISEIAS DA COSTA NASCIMENTO ASSESSOR PARLAMENTAR IX 01 à 30/07/2024 0570314 JAILSON FRANCISCO PEREIRA DE ARAUJO ASSESSOR PARLAMENTAR III 01 à 30/07/2024 0570623 JANE MORAES ARAUJO ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570539 JOELTON BRAZ MESQUITA ASSESSOR PARLAMENTAR V 01 à 30/07/2024 0570525 JOSE ROBERTO FERRAZ ASSESSOR PARLAMENTAR VI 01 à 30/07/2024 0570206 JUCELIA DA CUNHA ASSESSOR PARLAMENTAR IX 01 à 30/07/2024 0570508 KAMILA FELIX DOS SANTOS CARDOSO ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570357 KAROLINE REBECA BEZERRA DA SILVA ASSESSOR PARLAMENTAR III 01 à 30/07/2024 0570445 LEONARDO DE SOUSA CONCEICAO CHEFE DE GABINETE PARLA MENTAR 01 à 30/07/2024 0570643 LUCAS FERNANDO DA SILVA CRUZ ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570629 MARCIA LIMA ARAUJO SOARES ASSESSOR PARLAMENTAR VIII 01 à 30/07/2024 0570544 MARCOS ANTONIO LUIZ DE RESENDE ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570282 MARCOS AURELIO DA SILVA DIAS ASSESSOR PARLAMENTAR IX 01 à 30/07/2024 0570303 MAX WENDE BRITO ASSESSOR PARLAMENTAR IV 01 à 30/07/2024 0570430 MAYSA MORAIS ASSESSOR PARLAMENTAR III 01 à 30/07/2024 0570537 MICHELLE FONSECA SARRAF ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570304 NICOLAS DA SILVA COSTA ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570625 RAIMUNDO JORGE DE SOUSA ASSESSOR PARLAMENTAR IX 01 à 30/07/2024 0570667 REGIRLANY ALMEIDA DA SILVA ROSA ASSESSOR PARLAMENTAR VIII 01 à 30/07/2024 0570640 RONALDO FERREIRA BARROS SILVA ASSESSOR PARLAMENTAR V 01 à 30/07/2024 0570500 ROSILENE MORENO DA SILVA ASSESSOR PARLAMENTAR IX 01 à 30/07/2024 0570605 ROSILENE SILVA DOS SANTOS ASSESSOR PARLAMENTAR VIII 01 à 30/07/2024 0570567 RUI GUILHERME SANTOS DE OLIVEIRA ASSESSOR DO INSTITUTO LEGISLATIVO 01 à 30/07/2024 0570607 SIDNEI BATISTA DE SOUSA VASCONCELOS ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570216 UELITON LIMA BRITO ASSESSOR PARLAMENTAR X 01 à 30/07/2024 0570431 VANESSA DAYARA SANTOS ALMEIDA ASSESSOR PARLAMENTAR II 0570452 VITOR SILVA FERREIRA ASSESSOR PARLAMENTAR IV 01 à 30/07/2024 0570482 WALDIR PEREIRA SILVA ASSESSOR DO DEPARTAMENTO DE RADIO E TV 01 à 30/07/2024\nArt. 2º Para remuneração das férias, deverá o Departamento Pessoal observar as disposições dos artigos 152 e 153 da Lei Municipal nº 4.231/2002.\nArt. 3º Esta Portaria entra em vigor na data de sua publicação.\nParauapebas, 27 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 24417 PORTARIA Nº 368/2024 CONCEDE FÉRIAS AOS VEREADORES QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS, usando das prerrogativas que lhe concede o artigo 28, caput, e inciso IV, alíneas 'a' e 'b' do Regimento Interno da Câmara Municipal de Parauapebas;\nCONSIDERANDO o que dispõe o artigo 7º, inciso XVII, da Constituição da República, que garante, como direito social de todos os trabalhadores, o gozo de férias anuais remuneradas com, no mínimo, um terço a mais do que o salário normal;\nCONSIDERANDO que a jurisprudência dos Tribunais de Justiça e Tribunais de Contas reconhece, de modo pacífico, que os agentes políticos fazem jus à citada garantia constitucional, cuja percepção é condicionada à expressa previsão legal;\nCONSIDERANDO, por fim, os termos da Lei Municipal nº 4.929, de 23 de dezembro de 2020, que passou a garantir, como direito dos vereadores do município de Parauapebas, o gozo de férias anuais, remuneradas na forma do disposto no artigo 7º, inciso XVII, da Constituição Federal, cuja fruição deve, necessariamente, coincidir com os períodos de recesso parlamentar previstos na Lei Orgânica Municipal e no Regimento Interno da Câmara;\nRESOLVE:\nArt. 1º CONCEDER férias aos vereadores adiante nominados:\nMATRÍCULA NOME CARGO/FUNÇÃO PERÍODO AQUISITIVO PERÍODO DE GOZO 0570517 ANDERSON MARCOS MORATORIO VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569451 ELEOMARCIO ALMEIDA DE LIMA VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0563355 ELIAS FERREIRA DE ALMEIDA FILHO VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0563360 ELIENE SOARES DE SOUSA VEREADORA 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569459 ELVIS SILVA CRUZ VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569458 FRANCISCO ELOECIO SILVA LIMA VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569454 ISRAEL PEREIRA BARROS VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0563363 JOEL PEDRO ALVES VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569442 JOSEMIR SANTOS SILVA VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569446 JOSIVALDO ANTÔNIO DA SILVA VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0569443 LEONARDO DA SILVA MENDES VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024 0563356 ZACARIAS DE ASSUNÇÃO VIEIRA MARQUES VEREADOR 01/02/2023 - 31/01/2024 01/07/2024 - 30/07/2024\nArt. 2º Ao subsídio dos vereadores indicados no artigo 1º desta Portaria correspondente às férias deve ser acrescido o terço constitucional, na forma do artigo 7º, inciso XVII, da CRFB/88 e do artigo 4º, caput, da Lei Municipal nº 4.929, de 23 de dezembro de 2020.\nArt. 3º Esta Portaria entra em vigor na data de sua publicação.\nParauapebas, 27 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 24418 .\nLEI ORDINÁRIA .\nLEI Nº 5.488, DE 24 DE JUNHO DE 2024 TORNA OBRIGATÓRIA A APRESENTAÇÃO, SEMESTRALMENTE, DE CERTIDÃO NEGATIVA DE ANTECEDENTES CRIMINAIS DOS PROFISSIONAIS QUE ATENDEM CRIANÇAS E ADOLESCENTES NO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Esta Lei dispõe sobre a obrigatoriedade de apresentação de certidão negativa de antecedentes criminais dos profissionais que atendem crianças e adolescentes no município de Parauapebas.\n§ 1º O órgão competente da Administração Pública Municipal deverá exigir a certidão de antecedentes criminais para fins de ingresso no serviço público, bem como durante o período de atividade do servidor, a cada semestre.\n§ 2º A Administração Pública Municipal deve guardar sigilo dos dados a que obtiver acesso, adotando todas as medidas necessárias para resguardar a privacidade da pessoa objeto da consulta.\nArt. 2º Em consonância ao estabelecido no artigo 161-A, inciso II, da Lei Orgânica do Município de Parauapebas, fica vedada a permanência no serviço público, bem como a nomeação, posse ou contratação para cargos ou empregos públicos de pessoas condenadas em decisão transitada em julgado ou proferida por órgão judicial colegiado, desde a condenação até o transcurso do prazo de 2 (dois) anos após o cumprimento da pena, por:\nI - crimes sexuais contra vulnerável previstos nos artigos 217-A e seguintes do Código Penal Brasileiro, em especial:\na) estupro de vulnerável;\nb) corrupção de menores;\nc) satisfação de lascívia mediante presença de criança ou adolescente;\nd) favorecimento da prostituição ou de outra forma de exploração sexual de criança, de adolescente ou de vulnerável;\ne) divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia infantil;\nII - crimes previstos no Estatuto da Criança e do Adolescente, que tratam da produção, venda, distribuição, aquisição e posse de pornografia infantil e outras condutas relacionadas à pedofilia na internet;\nIII - outros crimes de natureza sexual contra crianças ou adolescentes previstos na legislação.\n§ 1º Os cargos e empregos públicos mencionados no caput deste artigo abrangem todos aqueles cujos ocupantes trabalhem no atendimento a crianças e adolescentes ou possuam lotação em unidade administrativa que lhes preste atendimento, tais como creches, escolas, abrigos, clínicas e estabelecimentos pediátricos.\n§ 2º Eventuais nomeações em discordância com o previsto na presente Lei serão declaradas nulas.\nArt. 3º O Poder Executivo poderá regulamentar a presente Lei no que couber.\nArt. 4º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 24 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.488, de 24 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05487",
+   "short": "Lei 5487/2024",
+   "title": "Lei nº 5.487, de 21 de junho de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3930",
+   "first_law": "lei-2024-05487",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-25",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/3930/lei_no_5.487-2024.pdf",
+     "sha256": "6dfc5f7c19e00455bb4e7ef1dd5f5f506242b7daca0ed7d143f7b79b07964443",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.487, DE 21 DE JUNHO DE 2024 INSTITUI A POLÍTICA DE TRANSPARÊNCIA DO VALOR COBRADO A TÍTULO DE IPTU.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a política de transparência do Imposto Predial e Territorial Urbano - IPTU - no Município de Parauapebas, incluindo, mas não se limitando a todos os elementos componentes da formação do seu valor final, sua cobrança e arrecadação, com os seguintes objetivos:\nI - instituir uma relação de cunho cooperativo entre a administração tributária municipal e o cidadão;\nII - disponibilizar ao cidadão informações, através de livre acesso, em qualquer tempo, das informações contidas no caput do artigo 1º desta Lei;\nIII - permitir o conhecimento público das variáveis que compõem o valor do tributo, especialmente os critérios que pautam a definição da base de cálculo;\nIV - garantir ao cidadão as informações objetivas necessárias que permitam ao contribuinte exercer o seu direito à contestação do tributo lançado de forma plena.\nParágrafo único. Na hipótese de as informações não poderem ser disponibilizadas de imediato, devem ser fornecidas no tempo máximo de 30 (trinta) dias corridos, contados do pedido, com a devida proteção aos dados pessoais, mas sempre de forma a respeitar o prazo de contestação, impugnação ou reclamação do tributo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O documento, eletrônico ou físico, expedido pelo Departamento Municipal de Arrecadação, que sirva como guia de arrecadação do IPTU deverá conter, ou trazer em anexo, as seguintes informações, de forma objetiva e concisa:\nI - todos os componentes e as variáveis envolvidas, bem como a fórmula de cálculo utilizada para se obter o valor do tributo do imóvel;\nII - as instruções atinentes a prazos, requisitos e provas necessárias para abertura de procedimento instituído para revisão, reclamação, contestação ou impugnação do tributo lançado.\nIII - sempre que houver alteração de qualquer das informações cadastrais do imóvel, o Formulário de Atualização Cadastral elaborado pela autoridade administrativa competente deverá ser anexado à notificação de lançamento e disponibilizado preferencialmente de forma eletrônica ao contribuinte.\nParágrafo único. A autoridade administrativa competente não poderá deixar de conhecer e examinar a contestação ou reclamação formulada pelo contribuinte em razão de vício formal que não lhe tenha sido previamente informado ou notificado para sanar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As informações completas e pormenorizadas referidas no artigo 2º desta Lei serão disponibilizadas aos cidadãos na internet, em endereço eletrônico a ser informado na guia de arrecadação do IPTU.\nParágrafo único. As informações referidas no caput deste artigo poderão ser consolidadas em uma ferramenta online de cálculo que permita a apuração do valor aproximado do IPTU por imóvel.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará a presente Lei no que achar pertinente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 21 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora RAFAEL RIBEIRO OLIVEIRA:02458394299 Assinado de forma digital por RAFAEL RIBEIRO OLIVEIRA:02458394299 18  DIÁRIO OFICIAL Nº 739 Terça-feira, 25 DE JUNHO DE 2024 .\nLEI ORDINÁRIA .\nLEI Nº 5.487, DE 21 DE JUNHO DE 2024 INSTITUI A POLÍTICA DE TRANSPARÊNCIA DO VALOR COBRADO A TÍTULO DE IPTU.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica instituída a política de transparência do Imposto Predial e Territorial Urbano - IPTU - no Município de Parauapebas, incluindo, mas não se limitando a todos os elementos componentes da formação do seu valor final, sua cobrança e arrecadação, com os seguintes objetivos:\nI - instituir uma relação de cunho cooperativo entre a administração tributária municipal e o cidadão;\nII - disponibilizar ao cidadão informações, através de livre acesso, em qualquer tempo, das informações contidas no caput do artigo 1º desta Lei;\nIII - permitir o conhecimento público das variáveis que compõem o valor do tributo, especialmente os critérios que pautam a definição da base de cálculo;\nIV - garantir ao cidadão as informações objetivas necessárias que permitam ao contribuinte exercer o seu direito à contestação do tributo lançado de forma plena.\nParágrafo único. Na hipótese de as informações não poderem ser disponibilizadas de imediato, devem ser fornecidas no tempo máximo de 30 (trinta) dias corridos, contados do pedido, com a devida proteção aos dados pessoais, mas sempre de forma a respeitar o prazo de contestação, impugnação ou reclamação do tributo.\nArt. 2º O documento, eletrônico ou físico, expedido pelo Departamento Municipal de Arrecadação, que sirva como guia de arrecadação do IPTU deverá conter, ou trazer em anexo, as seguintes informações, de forma objetiva e concisa:\nI - todos os componentes e as variáveis envolvidas, bem como a fórmula de cálculo utilizada para se obter o valor do tributo do imóvel;\nII - as instruções atinentes a prazos, requisitos e provas necessárias para abertura de procedimento instituído para revisão, reclamação, contestação ou impugnação do tributo lançado.\nIII - sempre que houver alteração de qualquer das informações cadastrais do imóvel, o Formulário de Atualização Cadastral elaborado pela autoridade administrativa competente deverá ser anexado à notificação de lançamento e disponibilizado preferencialmente de forma eletrônica ao contribuinte.\nParágrafo único. A autoridade administrativa competente não poderá deixar de conhecer e examinar a contestação ou reclamação formulada pelo contribuinte em razão de vício formal que não lhe tenha sido previamente informado ou notificado para sanar.\nArt. 3º As informações completas e pormenorizadas referidas no artigo 2º desta Lei serão disponibilizadas aos cidadãos na internet, em endereço eletrônico a ser informado na guia de arrecadação do IPTU.\nParágrafo único. As informações referidas no caput deste artigo poderão ser consolidadas em uma ferramenta online de cálculo que permita a apuração do valor aproximado do IPTU por imóvel.\nArt. 4º O Poder Executivo regulamentará a presente Lei no que achar pertinente.\nArt. 5º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 21 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 24276 LEI Nº 5.486, DE 21 DE JUNHO DE 2024 DISPÕE, COMO POSTURA MUNICIPAL, A OBRIGATORIEDADE DE DIVULGAÇÃO DAS EMPRESAS DISTRIBUIDORAS DE ÁGUA POTÁVEL OU DE REUSO, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica o Município de Parauapebas obrigado a disponibilizar, em seu portal de serviços na internet, de forma atualizada, a relação detalhada das empresas que distribuem água potável ou de reuso em âmbito local.\nArt. 2º O Poder Executivo poderá regulamentar a presente Lei no que couber.\nArt. 3º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 21 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.487, de 21 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05486",
+   "short": "Lei 5486/2024",
+   "title": "Lei nº 5.486, de 21 de junho de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3929",
+   "first_law": "lei-2024-05486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-25",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/3929/lei_no_5.486-2024.pdf",
+     "sha256": "0660f4eb72ef6a609e5829d85f7a90fb3ea407e29661d66a0a08eedc07df2c89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.486, DE 21 DE JUNHO DE 2024 DISPÕE, COMO POSTURA MUNICIPAL, A OBRIGATORIEDADE DE DIVULGAÇÃO DAS EMPRESAS DISTRIBUIDORAS DE ÁGUA POTÁVEL OU DE REUSO, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município de Parauapebas obrigado a disponibilizar, em seu portal de serviços na internet, de forma atualizada, a relação detalhada das empresas que distribuem água potável ou de reuso em âmbito local.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo poderá regulamentar a presente Lei no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 21 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Avenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 RAFAEL RIBEIRO OLIVEIRA:02458 394299 Assinado de forma digital por RAFAEL RIBEIRO OLIVEIRA:02458394299 18  DIÁRIO OFICIAL Nº 739 Terça-feira, 25 DE JUNHO DE 2024 .\nLEI ORDINÁRIA .\nESTADO DO PARÁ PODER LEGISLATIVO CÂMARA MUNICIPAL DE PARAUAPEBAS LEI Nº 5.487, DE 21 DE JUNHO DE 2024 INSTITUI A POLÍTICA DE TRANSPARÊNCIA DO VALOR COBRADO A TÍTULO DE IPTU.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica instituída a política de transparência do Imposto Predial e Territorial Urbano - IPTU - no Município de Parauapebas, incluindo, mas não se limitando a todos os elementos componentes da formação do seu valor final, sua cobrança e arrecadação, com os seguintes objetivos:\nI - instituir uma relação de cunho cooperativo entre a administração tributária municipal e o cidadão;\nII - disponibilizar ao cidadão informações, através de livre acesso, em qualquer tempo, das informações contidas no caput do artigo 1º desta Lei;\nIII - permitir o conhecimento público das variáveis que compõem o valor do tributo, especialmente os critérios que pautam a definição da base de cálculo;\nIV - garantir ao cidadão as informações objetivas necessárias que permitam ao contribuinte exercer o seu direito à contestação do tributo lançado de forma plena.\nParágrafo único. Na hipótese de as informações não poderem ser disponibilizadas de imediato, devem ser fornecidas no tempo máximo de 30 (trinta) dias corridos, contados do pedido, com a devida proteção aos dados pessoais, mas sempre de forma a respeitar o prazo de contestação, impugnação ou reclamação do tributo.\nArt. 2º O documento, eletrônico ou físico, expedido pelo Departamento Municipal de Arrecadação, que sirva como guia de arrecadação do IPTU deverá conter, ou trazer em anexo, as seguintes informações, de forma objetiva e concisa:\nI - todos os componentes e as variáveis envolvidas, bem como a fórmula de cálculo utilizada para se obter o valor do tributo do imóvel;\nII - as instruções atinentes a prazos, requisitos e provas necessárias para abertura de procedimento instituído para revisão, reclamação, contestação ou impugnação do tributo lançado.\nIII - sempre que houver alteração de qualquer das informações cadastrais do imóvel, o Formulário de Atualização Cadastral elaborado pela autoridade administrativa competente deverá ser anexado à notificação de lançamento e disponibilizado preferencialmente de forma eletrônica ao contribuinte.\nParágrafo único. A autoridade administrativa competente não poderá deixar de conhecer e examinar a contestação ou reclamação formulada pelo contribuinte em razão de vício formal que não lhe tenha sido previamente informado ou notificado para sanar.\nArt. 3º As informações completas e pormenorizadas referidas no artigo 2º desta Lei serão disponibilizadas aos cidadãos na internet, em endereço eletrônico a ser informado na guia de arrecadação do IPTU.\nParágrafo único. As informações referidas no caput deste artigo poderão ser consolidadas em uma ferramenta online de cálculo que permita a apuração do valor aproximado do IPTU por imóvel.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará a presente Lei no que achar pertinente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 21 de junho de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 24276 ESTADO DO PARÁ PODER LEGISLATIVO CÂMARA MUNICIPAL DE PARAUAPEBAS LEI Nº 5.486, DE 21 DE JUNHO DE 2024 DISPÕE, COMO POSTURA MUNICIPAL, A OBRIGATORIEDADE DE DIVULGAÇÃO DAS EMPRESAS DISTRIBUIDORAS DE ÁGUA POTÁVEL OU DE REUSO, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica o Município de Parauapebas obrigado a disponibilizar, em seu portal de serviços na internet, de forma atualizada, a relação detalhada das empresas que distribuem água potável ou de reuso em âmbito local.\nArt. 2º O Poder Executivo poderá regulamentar a presente Lei no que couber.\nArt. 3º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 21 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.486, de 21 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-05473",
+   "short": "Lei 5473/2024",
+   "title": "Lei nº 5.473, de 24 de maio de 2024",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3855",
+   "first_law": "lei-2024-05473",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-28",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/3855/lei_no_5.473.2024__publicada.pdf",
+     "sha256": "3db85f108fbaddcfd40792eb0f1ba13009cc1b34ecd7976a443dd633575273fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.473, DE 24 DE MAIO DE 2024 DISPÕE SOBRE A INSTALAÇÃO DE IMPRESSO COM CANAL DE DENÚNCIAS DENTRO DAS SALAS DE AULA DE ESCOLAS PÚBLICAS E PRIVADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Todas as escolas públicas e privadas do município de Parauapebas ficam obrigadas a instalar, em suas salas de aula, impresso em papel com canais de denúncia.\nParágrafo único. Os canais de denúncia de que trata o caput são, necessariamente, a direção da escola e o Conselho Tutelar, entre outros, com o objetivo de prevenir e coibir quaisquer tipos de condutas abusivas, tais como:\nI - bullying;\nII - maus-tratos;\nIII - assédio moral;\nIV - assédio sexual;\nV - ameaças contra aluno ou professor;\nVI - armas ou drogas nas dependências da escola;\nVII - planos de ataque às instituições de ensino;\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000\nVIII - aliciamentos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os receptores das denúncias ficam responsáveis por encaminhá-las às autoridades administrativas competentes ou às forças de segurança, a depender do caso.\nParágrafo único. As denúncias poderão ser feitas de forma anônima pelos alunos que assim preferirem, a fim de evitar represálias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constatado o não cumprimento da presente Lei, o estabelecimento de ensino privado ficará sujeito à multa equivalente a cinco salários mínimos, a ser aplicada em dobro em caso de reincidência, enquanto o estabelecimento de ensino público, por meio de seus dirigentes, sujeitar-se-á às medidas administrativas cabíveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar a presente Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 24 de maio de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Avenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 RAFAEL RIBEIRO OLIVEIRA:0245 8394299 Assinado de forma digital por RAFAEL RIBEIRO OLIVEIRA:0245839 4299 DIÁRIO OFICIAL Nº 720  11 Terça-feira, 28 DE MAIO DE 2024 ANEXO ÚNICO PORTARIA Nº 068/2024 - DESIGNAÇÃO DE GESTOR DE PARCERIA DADOS DA PARCERIA UNIDADE ADMINISTRATIVA SECRETARIA MUNICIPAL DE ESPORTE E LAZER - SEMEL ENTIDADE CONVENIADA Associação de Desporto Carajás - A D CARAJÁS CNPJ:\n31.819.662/0001-11.\nVIGÊNCIA Junho/2024 a setembro de 2024 OBJETO \"Ofertar o esporte, por meio da modalidade esportiva handebol visando atender crianças, adolescentes, jovens adultos dos bairros Cidade Jardim, Minérios, Novo Brasil, Liberdade e Bairro da Paz.\"\nCIÊNCIA DO SERVIDOR DESIGNADO Eu, Ernaldo Silva Castro, Assessor Especial V Dec. nº 934/2021, declaro-me ciente da designação ora atribuída e das funções que são inerentes à fiscalização da parceria acima mencionada.\n_________________________________________ Assinatura do Gestor/Fiscal Protocolo: 23360 ..\nLEGISLATIVO .\n.\n.\nCÂMARA MUNICIPAL .\n.\n.\nDIRETORIA LEGISLATIVA .\nPORTARIA Nº 319/2024 DECRETA PONTO FACULTATIVO NA CÂMARA MUNICIPAL DE PARAUAPEBAS NO DIA 31 DE MAIO DE 2024, EM VIRTUDE DAS COMEMORAÇÕES DE CORPUS CHRISTI O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS, usando das prerrogativas que lhe concede o artigo 28, caput, e inciso IV, do Regimento Interno da Câmara Municipal de Parauapebas;\nCONSIDERANDO as comemorações de Corpus Christi, do dia 30 de maio de 2024.\nRESOLVE:\nDECRETAR ponto facultativo na Câmara Municipal de Parauapebas no dia 31 de maio de 2024.\nArt. 2º Estão excluídas desta previsão as unidades administrativas cujos serviços não admitam paralisação, cuja avaliação ficará a cargo das respectivas chefias, que poderão estabelecer regime de escala ou plantão entre seus servidores.\nArt. 3º A jornada porventura realizada nos dias de ponto facultativo será remunerada normalmente; somente serão reputadas como extraordinárias as horas laboradas além da carga horária diária.\nArt. 4° Essa portaria entra em vigor na data de sua publicação.\nParauapebas/PA, 27 de maio de 2024.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 23371 .\nLEI ORDINÁRIA .\nLEI Nº 5.473, DE 24 DE MAIO DE 2024 DISPÕE SOBRE A INSTALAÇÃO DE IMPRESSO COM CANAL DE DENÚNCIAS DENTRO DAS SALAS DE AULA DE ESCOLAS PÚBLICAS E PRIVADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Todas as escolas públicas e privadas do município de Parauapebas ficam obrigadas a instalar, em suas salas de aula, impresso em papel com canais de denúncia.\nParágrafo único. Os canais de denúncia de que trata o caput são, necessariamente, a direção da escola e o Conselho Tutelar, entre outros, com o objetivo de prevenir e coibir quaisquer tipos de condutas abusivas, tais como:\nI - bullying;\nII - maus-tratos;\nIII - assédio moral;\nIV - assédio sexual;\nV - ameaças contra aluno ou professor;\nVI - armas ou drogas nas dependências da escola;\nVII - planos de ataque às instituições de ensino;\nVIII - aliciamentos.\nArt. 2º Os receptores das denúncias ficam responsáveis por encaminhá-las às autoridades administrativas competentes ou às forças de segurança, a depender do caso.\nParágrafo único. As denúncias poderão ser feitas de forma anônima pelos alunos que assim preferirem, a fim de evitar represálias.\nArt. 3º Constatado o não cumprimento da presente Lei, o estabelecimento de ensino privado ficará sujeito à multa equivalente a cinco salários mínimos, a ser aplicada em dobro em caso de reincidência, enquanto o estabelecimento de ensino público, por meio de seus dirigentes, sujeitar-se-á às medidas administrativas cabíveis.\nArt. 4º O Poder Executivo poderá regulamentar a presente Lei no que couber.\nArt. 5º Esta Lei entra em vigor na data da sua publicação.\nParauapebas/PA, 24 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.473, de 24 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
