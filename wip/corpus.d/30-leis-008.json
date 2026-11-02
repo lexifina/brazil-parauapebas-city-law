@@ -1,0 +1,154 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-05343": {
+   "label": "Lei nº 5.343, de 9 de novembro de 2023",
+   "title": "TORNA OBRIGATÓRIO GARANTIR À GESTANTE A POSSIBILIDADE DE OPTAR PELO PARTO CESARIANO A PARTIR DE 39ª SEMANA DE GESTAÇÃO, BEM COMO A ANALGESIA, MESMO QUANDO ESCOLHIDO O PARTO NORMAL.",
+   "kind": "law",
+   "enacted": "2023-11-09",
+   "published": "2023-11-16",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05323": {
+   "label": "Lei nº 5.323, de 11 de outubro de 2023",
+   "title": "OBRIGA A FIXAÇÃO, EM LOCAL VISÍVEL, DO NOME DO RESPONSÁVEL TÉCNICO PELOS ESTABELECIMENTOS FARMACÊUTICOS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2023-10-11",
+   "published": "2023-10-18",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4528",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-05343",
+   "short": "Lei 5343/2023",
+   "title": "Lei nº 5.343, de 9 de novembro de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4519",
+   "first_law": "lei-2023-05343",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-16",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2024/4519/redacao_final_lei_no_5.343_veto_total.pdf",
+     "sha256": "503d561b11d0b9e3accecf63076b302dcadbce3eda91b4952e7ab5951eeb76cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.343, DE 09 DE NOVEMBRO DE 2023 TORNA OBRIGATÓRIO GARANTIR À GESTANTE A POSSIBILIDADE DE OPTAR PELO PARTO CESARIANO A PARTIR DA 39ª SEMANA DE GESTAÇÃO, BEM COMO A ANALGESIA, MESMO QUANDO ESCOLHIDO O PARTO NORMAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É obrigatório garantir à parturiente o direito à cesariana eletiva, devendo a mulher ser respeitada em sua autonomia.\n§ 1º A cesariana eletiva só será realizada a partir de 39 (trinta e nove) semanas de gestação, após a parturiente ter sido devidamente conscientizada e informada acerca dos benefícios do parto normal e riscos de sucessivas cesarianas.\n§ 2º Na eventualidade de a opção da parturiente pela cesariana não ser observada, ficará o médico obrigado a registrar as razões em prontuário.\n§ 3º Caso haja orientação técnica justificada do médico pela cesariana, e a parturiente opte pelo parto normal, deverá prevalecer a indicação técnica do médico, visando resguardar tanto a vida do nascituro quanto a vida da parturiente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A parturiente que optar por ter seu filho em parto normal, apresentando condições clínicas para tanto, também deverá ser respeitada em sua autonomia.\nParágrafo único. Garante-se à parturiente o direito à analgesia.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caso o médico divirja da opção feita pela parturiente, poderá ele encaminhá-la a outro profissional para uma segunda opinião sobre o caso.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 9 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.343, de 9 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05323",
+   "short": "Lei 5323/2023",
+   "title": "Lei nº 5.323, de 11 de outubro de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4528",
+   "first_law": "lei-2023-05323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/4528/redacao_final_lei_veto_total_-_lei_5323_-_2023.pdf",
+     "sha256": "32b1d8eb773f79bf173ef74db211b23019e30377db936541234a52b402bc6a09",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.323, DE 11 DE OUTUBRO DE 2023 OBRIGA A FIXAÇÃO, EM LOCAL VISÍVEL, DO NOME DO RESPONSÁVEL TÉCNICO PELOS ESTABELECIMENTOS FARMACÊUTICOS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Todos os estabelecimentos farmacêuticos no âmbito de Parauapebas ficam obrigados a fixar, em local visível ao público, as seguintes informações:\nI - nome do farmacêutico responsável técnico;\nII - número do registro do farmacêutico no Conselho Regional de Farmácia (CRF);\nIII - número do telefone da Vigilância Sanitária para reclamações e orientações.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento desta Lei, a cada fiscalização, acarretará:\nI - advertência, com notificação dos responsáveis para a regularização no prazo máximo e improrrogável de 15 (quinze) dias; e\nII - em caso de reincidência ou da não regularização dentro do prazo estipulado no inciso I deste artigo, aplicação ao infrator de multa no valor de R$ 2.000,00 (dois mil reais), sem prejuízo das sanções previstas nas leis que preveem as referidas isenções.\nParágrafo único. A multa de que trata o inciso II deste artigo será atualizada anualmente pelo Índice de Preços ao Consumidor Amplo (IPCA) ou outro índice oficial que vier a substituí-lo.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 11 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.323, de 11 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
