@@ -1,0 +1,549 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "7 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-05278": {
+   "label": "Lei nº 5.278, de 1 de setembro de 2023",
+   "title": "DISPÕE SOBRE A REALIZAÇÃO DE ANÁLISE DA ÁGUA DOS RESERVATÓRIOS DAS ESCOLAS E CRECHES DA REDE PÚBLICA MUNICIPAL DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-06",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3639",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05277": {
+   "label": "Lei nº 5.277, de 1 de setembro de 2023",
+   "title": "INSTITUI A POLÍTICA MUNICIPAL DE CUIDADO INTEGRAL ÀS PESSOAS COM TRANSTORNO DO ESPECTRO AUTISTA - TEA NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-06",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3640",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05276": {
+   "label": "Lei nº 5.276, de 1 de setembro de 2023",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DA INSTALAÇÃO DE DISPOSITIVO ELETRÔNICO DE SEGURANÇA DO TIPO \"BOTÃO DE PÂNICO\" NAS ESCOLAS DA REDE PÚBLICA MUNICIPAL.",
+   "kind": "law",
+   "enacted": "2023-09-01",
+   "published": "2023-09-06",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3644",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05274": {
+   "label": "Lei nº 5.274, de 31 de agosto de 2023",
+   "title": "DISPÕE SOBRE O DEVER DOS CONDÔMINOS, LOCATÁRIOS, POSSUIDORES E SÍNDICOS DE INFORMAREM À AUTORIDADE POLICIAL COMPETENTE SOBRE OS CASOS OU SUSPEITAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2023-08-31",
+   "published": null,
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05273": {
+   "label": "Lei nº 5.273, de 31 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE AVALIAÇÃO MÉDICA E PSICOLÓGICA DE ALUNOS NO PRIMEIRO ANO DO ENSINO FUNDAMENTAL NAS ESCOLAS DA REDE MUNICIPAL DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-08-31",
+   "published": "2023-09-06",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4547",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05267": {
+   "label": "Lei nº 5.267, de 24 de agosto de 2023",
+   "title": "DISPÕE SOBRE AUTORIZAÇÃO DO ACOMPANHAMENTO DE UM DOS PAIS OU RESPONSÁVEL DE CRIANÇAS E ADOLESCENTES, DURANTE O PERÍODO PRÉ-OPERATÓRIO, NO MOMENTO DE APLICAÇÃO DA ANESTESIA.",
+   "kind": "law",
+   "enacted": "2023-08-24",
+   "published": "2023-09-06",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3637",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-05265": {
+   "label": "Lei nº 5.265, de 11 de agosto de 2023",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DO \"SELO DE QUALIDADE\" PARA AS EMPRESAS QUE NÃO TENHAM DENTRE OS SEUS COLABORADORES, AGRESSORES DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2023-08-11",
+   "published": null,
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3699",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-05278",
+   "short": "Lei 5278/2023",
+   "title": "Lei nº 5.278, de 1 de setembro de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3639",
+   "first_law": "lei-2023-05278",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-06",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/3639/leis_publicadas_-_pl_no_059-2023.pdf",
+     "sha256": "7ac77879988d52eb63e5c577029391ff02d6a2bd09b162585236846b04e2a0b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.278, DE 1º DE SETEMBRO DE 2023 DISPÕE SOBRE A REALIZAÇÃO DE ANÁLISE DA ÁGUA DOS RESERVATÓRIOS DAS ESCOLAS E CRECHES DA REDE PÚBLICA MUNICIPAL DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurada a realização semestral de coleta de amostras para análise das águas dos reservatórios das escolas e creches públicas municipais existentes em Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A realização da análise das amostras mencionadas no artigo 1º desta Lei poderá ser efetuada pelo órgão competente do Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Será dada a devida publicidade ao resultado das análises, por meio do site oficial da Prefeitura Municipal de Parauapebas, com a relação nominal de cada unidade de ensino analisada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Deverá ser avaliado se a água é potável, se está em condições para o consumo humano, se seus parâmetros microbiológicos, físicos, químicos e radioativos atendem ao padrão de potabilidade e se oferece riscos à saúde.\nParágrafo único. Nos casos em que for constatado que a água não obedece ao padrão de potabilidade, oferecendo riscos à saúde, serão tomadas providências imediatas pelos órgãos públicos responsáveis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Deverão ser realizadas campanhas educativas sobre a importância da qualidade da água nas escolas e creches.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 Parauapebas/PA, 4 de setembro de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Avenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 RAFAEL RIBEIRO OLIVEIRA:02458 394299 Assinado de forma digital por RAFAEL RIBEIRO OLIVEIRA:02458394299 14  DIÁRIO OFICIAL Nº 508 Quarta-feira, 06 DE SETEMBRO DE 2023 LEI Nº 5.276, DE 1º DE SETEMBRO DE 2023 DISPÕE SOBRE A OBRIGATORIEDADE DA INSTALAÇÃO DE DISPOSITIVO ELETRÔNICO DE SEGURANÇA DO TIPO \"BOTÃO DE PÂNICO\" NAS ESCOLAS DA REDE PÚBLICA MUNICIPAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica obrigatória a instalação de dispositivo eletrônico de segurança do tipo \"botão de pânico\" nas escolas públicas da rede municipal de ensino de Parauapebas.\n§ 1º O botão de pânico deverá ser instalado em local da escola onde haja restrição, por questão funcional, de acesso a alunos, a fim de evitar o acionamento desnecessário.\n§ 2º Entende-se por botão de pânico o equipamento formado por um receptor e botão de acionamento que será usado para enviar sinal de alerta a uma central de monitoramento que deverá estar instalada na sede da Guarda Municipal (GM), neste município.\n§ 3º Deverá ainda ser instalado dispositivo que acione sirene de alto volume no lado externo da escola, para chamar atenção de transeuntes, alertando à possibilidade de ocorrência de ato de violência no local.\nArt. 2º O Poder Executivo regulamentará a presente Lei, no que couber.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 4 de setembro de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 15711 LEI Nº 5.277, DE 1º DE SETEMBRO DE 2023 INSTITUI A POLÍTICA MUNICIPAL DE CUIDADO INTEGRAL ÀS PESSOAS COM TRANSTORNO DO ESPECTRO AUTISTA - TEA NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica instituída a Política Municipal de Cuidado Integral às Pessoas com Transtorno do Espectro Autista - TEA no Município de Parauapebas, para plena efetivação dos direitos fundamentais previstos na Constituição Federal e em cumprimento à Lei nº 12.764/2012, que estabelece a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, e à Lei Estadual nº 9.061/2020.\nArt. 2º A Política Municipal de Cuidado Integral às Pessoas com Transtorno do Espectro Autista - TEA deverá observar as seguintes diretrizes:\nI - a atenção integral às necessidades de saúde objetivando o diagnóstico precoce, o atendimento multiprofissional e o acesso a medicamentos e nutrientes;\nII - o estímulo à inserção da pessoa com Transtorno do Espectro Autista no mercado de trabalho, observadas suas peculiaridades e as disposições da Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente;\nIII - a participação da comunidade e entidades na formulação de políticas públicas, controle social de sua implantação, acompanhamento e avaliação;\nIV - articulação de serviços e programas já existentes no Sistema Único de Saúde e no Sistema Único de Assistência Social;\nV - a intersetorialidade no atendimento e no desenvolvimento das ações;\nVI - a responsabilidade do Poder Público Municipal quanto à informação relativa ao transtorno e suas implicações;\nVII - delimitação de metas e prazos, assim como sistema de divulgação e avaliação;\nVIII - uso de tecnologia em todos os níveis de ação; e\nIX - o incentivo à formação e à capacitação de profissionais especializados no atendimento na área de educação, saúde e assistência social.\nArt. 3º O cuidado integral das pessoas com Transtorno do Espectro Autista - TEA observará os seguintes princípios fundamentais, respeitada a vontade dos indivíduos ou de seus representantes legais:\nI - integrar os aspectos psicológicos e sociais ao aspecto clínico de cuidado dos pacientes;\nII - oferecer um sistema de apoio para ajudar a família a lidar com os desafios impostos pela doença, em seu próprio ambiente;\nIII - oferecer um sistema de suporte para ajudar as pessoas com Transtorno do Espectro Autista a viverem o mais ativamente possível; e\nIV - usar uma abordagem interdisciplinar para acessar necessidades clínicas e psicossociais das pessoas com TEA e de seus familiares.\nArt. 4º O atendimento à pessoa com Transtorno do Espectro Autista será prestado de forma integrada pelos serviços de:\nI - saúde;\nII - educação; e\nIII - assistência social.\nArt. 5º Compete ao Município garantir e ministrar, através de equipe multiprofissional, a informação, o treinamento e a especialização aos profissionais que atuam nos serviços mencionados nos incisos I, II e III do artigo 4º desta Lei.\nArt. 6º É garantido o acesso integral a ações e serviços de saúde, assistência social e educação, com atenção às peculiaridades do tratamento, incluindo:\nI - atendimento especializado nas seguintes áreas:\na) neuropediatria;\nb) psiquiatria;\nc) psicologia;\nd) psicopedagogia;\ne) psicoterapia comportamental;\nf) odontologia;\ng) fonoaudiologia;\nh) fisioterapia;\ni) educação física;\nj) equoterapia;\nk) natação;\nl) nutricionista;\nm) psicomotricista.\nParágrafo único. O atendimento especializado previsto no inciso I deste artigo, para sua maior eficácia, pode ser fornecido de forma integrada entre as áreas citadas, independente de laudo ou diagnóstico estabelecido, podendo incluir outras áreas não mencionadas, conforme avaliação multiprofissional.\nArt. 7º É garantida a educação da criança com Transtorno do Espectro Autista - TEA dentro do mesmo ambiente escolar das demais crianças e, para tal, o Município se responsabiliza por:\nI - capacitar os profissionais que atuam nas escolas do Município para o acolhimento e a inclusão destes alunos, com o objetivo de identificar comportamentos relacionados ao Transtorno do Espectro Autista - TEA e encaminhar à equipe multidisciplinar de atendimento;\nII - garantir suporte escolar complementar especializado (AEE) para o aluno com Transtorno do Espectro Autista - TEA incluído em classe comum do ensino regular;\nIII - garantir estrutura e adaptações de material escolar adequado às necessidades educacionais destes alunos;\nIV - garantir o acesso ao ensino voltado para jovens e adultos (EJA) às pessoas com Transtorno do Espectro Autista - TEA ou deficiência que atingiram a idade adulta sem terem sido devidamente escolarizadas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O gestor escolar da rede municipal de educação, ou autoridade competente, que recusar a matrícula de aluno com Transtorno do Espectro Autista, sem justificativa legal, estará sujeito às penalidades administrativas cabíveis, inclusive àquelas determinadas na legislação federal e estadual.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Município se responsabilizará por:\nI - prestar apoio social e psicológico às famílias de pessoas diagnosticadas com Transtorno do Espectro Autista;\nII - desenvolver e manter programas de apoio comunitário que propiciem oportunidades de integração social de pessoas diagnosticadas com Transtorno do Espectro Autista;\nIII - garantir o transporte público adequado para as pessoas com Transtorno do Espectro Autista, inclusive através do Passe Livre municipal, tanto para o autista como para o seu responsável legal, disponibilizando informação e esclarecimento a profissionais do transporte público municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Suprimido pela Emenda Supressiva nº 008/2023.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. No âmbito de sua competência, o município buscará formas de incentivar entidades e universidades sediadas em seu território visando ao desenvolvimento de pesquisas e/ou projetos multidisciplinares com foco no autismo e na melhoria de vida das pessoas com Transtorno do Espectro Autista - TEA.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nParauapebas/PA, 4 de setembro de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 15712 LEI Nº 5.278, DE 1º DE SETEMBRO DE 2023 DISPÕE SOBRE A REALIZAÇÃO DE ANÁLISE DA ÁGUA DOS RESERVATÓRIOS DAS ESCOLAS E CRECHES DA REDE PÚBLICA MUNICIPAL DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica assegurada a realização semestral de coleta de amostras para análise das águas dos reservatórios das escolas e creches públicas municipais existentes em Parauapebas.\nArt. 2º A realização da análise das amostras mencionadas no artigo 1º desta Lei poderá ser efetuada pelo órgão competente do Poder Executivo.\nArt. 3º Será dada a devida publicidade ao resultado das análises, por meio do site oficial da Prefeitura Municipal de Parauapebas, com a relação nominal de cada unidade de ensino analisada.\nArt. 4º Deverá ser avaliado se a água é potável, se está em condições para o consumo humano, se seus parâmetros microbiológicos, físicos, químicos e radioativos atendem ao padrão de potabilidade e se oferece riscos à saúde.\nParágrafo único. Nos casos em que for constatado que a água não obedece ao padrão de potabilidade, oferecendo riscos à saúde, serão tomadas providências imediatas pelos órgãos públicos responsáveis.\nArt. 5º Deverão ser realizadas campanhas educativas sobre a importância da qualidade da água nas escolas e creches.\nArt. 6º O Poder Executivo poderá regulamentar esta Lei, no que couber.\nArt. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 4 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.278, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05277",
+   "short": "Lei 5277/2023",
+   "title": "Lei nº 5.277, de 1 de setembro de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3640",
+   "first_law": "lei-2023-05277",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-06",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/3640/lei_no_5.277-2023_pl_no_009-2023.pdf",
+     "sha256": "84c07cf083806c46af6f0983b62135e0f48f453c8f0c68485fd94f53258e2fd0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.277, DE 1º DE SETEMBRO DE 2023 INSTITUI A POLÍTICA MUNICIPAL DE CUIDADO INTEGRAL ÀS PESSOAS COM TRANSTORNO DO ESPECTRO AUTISTA - TEA NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal de Cuidado Integral às Pessoas com Transtorno do Espectro Autista - TEA no Município de Parauapebas, para plena efetivação dos direitos fundamentais previstos na Constituição Federal e em cumprimento à Lei nº 12.764/2012, que estabelece a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, e à Lei Estadual nº 9.061/2020.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Política Municipal de Cuidado Integral às Pessoas com Transtorno do Espectro Autista - TEA deverá observar as seguintes diretrizes:\nI - a atenção integral às necessidades de saúde objetivando o diagnóstico precoce, o atendimento multiprofissional e o acesso a medicamentos e nutrientes;\nII - o estímulo à inserção da pessoa com Transtorno do Espectro Autista no mercado de trabalho, observadas suas peculiaridades e as disposições da Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente;\nIII - a participação da comunidade e entidades na formulação de políticas públicas, controle social de sua implantação, acompanhamento e avaliação;\nIV - articulação de serviços e programas já existentes no Sistema Único de Saúde e no Sistema Único de Assistência Social;\nV - a intersetorialidade no atendimento e no desenvolvimento das ações;\nVI - a responsabilidade do Poder Público Municipal quanto à informação relativa ao transtorno e suas implicações;\nVII - delimitação de metas e prazos, assim como sistema de divulgação e avaliação;\nVIII - uso de tecnologia em todos os níveis de ação; e\nIX - o incentivo à formação e à capacitação de profissionais especializados no atendimento na área de educação, saúde e assistência social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O cuidado integral das pessoas com Transtorno do Espectro Autista - TEA observará os seguintes princípios fundamentais, respeitada a vontade dos indivíduos ou de seus representantes legais:\nI - integrar os aspectos psicológicos e sociais ao aspecto clínico de cuidado dos pacientes;\nII - oferecer um sistema de apoio para ajudar a família a lidar com os desafios impostos pela doença, em seu próprio ambiente;\nIII - oferecer um sistema de suporte para ajudar as pessoas com Transtorno do Espectro Autista a viverem o mais ativamente possível; e\nIV - usar uma abordagem interdisciplinar para acessar necessidades clínicas e psicossociais das pessoas com TEA e de seus familiares.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O atendimento à pessoa com Transtorno do Espectro Autista será prestado de forma integrada pelos serviços de:\nI - saúde;\nII - educação; e\nIII - assistência social.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Compete ao Município garantir e ministrar, através de equipe multiprofissional, a informação, o treinamento e a especialização aos profissionais que atuam nos serviços mencionados nos incisos I, II e III do artigo 4º desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º É garantido o acesso integral a ações e serviços de saúde, assistência social e educação, com atenção às peculiaridades do tratamento, incluindo:\nI - atendimento especializado nas seguintes áreas:\na) neuropediatria;\nb) psiquiatria;\nc) psicologia;\nd) psicopedagogia;\ne) psicoterapia comportamental;\nf) odontologia;\ng) fonoaudiologia;\nh) fisioterapia;\ni) educação física;\nj) equoterapia;\nk) natação;\nl) nutricionista;\nm) psicomotricista.\nParágrafo único. O atendimento especializado previsto no inciso I deste artigo, para sua maior eficácia, pode ser fornecido de forma integrada entre as áreas citadas, independente de laudo ou diagnóstico estabelecido, podendo incluir outras áreas não mencionadas, conforme avaliação multiprofissional.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º É garantida a educação da criança com Transtorno do Espectro Autista - TEA dentro do mesmo ambiente escolar das demais crianças e, para tal, o Município se responsabiliza por:\nI - capacitar os profissionais que atuam nas escolas do Município para o acolhimento e a inclusão destes alunos, com o objetivo de identificar comportamentos relacionados ao Transtorno do Espectro Autista - TEA e encaminhar à equipe multidisciplinar de atendimento;\nII - garantir suporte escolar complementar especializado (AEE) para o aluno com Transtorno do Espectro Autista - TEA incluído em classe comum do ensino regular;\nIII - garantir estrutura e adaptações de material escolar adequado às necessidades educacionais destes alunos;\nIV - garantir o acesso ao ensino voltado para jovens e adultos (EJA) às pessoas com Transtorno do Espectro Autista - TEA ou deficiência que atingiram a idade adulta sem terem sido devidamente escolarizadas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O gestor escolar da rede municipal de educação, ou autoridade competente, que recusar a matrícula de aluno com Transtorno do Espectro Autista, sem justificativa legal, estará sujeito às penalidades administrativas cabíveis, inclusive àquelas determinadas na legislação federal e estadual.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Município se responsabilizará por:\nI - prestar apoio social e psicológico às famílias de pessoas diagnosticadas com Transtorno do Espectro Autista;\nII - desenvolver e manter programas de apoio comunitário que propiciem oportunidades de integração social de pessoas diagnosticadas com Transtorno do Espectro Autista;\nIII - garantir o transporte público adequado para as pessoas com Transtorno do Espectro Autista, inclusive através do Passe Livre municipal, tanto para o autista como para o seu responsável legal, disponibilizando informação e esclarecimento a profissionais do transporte público municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Suprimido pela Emenda Supressiva nº 008/2023.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. No âmbito de sua competência, o município buscará formas de incentivar entidades e universidades sediadas em seu território visando ao desenvolvimento de pesquisas e/ou projetos multidisciplinares com foco no autismo e na melhoria de vida das pessoas com Transtorno do Espectro Autista - TEA.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nParauapebas/PA, 4 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.277, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05276",
+   "short": "Lei 5276/2023",
+   "title": "Lei nº 5.276, de 1 de setembro de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3644",
+   "first_law": "lei-2023-05276",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-06",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/3644/lei_no_5.276-2023_pl_no_60-2023.pdf",
+     "sha256": "2cb514b4e3861d74f6596ffde13c2f885ef975ed87dcb05a25c1152db78dc1df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.276, DE 1º DE SETEMBRO DE 2023 DISPÕE SOBRE A OBRIGATORIEDADE DA INSTALAÇÃO DE DISPOSITIVO ELETRÔNICO DE SEGURANÇA DO TIPO \"BOTÃO DE PÂNICO\" NAS ESCOLAS DA REDE PÚBLICA MUNICIPAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica obrigatória a instalação de dispositivo eletrônico de segurança do tipo \"botão de pânico\" nas escolas públicas da rede municipal de ensino de Parauapebas.\n§ 1º O botão de pânico deverá ser instalado em local da escola onde haja restrição, por questão funcional, de acesso a alunos, a fim de evitar o acionamento desnecessário.\n§ 2º Entende-se por botão de pânico o equipamento formado por um receptor e botão de acionamento que será usado para enviar sinal de alerta a uma central de monitoramento que deverá estar instalada na sede da Guarda Municipal (GM), neste município.\n§ 3º Deverá ainda ser instalado dispositivo que acione sirene de alto volume no lado externo da escola, para chamar atenção de transeuntes, alertando à possibilidade de ocorrência de ato de violência no local.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 Parauapebas/PA, 4 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.276, de 1 de setembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05274",
+   "short": "Lei 5274/2023",
+   "title": "Lei nº 5.274, de 31 de agosto de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4548",
+   "first_law": "lei-2023-05274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-31",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/4548/redacao_final_lei_no_5.274-2023_pl_no_120-2021_1.pdf",
+     "sha256": "772bf906f9561a55bc19f26033298974b4c1b521dafb8618fa30c19be10ed202",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.274, DE 31 DE AGOSTO DE 2023 DISPÕE SOBRE O DEVER DOS CONDÔMINOS, LOCATÁRIOS, POSSUIDORES E SÍNDICOS DE INFORMAREM À AUTORIDADE POLICIAL COMPETENTE SOBRE OS CASOS OU SUSPEITAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O município de Parauapebas reconhece o dever dos condôminos, locatários, possuidores e síndicos de informarem à autoridade policial competente sobre os casos ou suspeitas de violência doméstica e familiar no âmbito do município de Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei, após cumprir todo o seu rito e ser aprovada, deve ser divulgada nas áreas comuns (portaria, salões de festa, quadras de esporte, piscinas, entre outros) dos condomínios de Parauapebas, conjuntamente com os canais de atendimento à mulher e da Patrulha Maria da Penha.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 4 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.274, de 31 de agosto de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05273",
+   "short": "Lei 5273/2023",
+   "title": "Lei nº 5.273, de 31 de agosto de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/4547",
+   "first_law": "lei-2023-05273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-06",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/4547/redacao_final_lei_no_5.273-2023_pl_no_103-2021_1.pdf",
+     "sha256": "0bd3ab11d7e605aed4703615b8bc6889e104daf2828929d83c57c82af62e6640",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.273, DE 31 DE AGOSTO DE 2023 DISPÕE SOBRE A OBRIGATORIEDADE DE AVALIAÇÃO MÉDICA E PSICOLÓGICA DE ALUNOS NO PRIMEIRO ANO DO ENSINO FUNDAMENTAL NAS ESCOLAS DA REDE MUNICIPAL DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A avaliação médica e psicológica de alunos matriculados em estabelecimento de ensino fundamental da rede pública municipal de ensino é obrigatória, nos termos de que trata esta Lei, para o diagnóstico precoce de distúrbios que prejudiquem o aprendizado e o desenvolvimento.\nParágrafo único. Os alunos serão avaliados no primeiro ano do ensino fundamental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A avaliação constante do art. 1º compreenderá o diagnóstico de distúrbios psicomotores, neurocomportamentais, neurológicos, intelectuais, psicológicos ou físicos, que prejudiquem o aprendizado e o desenvolvimento dos alunos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A avaliação de que trata esta Lei será realizada por equipe técnica multidisciplinar composta por médicos, oftalmologistas, fonoaudiólogos e psicólogos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Identificado algum tipo de distúrbio, o aluno receberá atendimento especializado e será encaminhado para tratamento, quando for o caso.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução da presente Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 4 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.273, de 31 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05267",
+   "short": "Lei 5267/2023",
+   "title": "Lei nº 5.267, de 24 de agosto de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3637",
+   "first_law": "lei-2023-05267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-09-06",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/3637/leis_publicadas_-_pl_no_048-2023.pdf",
+     "sha256": "3935cc75792a470eb3617d0d80487960b67f877ab81a1b80f409844c54d309e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.267, DE 24 DE AGOSTO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO DO ACOMPANHAMENTO DE UM DOS PAIS OU RESPONSÁVEL DE CRIANÇAS E ADOLESCENTES, DURANTE O PERÍODO PRÉ-OPERATÓRIO, NO MOMENTO DE APLICAÇÃO DA ANESTESIA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o acompanhamento de um dos pais ou responsável de crianças e adolescentes, durante o período pré-operatório, no momento de aplicação da anestesia.\nParágrafo único. O direito disposto no caput poderá ser exercido por um dos pais ou responsável, se assim o desejar, mediante solicitação junto ao estabelecimento, apresentando a documentação oficial de identificação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os estabelecimentos de saúde devem informar o direito a que se refere o art. 1º desta Lei por meio de informativo afixado em local visível e de fácil acesso em seu interior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento da obrigação prevista nesta Lei sujeitará o estabelecimento de saúde à multa de R$ 1.000,00 (um mil reais) e de R$ 2.000,00 (dois mil reais) no caso de reincidência, sendo os valores corrigidos anualmente pelo Índice de Preços ao Consumidor Amplo (IPCA) ou outro índice oficial que vier a substituí-lo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 Parauapebas/PA, 29 de agosto de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Avenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 RAFAEL RIBEIRO OLIVEIRA:02458394299 Assinado de forma digital por RAFAEL RIBEIRO OLIVEIRA:02458394 DIÁRIO OFICIAL Nº 508  13 Quarta-feira, 06 DE SETEMBRO DE 2023 1º - Nos dias de sexta-feira, o horário de funcionamento dos setores administrativos do Serviço Autônomo de Água e Esgoto de Parauapebas será realizado em regime de horário corrido, compreendido das 08:00 às 14:00 horas, observadas as determinações legais constantes no Decreto Municipal nº 904, de 31 de julho de 2023.\n2º - Os servidores ocupantes de cargos em comissão ou função de direção, chefia e assessoramento, lotados nos setores administrativos da Autarquia ficam submetidos ao regime de horário de trabalho estabelecido nesta Portaria.\n3º - Permanece inalterado o horário de funcionamento de atendimento ao público realizado pelo setor de contas e consumo.\nArt. 2º - Revogadas as disposições em contrário.\nArt. 3º - Esta Portaria entra em vigor na data de sua publicação.\nParauapebas/PA, 04 de setembro de 2023.\nElson Cardoso de Jesus Diretor Executivo do SAAEP Dec. nº 1698/2021 Protocolo: 15701 ..\nLEGISLATIVO .\n.\n.\nCÂMARA MUNICIPAL .\n.\n.\nDIRETORIA LEGISLATIVA .\n.\n.\nPORTARIAS .\nPORTARIA Nº 454/2023 DECRETA PONTO FACULTATIVO NA CÂMARA MUNICIPAL DE PARAUAPEBAS NO DIA 08 DE SETEMBRO DE 2023, EM VIRTUDE DO FERIADO DA INDEPENDÊNCIA DO BRASIL O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS, usando das prerrogativas que lhe concede o artigo 28, caput, e inciso IV, do Regimento Interno da Câmara Municipal de Parauapebas;\nCONSIDERANDO as festividades do dia 07 de setembro de 2023, feriado da Independência do Brasil, devidamente regulamentado pela Lei Nacional nº 662 de 6 de abril de 1949;\nRESOLVE:\nArt. 1º DECRETAR ponto facultativo na Câmara Municipal de Parauapebas no dia 08 de setembro de 2023.\nArt. 2º Estão excluídas desta previsão as unidades administrativas cujos serviços não admitam paralisação, cuja avaliação ficará a cargo das respectivas chefias, que poderão estabelecer regime de escala ou plantão entre seus servidores.\nArt. 3º A jornada porventura realizada nos dias de ponto facultativo será remunerada normalmente; somente serão reputadas como extraordinárias as horas laboradas além da carga horária diária.\nArt. 4° Esta portaria entra em vigor na data de sua publicação.\nParauapebas, 05 de setembro de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 15704 ..\nLEI ORDINÁRIA .\nLEI Nº 5.244, DE 20 DE JUNHO DE 2023 DISPÕE SOBRE A REALIZAÇÃO DE TESTES DE GLICEMIA, BEM COMO A INCLUSÃO DE ALIMENTAÇÃO DIRIGIDA A ALUNOS DIABÉTICOS, INTOLERANTES À LACTOSE E CELÍACOS NA MERENDA DE ESCOLAS E CRECHES DA REDE PÚBLICA MUNICIPAL DE ENSINO EM PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica instituída a realização de testes de glicemia nas escolas e creches da rede pública municipal de ensino de Parauapebas.\nArt. 2º O Poder Executivo fica obrigado a promover gradativamente a inclusão de alimentação dirigida a alunos diabéticos, intolerantes à lactose e celíacos na merenda das escolas da rede pública municipal.\nArt. 3º O Poder Executivo poderá regulamentar a presente Lei em todos os aspectos necessários à sua efetiva aplicação.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 29 de agosto de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 15705 LEI Nº 5.267, DE 24 DE AGOSTO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO DO ACOMPANHAMENTO DE UM DOS PAIS OU RESPONSÁVEL DE CRIANÇAS E ADOLESCENTES, DURANTE O PERÍODO PRÉ-OPERATÓRIO, NO MOMENTO DE APLICAÇÃO DA ANESTESIA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º Fica autorizado o acompanhamento de um dos pais ou responsável de crianças e adolescentes, durante o período pré-operatório, no momento de aplicação da anestesia.\nParágrafo único. O direito disposto no caput poderá ser exercido por um dos pais ou responsável, se assim o desejar, mediante solicitação junto ao estabelecimento, apresentando a documentação oficial de identificação.\nArt. 2º Os estabelecimentos de saúde devem informar o direito a que se refere o art. 1º desta Lei por meio de informativo afixado em local visível e de fácil acesso em seu interior.\nArt. 3º O descumprimento da obrigação prevista nesta Lei sujeitará o estabelecimento de saúde à multa de R$ 1.000,00 (um mil reais) e de R$ 2.000,00 (dois mil reais) no caso de reincidência, sendo os valores corrigidos anualmente pelo Índice de Preços ao Consumidor Amplo (IPCA) ou outro índice oficial que vier a substituí-lo.\nArt. 4º O Poder Executivo poderá regulamentar esta Lei no que couber.\nArt. 5º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 29 de agosto de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 15706 LEI Nº 5.273, DE 31 DE AGOSTO DE 2023 DISPÕE SOBRE A OBRIGATORIEDADE DE AVALIAÇÃO MÉDICA E PSICOLÓGICA DE ALUNOS NO PRIMEIRO ANO DO ENSINO FUNDAMENTAL NAS ESCOLAS DA REDE MUNICIPAL DE ENSINO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º A avaliação médica e psicológica de alunos matriculados em estabelecimento de ensino fundamental da rede pública municipal de ensino é obrigatória, nos termos de que trata esta Lei, para o diagnóstico precoce de distúrbios que prejudiquem o aprendizado e o desenvolvimento.\nParágrafo único. Os alunos serão avaliados no primeiro ano do ensino fundamental.\nArt. 2º A avaliação constante do art. 1º compreenderá o diagnóstico de distúrbios psicomotores, neurocomportamentais, neurológicos, intelectuais, psicológicos ou físicos, que prejudiquem o aprendizado e o desenvolvimento dos alunos.\nArt. 3º A avaliação de que trata esta Lei será realizada por equipe técnica multidisciplinar composta por médicos, oftalmologistas, fonoaudiólogos e psicólogos.\nArt. 4º Identificado algum tipo de distúrbio, o aluno receberá atendimento especializado e será encaminhado para tratamento, quando for o caso.\nArt. 5º O Poder Executivo poderá regulamentar esta Lei, no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da execução da presente Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 4 de setembro de 2023.\nRAFAEL RIBEIRO OLIVEIRA Presidente da Mesa Diretora Protocolo: 15708 LEI Nº 5.274, DE 31 DE AGOSTO DE 2023 DISPÕE SOBRE O DEVER DOS CONDÔMINOS, LOCATÁRIOS, POSSUIDORES E SÍNDICOS DE INFORMAREM À AUTORIDADE POLICIAL COMPETENTE SOBRE OS CASOS OU SUSPEITAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\nArt. 1º O município de Parauapebas reconhece o dever dos condôminos, locatários, possuidores e síndicos de informarem à autoridade policial competente sobre os casos ou suspeitas de violência doméstica e familiar no âmbito do município de Parauapebas.\nArt. 2º Esta Lei, após cumprir todo o seu rito e ser aprovada, deve ser divulgada nas áreas comuns (portaria, salões de festa, quadras de esporte, piscinas, entre outros) dos condomínios de Parauapebas, conjuntamente com os canais de atendimento à mulher e da Patrulha Maria da Penha.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas/PA, 4 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.267, de 24 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-05265",
+   "short": "Lei 5265/2023",
+   "title": "Lei nº 5.265, de 11 de agosto de 2023",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3699",
+   "first_law": "lei-2023-05265",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2023/3699/lei_no_5.265_de_11_de_agosto_de_2023_-_redacao_final.pdf",
+     "sha256": "85fcad8d54bd6446cb8f591ae2c6e60bdb42d06190c353ee8c89f7e39a644999",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.265, DE 11 DE AGOSTO DE 2023 DISPÕE SOBRE A CRIAÇÃO DO \"SELO DE QUALIDADE\" PARA AS EMPRESAS QUE NÃO TENHAM, DENTRE OS SEUS COLABORADORES, AGRESSORES DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o selo de qualidade \"Empresa Sem Agressor de Violência Doméstica\", com a finalidade de prestigiar empresas privadas, fomentando a necessidade de abolir da sociedade a violência doméstica e familiar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Receberá o selo de qualidade \"Empresa Sem Agressor de Violência Doméstica\", aquela que apresentar certidão de antecedentes criminais comprovando que o respectivo colaborador não foi condenado por agressão à mulher no ambiente doméstico e familiar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A empresa que desejar o recebimento do selo deverá protocolar requerimento ao Poder Executivo, demonstrando que seus colaboradores não foram condenados por agredir mulheres, de acordo com a Lei Maria da Penha, com a juntada de certidão negativa expedida pelo Poder Judiciário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O pedido de expedição do selo deverá ser renovado a cada 3 (três) anos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá regulamentar a presente Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nAvenida Sônia Côrtes, Quadra 33, Lote Especial, Bairro Beira Rio II - Parauapebas - Pará CEP: 68.515-000 Parauapebas/PA, 18 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.265, de 11 de agosto de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
