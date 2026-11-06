@@ -1,0 +1,508 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-05045": {
+   "label": "Lei nº 5.045, de 16 de dezembro de 2021",
+   "title": "INSTITUI A POLÍTICA MUNICIPAL DE PREVENÇÃO E ATENDIMENTO À GRAVIDEZ NA ADOLESCÊNCIA E DA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-12-16",
+   "published": "2021-12-21",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05044": {
+   "label": "Lei nº 5.044, de 16 de dezembro de 2021",
+   "title": "DISPÕE SOBRE A FISIOTERAPIA DE REABILITAÇÃO PARA MULHERES MASTECTOMIZADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2021-12-16",
+   "published": "2021-12-16",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05043": {
+   "label": "Lei nº 5.043, de 16 de dezembro de 2021",
+   "title": "PROÍBE NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS A COBRANÇA DE SACOLAS DESCARTÁVEIS BIODEGRADÁVEIS QUE NÃO POLUAM O MEIO AMBIENTE PARA EMBALAGEM E TRANSPORTE DE PRODUTOS ADQUIRIDOS EM ESTABELECIMENTOS COMERCIAIS.",
+   "kind": "law",
+   "enacted": "2021-12-16",
+   "published": "2021-12-21",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3173",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05042": {
+   "label": "Lei nº 5.042, de 16 de dezembro de 2021",
+   "title": "INSTITUI A POLÍTICA DE PREVENÇÃO À VIOLÊNCIA CONTRA EDUCADORES DO MAGISTÉRIO PÚBLICO DO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2021-12-16",
+   "published": "2021-12-16",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3171",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05035": {
+   "label": "Lei nº 5.035, de 8 de dezembro de 2021",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE PRESTAR SOCORRO AOS ANIMAIS ATROPELADOS NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-12-08",
+   "published": "2021-12-14",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05033": {
+   "label": "Lei nº 5.033, de 2 de dezembro de 2021",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DO ATENDIMENTO ODONTOLÓGICO A PACIENTES EM REGIME DE INTERNAÇÃO HOSPITALAR E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-12-02",
+   "published": "2021-12-08",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3150",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05012": {
+   "label": "Lei nº 5.012, de 25 de outubro de 2021",
+   "title": "INSTITUI A SEMANA MUNICIPAL DE PREVENÇÃO AOS ACIDENTES DE MOTO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-10-25",
+   "published": "2021-11-05",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3075",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-05011": {
+   "label": "Lei nº 5.011, de 25 de outubro de 2021",
+   "title": "DISPÕE SOBRE A VALORIZAÇÃO E A INCLUSÃO DAS PESSOAS COM DEFICIÊNCIA E DOENÇAS RARAS NA PUBLICIDADE INSTITUCIONAL DO MUNICÍPIO DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2021-10-25",
+   "published": "2021-11-10",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-05045",
+   "short": "Lei 5045/2021",
+   "title": "Lei nº 5.045, de 16 de dezembro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3180",
+   "first_law": "lei-2021-05045",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-21",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3180/lei_5.045-2021.pdf",
+     "sha256": "5a246147df9926c7c023918f95967c8c5ff0f5671e42b0b005dde0e548b4bc54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.045, DE 16 DE DEZEMBRO DE 2021 INSTITUI A POLÍTICA MUNICIPAL DE PREVENÇÃO E ATENDIMENTO À GRAVIDEZ NA ADOLESCÊNCIA E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal de Prevenção e Atendimento à Gravidez na Adolescência, nos termos da presente Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem objetivos da Política Municipal de Prevenção e Atendimento à Gravidez na Adolescência:\nI - a promoção da prevenção da gravidez precoce, através de ações desenvolvidas nos serviços de saúde e nas escolas;\nII - a orientação quanto aos métodos contraceptivos;\nIII - o atendimento psicológico grupal e individual e a orientação psicossocial;\nIV - integrar a família na discussão sobre prevenção;\nV - estimular a prática de atividades extracurriculares como forma de entretenimento, de vivenciar experiências, de solidariedade e de autoajuda; e\nVI - o atendimento ambulatorial e o acompanhamento pré-natal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Política Municipal de Prevenção e Atendimento à Gravidez na Adolescência atenderá aos seguintes requisitos:\nI - será desenvolvida por uma equipe interdisciplinar, formada por médicos, psicólogos, assistentes sociais, enfermeiros e educadores;\nII - deverá respeitar e seguir as diretrizes gerais previstas na legislação em vigor referente aos direitos da criança e do adolescente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Poderão ser celebrados convênios com órgãos federais, estaduais e entidades representativas da sociedade civil de assistência médica e social, para cumprimento dos objetivos desta Lei.\nFONES: (94) 3346-3914/(94) 3346-3913\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da aplicação do disposto nesta Lei correrão por conta de dotação orçamentária específica, prevista na Lei Orçamentária Anual, ficando o Poder Executivo autorizado a abrir créditos suplementares ou especiais necessários.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Revogam-se as disposições em contrário.\nParauapebas - PA, 16 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.045, de 16 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05044",
+   "short": "Lei 5044/2021",
+   "title": "Lei nº 5.044, de 16 de dezembro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3170",
+   "first_law": "lei-2021-05044",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-16",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3170/lei_5.044-2021.pdf",
+     "sha256": "4f17caba43d5970e95ddf718d24e0f511dab7930e96ecf99baf2b69cb75343e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.044, DE 16 DE DEZEMBRO DE 2021 DISPÕE SOBRE A FISIOTERAPIA DE REABILITAÇÃO PARA MULHERES MASTECTOMIZADAS NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei garante às mulheres mastectomizadas a realização de fisioterapia de reabilitação na rede pública municipal de saúde de Parauapebas, visando à prevenção e à redução de sequelas decorrentes do processo cirúrgico.\nParágrafo único. O direito previsto no caput se aplica a todas as mulheres que comprovarem ter se submetido à cirurgia de mastectomia, com ou sem esvaziamento axilar, na rede pública municipal de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A fisioterapia de reabilitação de que trata esta Lei será realizada de acordo com o quadro clínico de cada paciente, cabendo aos profissionais de saúde definir que técnica de intervenção terapêutica será aplicada, bem como o número de sessões a serem ministradas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá regulamentar a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nParauapebas - PA, 16 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.044, de 16 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05043",
+   "short": "Lei 5043/2021",
+   "title": "Lei nº 5.043, de 16 de dezembro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3173",
+   "first_law": "lei-2021-05043",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-21",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3173/lei_5.043-2021.pdf",
+     "sha256": "0715acaecdc04a875639739dee330ca0c39544ba4472ad84c2244975d593bd1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.043, DE 16 DE DEZEMBRO DE 2021 PROÍBE, NO ÂMBITO DO MUNICÍPIO DE PARAUAPEBAS, A COBRANÇA DE SACOLAS DESCARTÁVEIS BIODEGRADÁVEIS QUE NÃO POLUAM O MEIO AMBIENTE PARA EMBALAGEM E TRANSPORTE DE PRODUTOS ADQUIRIDOS EM ESTABELECIMENTOS COMERCIAIS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os estabelecimentos comerciais instalados no município de Parauapebas ficam expressamente proibidos de cobrar pela distribuição de sacolas descartáveis de material biodegradável (de papel ou de qualquer outro material que não polua o maio ambiente) para a embalagem e transporte de produtos adquiridos no varejo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A inobservância ao disposto nesta Lei acarretará aos infratores:\nI - advertência por escrito, com o prazo máximo de 15 (quinze) dias para comércios de grande porte e 20 (vinte) dias para comércios de médio e pequeno portes, visando sua adequação à presente Lei;\nII - multa, a ser estipulada pelo Poder Executivo Municipal, por decreto, observando-se os diferentes portes de estabelecimentos comerciais;\nIII - suspensão parcial do alvará de funcionamento das atividades, até a adequação à presente Lei.\nParágrafo único. O valor da multa será corrigido anualmente pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá ao Poder Executivo regulamentar, por meio de decreto, o órgão competente para fiscalização e aplicação de penalidades, em caso de descumprimento dos dispositivos contidos nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nFONES: (94) 3346-3914/(94) 3346-3913 Parauapebas - PA, 16 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.043, de 16 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05042",
+   "short": "Lei 5042/2021",
+   "title": "Lei nº 5.042, de 16 de dezembro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3171",
+   "first_law": "lei-2021-05042",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-16",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3171/lei_5.042-2021.pdf",
+     "sha256": "7f6bec932eeb243dff08fab0ac259a800773ed043bb78d11bc4c13d25c0614df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.042, DE 16 DE DEZEMBRO DE 2021 INSTITUI A POLÍTICA DE PREVENÇÃO À VIOLÊNCIA CONTRA EDUCADORES DO MAGISTÉRIO PÚBLICO DO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a política de prevenção à violência contra os educadores do magistério público do município de Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A política de prevenção à violência contra educadores do magistério público do município de Parauapebas tem como objetivos:\nI - estimular a reflexão acerca da violência física e/ou moral cometida contra educadores no exercício de suas atividades educacionais nas escolas e na comunidade; e\nII - implementar medidas preventivas, cautelares e punitivas para situações em que educadores, em decorrência do exercício de suas funções, estejam sob risco de violência que possa comprometer sua integridade física e/ou moral.\nParágrafo único. Para efeitos deste instrumento legal, consideram-se educadores os profissionais que atuam como professores, coordenadores pedagógicos, diretores e vice-diretores, os quais desempenham suas atividades no ambiente escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os órgãos públicos municipais, indicados por iniciativa do Poder Executivo, se mobilizarão no sentido de organizar atividades voltadas à reflexão e ao combate à violência contra educadores, as quais deverão ser direcionadas a servidores do magistério público municipal, alunos, famílias e comunidade em geral.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As medidas preventivas, cautelares e punitivas serão aplicadas pelo Poder Público em suas diferentes esferas de atuação e consistirão em:\nI - implantação de campanhas educativas que tenham por objetivo a prevenção e combate à violência física e/ou moral e o constrangimento contra educadores;\nII - afastamento temporário ou definitivo de sua unidade de ensino do aluno infrator, FONES: (94) 3346-3914/(94) 3346-3913 dependendo da gravidade do delito cometido;\nIII - transferência do aluno infrator para outra escola, caso as atividades educacionais concluam pela impossibilidade de sua permanência na unidade de ensino.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As denúncias de agressões contra educadores que sofrerem ou presenciarem algum tipo de violência, bem como ameaça física ou verbal, nas escolas públicas, deverão ser encaminhadas ao órgão competente para a devida apuração.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar a presente Lei, no que couber.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nParauapebas - PA, 16 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.042, de 16 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05035",
+   "short": "Lei 5035/2021",
+   "title": "Lei nº 5.035, de 8 de dezembro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3159",
+   "first_law": "lei-2021-05035",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-14",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3159/lei_5.035-2021.pdf",
+     "sha256": "e5fcb63a8682e5022b7d73f2219f1e810dec33e9fef1901ecd1b154687dd64e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.035, DE 08 DE DEZEMBRO DE 2021 DISPÕE SOBRE A OBRIGATORIEDADE DE PRESTAR SOCORRO AOS ANIMAIS ATROPELADOS NO MUNICÍPIO DE PARAUAPEBAS E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a obrigatoriedade do cidadão, residente ou não em Parauapebas, de prestar socorro aos animais atropelados nas vias públicas deste município, compreendendo a pista, a calçada, o acostamento, o estacionamento, a rotatória e o canteiro central.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Sem prejuízo das sanções penais cabíveis, considera-se infração administrativa deixar o condutor ou o passageiro de veículo automotor, ciclomotor, motocicleta ou bicicleta, na ocasião do acidente, de prestar imediato socorro ao animal atropelado, ou, não podendo fazê-lo diretamente, por justa causa, deixar de solicitar auxílio da autoridade pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A infração ao disposto nesta Lei acarretará ao infrator multa no valor de R$ 1.000,00 (um mil reais), aplicada em dobro em caso de reincidência, garantida a ampla defesa aos acusados da infração, antes da imposição definitiva da multa.\n§ 1º Os valores previstos no caput deste artigo serão reajustados anualmente pela variação do Índice de Preços ao Consumidor Amplo - IPCA, apurada pelo Instituto Brasileiro de Geografia e Estatística - IBGE, acumulada no exercício anterior, sendo que, no caso de extinção desse índice, será adotado outro criado pela legislação federal como forma de compensar a perda do poder aquisitivo da moeda.\n§ 2º Considera-se reincidência a nova autuação realizada em prazo inferior a 12 (doze) meses.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º No mínimo 50% (cinquenta por cento) do valor arrecadado a título de cobrança da FONES: (94) 3346-3914/(94) 3346-3913 multa de que trata esta Lei será revertido para instituições protetoras de animais cadastradas no município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nParauapebas - PA, 08 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.035, de 8 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05033",
+   "short": "Lei 5033/2021",
+   "title": "Lei nº 5.033, de 2 de dezembro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3150",
+   "first_law": "lei-2021-05033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-08",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3150/lei_5.033-2021_-_assinada.pdf",
+     "sha256": "ca6cd6399244e8c6f24bbd720cf22bf588b9e30517cd049738886f2480062499",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.033, DE 02 DE DEZEMBRO DE 2021 DISPÕE SOBRE A OBRIGATORIEDADE DO ATENDIMENTO ODONTOLÓGICO A PACIENTES EM REGIME DE INTERNAÇÃO HOSPITALAR E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Torna obrigatória a prestação de assistência odontológica a pacientes em regime de internação hospitalar e de doenças crônicas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Nos hospitais públicos em que existam pacientes internados ou classificados em alguma das situações previstas no artigo anterior, será obrigatória a presença de profissionais de odontologia para os cuidados da saúde bucal do paciente.\n§ 1º A assistência odontológica aos pacientes portadores de doenças crônicas fica assegurada, mesmo àqueles que não se encontrem em regime de internação.\n§ 2º Aos pacientes internados em Unidades de Terapia Intensiva (UTI), a assistência odontológica será prestada obrigatoriamente por cirurgião-dentista e, nas demais unidades, por outros profissionais devidamente habilitados para atuar na área, supervisionados por um odontólogo.\n§ 3º O cumprimento do que dispõe o caput deste artigo deverá ser feito sem prejuízo aos pacientes atendidos nas emergências das unidades hospitalares a que se refere esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas - PA, 02 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.033, de 2 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05012",
+   "short": "Lei 5012/2021",
+   "title": "Lei nº 5.012, de 25 de outubro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3075",
+   "first_law": "lei-2021-05012",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-05",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3075/lei_5.012-2021_-_assinada.pdf",
+     "sha256": "fb8e292859c1795c7a4514b0a0fbaacfd1f10da91ad5310e50352f603661354d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.012, DE 25 DE OUTUBRO DE 2021 INSTITUI A SEMANA MUNICIPAL DE PREVENÇÃO AOS ACIDENTES DE MOTO E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do município de Parauapebas, a Semana Municipal de Prevenção aos Acidentes de Moto, a ser realizada, anualmente, na última semana de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Prevenção aos Acidentes de Moto passa a integrar o calendário oficial de eventos do município de Parauapebas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A programação de que trata esta Lei tem por finalidade a reflexão, a conscientização e a análise das estratégias de prevenção aos acidentes de moto.\nParágrafo único. Os eventos promovidos durante a referida Semana devem alertar sobre as consequências dos acidentes de moto, tanto para os acidentados como para a sua família e para a sociedade em geral, devendo incluir as seguintes atividades:\nI - campanhas de esclarecimentos e outras ações educativas e preventivas visando à redução de acidentes;\nII - confecção de cartazes, folders e materiais didático-informativos, com mensagens que incentivem, esclareçam, orientem e conscientizem sobre a importância da proteção ao motociclista no trânsito;\nIII - discussões, debates e iniciativas, convocando todos a exercitar a cidadania em prol de um trânsito mais seguro;\nIV - estímulo à adesão de toda a sociedade no compromisso de cidadania e respeito no trânsito; e\nV - propagação da importância de conduta lícita, respeitosa e prudente no trânsito.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar a presente Lei, no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nFONES: (94) 3346-3914/(94) 3346-3913 Parauapebas - PA, 25 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.012, de 25 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-05011",
+   "short": "Lei 5011/2021",
+   "title": "Lei nº 5.011, de 25 de outubro de 2021",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3115",
+   "first_law": "lei-2021-05011",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-10",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2021/3115/lei_5.011-2021_-_assinada.pdf",
+     "sha256": "bd64cacb612e31ff93e16d6eb890e4c83a915c0f8ec4409a39d24c612108448b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.011, DE 25 DE OUTUBRO DE 2021 DISPÕE SOBRE A VALORIZAÇÃO E A INCLUSÃO DAS PESSOAS COM DEFICIÊNCIA E DOENÇAS RARAS NA PUBLICIDADE INSTITUCIONAL DO MUNICÍPIO DE PARAUAPEBAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Nas peças publicitárias realizadas pelos órgãos da Administração Pública Municipal Direta e Indireta em que for necessária ou haja exposição de pessoas, será exigido o recrutamento de pessoas com deficiência e doenças raras para integrar as peças publicitárias, em razão não inferior a 25% (vinte e cinco por cento).\nParágrafo único. Caso a aplicação do percentual de que trata o caput deste artigo resulte em número fracionado, este deverá ser elevado até o primeiro número inteiro subsequente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo regulamentará esta Lei para garantir a sua fiel execução.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nParauapebas - PA, 25 de outubro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.011, de 25 de outubro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
