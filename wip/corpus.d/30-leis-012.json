@@ -1,0 +1,242 @@
+{
+ "country": {
+  "code": "BR-PA-PARAUAPEBAS",
+  "name": "Parauapebas",
+  "slug": "brazil-parauapebas-city",
+  "lang": "pt",
+  "tz": "America/Belem",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Parauapebas (SAPL)",
+   "email": "sapl@parauapebas.pa.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Parauapebas, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Parauapebas, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.parauapebas.pa.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "4 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-05196": {
+   "label": "Lei nº 5.196, de 20 de dezembro de 2022",
+   "title": "ALTERA O ARTIGO 20 DA LEI MUNICIPAL Nº 4.551 DE 20 DE DEZEMBRO DE 2013, QUE DISPÕE SOBRE A REGULAMENTAÇÃO DO SISTEMA DE TRANSPORTE URBANO DO MUNICÍPIO DE PARAUAPEBAS, NAS MODALIDADES TRANSPORTE PÚBLICO COLETIVO, TRANSPORTE PRIVADO COLETIVO, TRANSPORTE DE PEQUENAS CARGAS, CONDUÇÃO ESCOLAR, TÁXI, MOTOTÁXI E MOTO FRETE.",
+   "kind": "law",
+   "enacted": "2022-12-20",
+   "published": "2022-12-27",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-05194": {
+   "label": "Lei nº 5.194, de 19 de dezembro de 2022",
+   "title": "DISPÕE SOBRE A TRANSPARÊNCIA NA EXECUÇÃO DE EMENDAS INDICADAS AO PODER EXECUTIVO POR VEREADORES DA CÂMARA DE PARAUAPEBAS.",
+   "kind": "law",
+   "enacted": "2022-12-19",
+   "published": "2022-12-22",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3480",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-05169": {
+   "label": "Lei nº 5.169, de 4 de novembro de 2022",
+   "title": "DISPÕE SOBRE GARANTIA DE ENTRADA FRANCA EM EVENTOS CULTURAIS A PESSOAS COM DEFICIÊNCIA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-11-04",
+   "published": "2022-11-11",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-05161": {
+   "label": "Lei nº 5.161, de 22 de setembro de 2022",
+   "title": "DISPÕE SOBRE A CONCESSÃO DE PREFERÊNCIA AOS ARTISTAS DE PARAUAPEBAS NA AQUISIÇÃO DE OBRAS OU SERVIÇOS CULTURAIS PELO PODER PÚBLICO MUNICIPAL.",
+   "kind": "law",
+   "enacted": "2022-09-22",
+   "published": null,
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-05196",
+   "short": "Lei 5196/2022",
+   "title": "Lei nº 5.196, de 20 de dezembro de 2022",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3495",
+   "first_law": "lei-2022-05196",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-27",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2022/3495/lei_5.196-2022_-_assinada.pdf",
+     "sha256": "dcc11f11ade8fe6ba1ba83c54bf25a06ab23bef3c7383722e0c4d8285929e875",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.196, DE 20 DE DEZEMBRO DE 2022 ALTERA O ARTIGO 20 DA LEI MUNICIPAL Nº 4.551, DE 20 DE DEZEMBRO DE 2013, QUE DISPÕE SOBRE A REGULAMENTAÇÃO DO SISTEMA DE TRANSPORTE URBANO DO MUNICÍPIO DE PARAUAPEBAS, NAS MODALIDADES TRANSPORTE PÚBLICO COLETIVO, TRANSPORTE PRIVADO COLETIVO, TRANSPORTE DE PEQUENAS CARGAS, CONDUÇÃO ESCOLAR, TÁXI, MOTOTÁXI E MOTO FRETE O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do artigo 20 da Lei Municipal nº 4.551, de 20 de dezembro de 2013, passa a vigorar com a seguinte redação:\n\"Art. 20. A pessoa jurídica que pretender explorar serviço de transporte público de passageiros no município de Parauapebas, nas modalidades de Transporte Coletivo, Fretamento, Táxi, Mototáxi ou Motofrete, deverá atender aos requisitos exigidos pela licitação, quando for o caso, ou proceder ao pedido junto ao DMTT, observando-se os seguintes requisitos:\n(...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data da sua publicação.\nParauapebas - PA, 20 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.196, de 20 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-05194",
+   "short": "Lei 5194/2022",
+   "title": "Lei nº 5.194, de 19 de dezembro de 2022",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3480",
+   "first_law": "lei-2022-05194",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-22",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2022/3480/lei_5.194-2022_-_assinada.pdf",
+     "sha256": "c7b269ea61b498e676e834eab14b531ef3e0fad6ca716bd6075c0bbbd1e08605",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.194, DE 19 DE DEZEMBRO DE 2022 DISPÕE SOBRE A TRANSPARÊNCIA NA EXECUÇÃO DE EMENDAS INDICADAS AO PODER EXECUTIVO POR VEREADORES DA CÂMARA DE PARAUAPEBAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal aprovou e eu, em função de sanção tácita, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Executivo publicará no portal da transparência do município, com atualização bimestral, uma síntese com informações referentes às emendas parlamentares executadas, de autoria dos vereadores da Câmara de Parauapebas.\nParágrafo único. A síntese prevista no caput deverá conter:\nI - autor da emenda;\nII - programa e ação orçamentária;\nIII - data da liberação e pagamento;\nIV - modalidade de licitação, se houver; e\nV - pessoa física ou jurídica beneficiada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo poderá regulamentar a presente Lei, no que couber.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nParauapebas - PA, 19 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.194, de 19 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-05169",
+   "short": "Lei 5169/2022",
+   "title": "Lei nº 5.169, de 4 de novembro de 2022",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3411",
+   "first_law": "lei-2022-05169",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-11",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2022/3411/lei_5.169-2022.pdf",
+     "sha256": "d56680bfbbd6b3dcefe281be43deaf4f13911173cefbb3fd9d8684961657d36e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.169, DE 04 DE NOVEMBRO DE 2022 DISPÕE SOBRE GARANTIA DE ENTRADA FRANCA EM EVENTOS CULTURAIS A PESSOAS COM DEFICIÊNCIA E DÁ OUTRAS PROVIDÊNCIAS O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado às pessoas com deficiência o direito de acesso gratuito a eventos socioculturais realizados em locais públicos ou privados.\n§ 1º Entenda-se como eventos socioculturais aqueles realizados com a finalidade de oferecer lazer, entretenimento e cultura, dentre os quais destacam-se exposições, cinemas, teatros, circos, ginásios, estádios de futebol, parques, entre outros assemelhados.\n§ 2º Fica assegurado o direito de acesso gratuito ao acompanhante da pessoa com deficiência que tenha impedimentos de longo prazo de natureza física, mental, intelectual ou sensorial, os quais, em interação com uma ou mais barreiras, possam ter obstruída sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A comprovação da deficiência do beneficiário desta Lei será feita mediante a apresentação de laudo médico ou de carteira emitida pelos órgãos federais, estaduais ou municipais.\n§ 1º A emissão da carteira que faz menção o caput deste artigo será expedida na Coordenadoria Municipal da Pessoa com Deficiência (Comped).\n§ 2º A Coordenadoria Municipal da Pessoa com Deficiência (Comped) poderá regulamentar, através de portaria, os procedimentos, documentação necessária para emissão da carteira e demais esclarecimentos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento ao que determina a presente Lei, por parte dos organizadores e/ou proprietários dos locais em que se deem os eventos, estarão sujeitos às seguintes penalidades:\nI - notificação;\nII - multa, a ser estabelecida no valor de 70 UFM's (setenta unidades fiscais municipais), por cada FONES: (94) 3346-3914/(94) 3346-3913 notificação ou denúncia que deixar de realizar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nParauapebas - PA, 04 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.169, de 4 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-05161",
+   "short": "Lei 5161/2022",
+   "title": "Lei nº 5.161, de 22 de setembro de 2022",
+   "url": "https://sapl.parauapebas.pa.leg.br/norma/3443",
+   "first_law": "lei-2022-05161",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-22",
+     "source_url": "https://sapl.parauapebas.pa.leg.br/media/sapl/public/normajuridica/2022/3443/lei_5.161-2022.pdf",
+     "sha256": "a5b88a3d9d45f93ed622622328274b18040aaf43ce12a974ae4df82ab546a3bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 5.161, DE 22 DE SETEMBRO DE 2022 DISPÕE SOBRE A CONCESSÃO DE PREFERÊNCIA AOS ARTISTAS DE PARAUAPEBAS NA AQUISIÇÃO DE OBRAS OU SERVIÇOS CULTURAIS PELO PODER PÚBLICO MUNICIPAL O PRESIDENTE DA CÂMARA MUNICIPAL DE PARAUAPEBAS Faço saber que a Câmara Municipal rejeitou o veto e eu, no uso das minhas atribuições legais, promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Poder Público Municipal, quando da aquisição de obras ou serviços culturais, deverá dar preferência à contratação de artistas parauapebenses.\nParágrafo único. O objetivo desta Lei é valorizar os artistas locais e incentivar a produção artística e cultural no município de Parauapebas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei, entende-se por obras e serviços culturais a atividade de criação de obras de caráter estético, centradas na produção de um ideal de beleza e harmonia ou na expressão de subjetividade humana.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data da sua publicação.\nParauapebas - PA, 22 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 5.161, de 22 de setembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
