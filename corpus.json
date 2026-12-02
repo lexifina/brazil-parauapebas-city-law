@@ -1,0 +1,21 @@
+{
+ "corpus": "br/para/parauapebas/acts",
+ "path": "brazil/para/parauapebas/acts",
+ "acts": 77,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Parauapebas (SAPL)",
+ "name": "Parauapebas",
+ "code": "BR-PA-PARAUAPEBAS",
+ "language": "pt",
+ "coverage": "77 acts, 77 dated versions from 2021-11-05 to 2026-10-13; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2021-11-05",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Parauapebas (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
